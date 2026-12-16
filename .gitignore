@@ -1,0 +1,26 @@
+# Secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+kalshi_key*
+
+# Python / Node / OS
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.DS_Store
+
+# Backups and large or regenerable data
+backups/
+*.parquet
+data/nflverse/
+data/nba/
+data/*.csv
+site/data.js
+site-nba/data.js
+
+# Small track-record folders ARE tracked:
+# data/predictions/, data/nba_predictions/, data/picks/, data/kalshi/
