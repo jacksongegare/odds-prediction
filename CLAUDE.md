@@ -34,6 +34,7 @@ and a ranked picks list. README.md has the full detail and the backtest numbers;
 | `fetch_odds_api.py`, `fetch_odds_api_nba.py` | Pick'em + Fliff lines from The Odds API (one request, all books) |
 | `fetch_espn_lines.py` | DraftKings/ESPN BET prop lines (free); `--live` for today, `--seasons` for history |
 | `fetch_espn_game_lines.py`, `exp_game_lines_*.py` | Spread/total/ML experiments (no edge found vs closing lines) |
+| `pull_lines.py` | Pulls each game's pick'em + DraftKings lines once, ~6 h before start (launchd every 15 min) -> `data/lines/` |
 | `book_lines.py` | Shared book-line helpers |
 | `site-src/`, `site-src-nba/` | React + Vite sources for the maps |
 | `site/`, `site-nba/` | Built single-file maps (`index.html` tracked; `data.js` is generated, gitignored) |

@@ -24,3 +24,6 @@ site-nba/data.js
 
 # Small track-record folders ARE tracked:
 # data/predictions/, data/nba_predictions/, data/picks/, data/kalshi/
+
+# Scheduled line pulls (pull_lines.py): snapshots, record, log
+data/lines/
