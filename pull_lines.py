@@ -10,6 +10,9 @@ again. If DraftKings has no props up yet (common 2 days out for the NBA), runs r
 the checkpoint as "not posted" and move on. A checkpoint whose whole window passed unpulled is recorded "missed".
 Games that have started are never pulled (pregame lines only).
 
+Once a day (5 AM-4 PM CT, retrying every 2 hours until last night's games are in), run also pulls NBA box scores
+(fetch_nba.py) and rebuilds the NBA site, which grades every real-line pick on finished games.
+
 Output, per sport and US Eastern game date:
   data/lines/<sport>/<YYYY-MM-DD>/dk_lines.csv        latest DraftKings lines (fetch_espn_lines.py --live format)
   data/lines/<sport>/<YYYY-MM-DD>/dk_history.csv      every pull, with its checkpoint
@@ -25,6 +28,7 @@ Usage:
   python3 pull_lines.py run --dry-run            # show what would be pulled
   python3 pull_lines.py run --now --team LAL     # extra DraftKings pull for a game right now
   python3 pull_lines.py run --now --team LAL --sources odds   # PrizePicks for one game now (~5 credits NBA, ~9 NFL)
+  python3 pull_lines.py grade                    # NBA box scores + site rebuild now (run also does it once a day)
   python3 pull_lines.py moves                    # big DraftKings line moves for games that haven't started
   python3 pull_lines.py mark --date today        # record games as pulled without pulling
   python3 pull_lines.py install | uninstall      # turn the every-15-minutes launchd job on or off
@@ -48,6 +52,9 @@ ESPN_SB = {"nba": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/
            "nfl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={d}"}
 CHECKPOINTS = [48.0, 24.0, 6.0]
 RETRY_EMPTY = dt.timedelta(hours=2)        # keep retrying an empty checkpoint this long, then record "not posted"
+BOX_STATE = os.path.join(OUT, "box_refresh.json")
+BOX_HOURS_CT = (5, 16)                     # daily box-score refresh + site rebuild only 5 AM-4 PM CT (never mid-slate)
+BOX_RETRY = dt.timedelta(hours=2)          # hoopR rebuilds overnight; until last night's games are in, retry this often
 NFL_ABBR = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "CAR": "Panthers", "CHI": "Bears",
             "CIN": "Bengals", "CLE": "Browns", "DAL": "Cowboys", "DEN": "Broncos", "DET": "Lions", "GB": "Packers",
             "HOU": "Texans", "IND": "Colts", "JAX": "Jaguars", "KC": "Chiefs", "LV": "Raiders", "LAC": "Chargers",
@@ -450,6 +457,58 @@ def cmd_run(args):
             rec.pop(k)
         if old and not args.dry_run:
             save_record(rec)
+        if "nba" in args.sports and not (args.dry_run or args.now or args.team or args.no_box):
+            try:
+                refresh_box_scores(t)
+            except Exception as e:                    # never let this stop the line pulls
+                log(f"  NBA box-score refresh error: {e}")
+
+
+# ---------------------------------------------------------------- daily box scores, so the NBA site grades itself
+
+def refresh_box_scores(t, force=False):
+    """Once a day (5 AM-4 PM CT): pull NBA box scores, schedule and injuries (fetch_nba.py), then rebuild the NBA
+    site, which grades every real-line pick on finished games. Retries every 2 hours until last night's games
+    (US Eastern date) are all in the box scores. State in data/lines/box_refresh.json."""
+    import pandas as pd
+    ct = t.astimezone(CT)
+    if not force and not (BOX_HOURS_CT[0] <= ct.hour < BOX_HOURS_CT[1]):
+        return
+    yday = t.astimezone(ET).date() - dt.timedelta(days=1)
+    st = json.load(open(BOX_STATE)) if os.path.exists(BOX_STATE) else {}
+    if not force and (st.get("done") == yday.isoformat() or
+                      (st.get("tried") and t - parse(st["tried"]) < BOX_RETRY)):
+        return
+    st["tried"] = stamp()
+    with open(BOX_STATE, "w") as f:
+        json.dump(st, f, indent=1)
+    season = yday.year + 1 if yday.month >= 7 else yday.year
+    py = sys.executable
+    r = subprocess.run([py, "fetch_nba.py", "--seasons", str(season)], cwd=HERE, capture_output=True, text=True, timeout=900)
+    if r.returncode:
+        log(f"  NBA box scores: fetch_nba.py failed: {(r.stderr or r.stdout).strip().splitlines()[-1:]}")
+        return
+    nba_dir = os.path.join(HERE, "data", "nba")
+    try:
+        sc = pd.read_parquet(os.path.join(nba_dir, f"schedule_{season}.parquet"))
+        box = pd.read_parquet(os.path.join(nba_dir, f"player_box_{season}.parquet"), columns=["game_id"])
+    except Exception as e:
+        log(f"  NBA box scores: couldn't read the parquet files ({e})")
+        return
+    sc = sc[pd.to_datetime(sc.date, utc=True).dt.tz_convert(ET).dt.date == yday]
+    want = set(sc.game_id.astype(int))
+    have = want & set(box.game_id.astype(int))
+    if len(have) < len(want):
+        log(f"  NBA box scores: {len(have)} of {len(want)} games from {yday} are in so far; trying again in 2 h")
+        return
+    r = subprocess.run([py, "nba_sim.py", "site"], cwd=HERE, capture_output=True, text=True, timeout=900)
+    if r.returncode:
+        log(f"  NBA site rebuild failed: {(r.stderr or r.stdout).strip().splitlines()[-1:]}")
+        return
+    st["done"] = yday.isoformat()
+    with open(BOX_STATE, "w") as f:
+        json.dump(st, f, indent=1)
+    log(f"  NBA box scores in for {yday} ({len(want)} games); site rebuilt, picks graded")
 
 
 def cmd_status(args):
@@ -609,6 +668,8 @@ def main():
     p.add_argument("--now", action="store_true", help="pull now, outside the checkpoints (use with --team)")
     p.add_argument("--team", nargs="+")
     p.add_argument("--odds-hours", type=float, default=6.0, help="with --sources odds: pull PrizePicks this close to start")
+    p.add_argument("--no-box", action="store_true", help="skip the daily NBA box-score refresh and site rebuild")
+    p = sub.add_parser("grade", help="pull NBA box scores now and rebuild the NBA site (grades finished nights)")
     p = common(sub.add_parser("status", help="upcoming games and checkpoint state (free)"))
     p.add_argument("--limit", type=int, default=20)
     p = common(sub.add_parser("moves", help="big DraftKings line moves (reads saved files)"))
@@ -626,7 +687,7 @@ def main():
     if not args.cmd:
         ap.print_help()
         return
-    {"run": cmd_run, "status": cmd_status, "moves": cmd_moves, "mark": cmd_mark, "install": cmd_install,
+    {"run": cmd_run, "grade": lambda a: refresh_box_scores(now_utc(), force=True), "status": cmd_status, "moves": cmd_moves, "mark": cmd_mark, "install": cmd_install,
      "uninstall": cmd_uninstall}[args.cmd](args)
 
 
