@@ -517,25 +517,41 @@ def cmd_mark(args):
 
 
 def cmd_install(args):
+    """macOS won't let a bare launchd job read ~/Documents, so launchd opens a tiny AppleScript app
+    (~/Applications/PullLines.app) that runs the pull; the app is what holds the Documents permission."""
+    import shlex, tempfile
     os.makedirs(OUT, exist_ok=True)
-    py = sys.executable if sys.executable.startswith("/usr/bin") else "/usr/bin/python3"
-    argv = [py, os.path.join(HERE, "pull_lines.py"), "run", "--sports", *args.sports, "--sources", *args.sources,
-            "--checkpoints", *[f"{h:g}" for h in args.checkpoints], "--reserve", str(args.reserve)]
+    argv = ["/usr/bin/python3", os.path.join(HERE, "pull_lines.py"), "run", "--sports", *args.sports,
+            "--sources", *args.sources, "--checkpoints", *[f"{h:g}" for h in args.checkpoints],
+            "--reserve", str(args.reserve)]
     log_path = os.path.join(OUT, "scheduler.log")
-    items = "".join(f"\n    <string>{a}</string>" for a in argv)
+    shell = f"cd {shlex.quote(HERE)} && {' '.join(shlex.quote(a) for a in argv)} >> {shlex.quote(log_path)} 2>&1"
+    app = os.path.expanduser("~/Applications/PullLines.app")
+    os.makedirs(os.path.dirname(app), exist_ok=True)
+    with tempfile.NamedTemporaryFile("w", suffix=".applescript", delete=False) as f:
+        f.write('do shell script "' + shell.replace("\\", "\\\\").replace('"', '\\"') + '"\n')
+    subprocess.run(["rm", "-rf", app])
+    subprocess.run(["osacompile", "-o", app, f.name], check=True)
+    os.remove(f.name)
+    info = os.path.join(app, "Contents", "Info.plist")
+    subprocess.run(["/usr/libexec/PlistBuddy", "-c", "Add :LSUIElement bool true", info], check=True)
+    subprocess.run(["/usr/libexec/PlistBuddy", "-c",
+                    "Add :NSDocumentsFolderUsageDescription string 'Saves DraftKings prop lines into odds-prediction.'",
+                    info], check=True)
+    subprocess.run(["codesign", "--force", "-s", "-", app], capture_output=True)
     plist = f"""<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
   <key>Label</key><string>{LABEL}</string>
   <key>ProgramArguments</key>
-  <array>{items}
+  <array>
+    <string>/usr/bin/open</string>
+    <string>-g</string>
+    <string>{app}</string>
   </array>
-  <key>WorkingDirectory</key><string>{HERE}</string>
   <key>StartInterval</key><integer>{args.every * 60}</integer>
   <key>RunAtLoad</key><true/>
-  <key>StandardOutPath</key><string>{log_path}</string>
-  <key>StandardErrorPath</key><string>{log_path}</string>
 </dict>
 </plist>
 """
@@ -547,14 +563,16 @@ def cmd_install(args):
     res = subprocess.run(["launchctl", "bootstrap", f"gui/{uid}", PLIST], capture_output=True, text=True)
     if res.returncode:
         sys.exit(f"launchctl bootstrap failed: {res.stderr.strip()}")
-    print(f"Installed {PLIST}: `{' '.join(argv[1:])}` every {args.every} min (and when the Mac wakes).")
-    print(f"Log: {log_path}")
+    print(f"Installed: launchd opens {app} every {args.every} min (and when the Mac wakes); it runs")
+    print(f"  {' '.join(argv[1:])}")
+    print(f"Log: {log_path}. If macOS asks whether PullLines may access Documents, click Allow.")
 
 
 def cmd_uninstall(args):
     subprocess.run(["launchctl", "bootout", f"gui/{os.getuid()}/{LABEL}"], capture_output=True)
     if os.path.exists(PLIST):
         os.remove(PLIST)
+    subprocess.run(["rm", "-rf", os.path.expanduser("~/Applications/PullLines.app")])
     print("Uninstalled the launchd job.")
 
 
