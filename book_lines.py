@@ -150,3 +150,33 @@ def anchor_to_market(x, line_mkt, q_mkt, line_target, rng=None):
     y = np.round(k * xc - 1e-9)                                    # back to whole numbers
     po, pu = (y > line_target).mean(), (y < line_target).mean()
     return po / max(po + pu, 1e-9)
+
+
+def load_line_moves(sport, norm, root="data/lines"):
+    """DraftKings line history saved by pull_lines.py: {(ESPN game id, norm(player), stat): move row}."""
+    import glob, os
+    files = glob.glob(os.path.join(root, sport, "*", "dk_moves.csv"))
+    if not files:
+        return {}
+    m = pd.concat([pd.read_csv(f) for f in files], ignore_index=True).sort_values("at")
+    return {(str(r.game_id), norm(r.player), r.stat): r for r in m.itertuples() if isinstance(r.player, str)}
+
+
+def line_move(moves, game_id, player, stat, pick, line, norm):
+    """How DraftKings' line for this prop moved (open -> latest pull), and whether that helps the sim's pick.
+
+    The move 'helps' when DraftKings' line went the pick's way: up for an Over, down for an Under (or, at an unchanged
+    line, the price moved toward the pick). Then the pick's line is easier to beat than the market first thought.
+    vs_dk: DraftKings' latest line minus the pick's line; positive means DK now sits above the line you'd play."""
+    r = moves.get((str(game_id), norm(player), stat))
+    if r is None:
+        return None
+    fav = r.move_favors if isinstance(r.move_favors, str) else ""
+    first = _f(r.open_line) if _f(r.open_line) is not None else _f(r.first_line)
+    out = {"path": r.path, "from": first, "to": _f(r.line), "d": _f(r.d_line),
+           "dp": _f(r.d_p_over), "favors": fav, "big": str(r.big) == "True", "at": r.at}
+    if fav and pick in ("OVER", "UNDER"):
+        out["helps"] = fav == pick.lower()
+    if _f(line) is not None and out["to"] is not None:
+        out["vs_dk"] = round(out["to"] - _f(line), 1)
+    return out

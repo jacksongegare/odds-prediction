@@ -28,7 +28,7 @@ Seasons are named by the year they end: 2027 = 2026-27.
 """
 import argparse, datetime as dt, glob, json, os, re, sys
 import numpy as np
-from book_lines import anchor_to_market, attach_books, drop_started, merge_lines, newest_per_prop, pick_headline
+from book_lines import anchor_to_market, attach_books, drop_started, line_move, load_line_moves, merge_lines, newest_per_prop, pick_headline
 import pandas as pd
 
 NBA_DIR = "data/nba"
@@ -1030,9 +1030,14 @@ def _absences(box):
     return out
 
 
+MOVES = {}
+
+
 def export_site(args, quiet=False):
     """Write site-nba/data.js: every week of the season. Finished games show graded picks (real lines if you
     predicted them, otherwise the backtest against stand-in lines); upcoming games show the latest predictions."""
+    global MOVES
+    MOVES = load_line_moves("nba", norm)   # DraftKings line moves from pull_lines.py
     sched = load_schedule(args.nba)
     if sched is None:
         print("  site: no schedule; run fetch_nba.py --seasons <year>")
@@ -1097,6 +1102,9 @@ def export_site(args, quiet=False):
                     p["updated"] = dt.datetime.fromtimestamp(r.src_mtime).astimezone().isoformat(timespec="minutes")
                 if isinstance(getattr(r, "result", None), str) and r.result in ("HIT", "miss", "push", "void"):
                     p["actual"], p["result"] = _num(r.actual), r.result
+                mv = line_move(MOVES, g.game_id, r.player, r.stat, r.pick, r.line, norm)
+                if mv:
+                    p["move"] = mv
                 props.append(merge_lines(p, rs, _num))
             injuries, inj_live = {}, False
             for team in (g.away, g.home):

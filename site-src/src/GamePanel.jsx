@@ -75,6 +75,28 @@ function BookLines({ p }) {
   );
 }
 
+const moveSize = m => (m ? Math.abs(m.d || 0) + Math.abs(m.dp || 0) * 10 : 0);
+const showMove = m => m && (m.big || Math.abs(m.vs_dk || 0) >= 1);
+
+// DraftKings' line history for this prop (pull_lines.py: opening line, then pulls 2 days, 1 day and 6 hours out).
+function LineMove({ p }) {
+  const m = p.move;
+  if (!showMove(m)) return null;
+  const side = p.pick === 'OVER' ? 'Over' : 'Under';
+  const tone = m.helps == null ? 'neutral' : m.helps ? 'helps' : 'hurts';
+  const what = m.d
+    ? <>DraftKings moved <b>{num(m.from)} → {num(m.to)}</b></>
+    : <>DraftKings held <b>{num(m.to)}</b>, price moved {Math.round(Math.abs(m.dp || 0) * 100)} pts</>;
+  const verdict = m.helps == null ? '' : m.helps ? `toward your ${side}: easier to hit` : `against your ${side}: harder to hit`;
+  const gap = m.vs_dk ? ` DK now sits ${num(Math.abs(m.vs_dk))} ${m.vs_dk > 0 ? 'above' : 'below'} this line.` : '';
+  return (
+    <p className={`line-move line-move-${tone}`} title={`DraftKings line history: ${m.path}.${gap}`}>
+      <span className="line-move-icon" aria-hidden="true">{m.favors === 'over' ? '▲' : m.favors === 'under' ? '▼' : '•'}</span>
+      <span>{what}{verdict ? <>, {verdict}</> : null}.{gap}</span>
+    </p>
+  );
+}
+
 function PropRow({ p }) {
   const t = tier(p.edge);
   return (
@@ -98,6 +120,7 @@ function PropRow({ p }) {
       </div>
       <ProbBar p={p} />
       <BookLines p={p} />
+      <LineMove p={p} />
       <div className="prop-meta">
         <span>Sim average <b>{num(p.mean)}</b></span>
         {p.median != null && <span>Median <b>{num(p.median)}</b></span>}
@@ -166,7 +189,7 @@ export default function GamePanel({ game: g, week, kind, theme, onClose }) {
     const list = g.props.filter(p => (group === 'All' || (STAT_GROUP[p.stat] || 'Other') === group) &&
       (res === 'All' || (res === 'Hits' ? p.result === 'HIT' : p.result === 'miss')));
     return [...list].sort((a, b) =>
-      sort === 'edge' ? b.edge - a.edge : sort === 'best' ? (b.books?.[0]?.p ?? b.edge) - (a.books?.[0]?.p ?? a.edge) : sort === 'player' ? a.player.localeCompare(b.player) : a.team.localeCompare(b.team) || b.edge - a.edge
+      sort === 'move' ? moveSize(showMove(b.move) && b.move) - moveSize(showMove(a.move) && a.move) || b.edge - a.edge : sort === 'edge' ? b.edge - a.edge : sort === 'best' ? (b.books?.[0]?.p ?? b.edge) - (a.books?.[0]?.p ?? a.edge) : sort === 'player' ? a.player.localeCompare(b.player) : a.team.localeCompare(b.team) || b.edge - a.edge
     );
   }, [g, group, sort, res]);
 
@@ -258,6 +281,7 @@ export default function GamePanel({ game: g, week, kind, theme, onClose }) {
               <select value={sort} onChange={e => setSort(e.target.value)}>
                 <option value="edge">Strongest first</option>
                 {g.props.some(p => p.books) && <option value="best">Best line on any site</option>}
+                {g.props.some(p => showMove(p.move)) && <option value="move">Biggest DraftKings line moves</option>}
                 <option value="team">By team</option>
                 <option value="player">By player</option>
               </select>

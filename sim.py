@@ -31,7 +31,7 @@ Commands (run from the odds-prediction folder):
 """
 import argparse, datetime as dt, glob, os, re, sys
 import numpy as np
-from book_lines import anchor_to_market, attach_books, drop_started, merge_lines, newest_per_prop, pick_headline
+from book_lines import anchor_to_market, attach_books, drop_started, line_move, load_line_moves, merge_lines, newest_per_prop, pick_headline
 import pandas as pd
 
 NFL_DIR = "data/nflverse"
@@ -1171,6 +1171,9 @@ def _site_week(rows, season, week, kind, pr, inj, args, et, pbw=None):
                 p["updated"] = dt.datetime.fromtimestamp(r.src_mtime).astimezone().isoformat(timespec="minutes")
             if isinstance(getattr(r, "result", None), str) and r.result in ("HIT", "miss", "push"):
                 p["actual"], p["result"] = _num(r.actual), r.result
+            mv = line_move(MOVES, (int(g.espn) if g.espn == g.espn else ''), r.player, r.stat, r.pick, r.line, norm)
+            if mv:
+                p["move"] = mv
             props.append(merge_lines(p, rs, _num))
         games.append({
             "id": f"{g.away_team}@{g.home_team}", "away": g.away_team, "home": g.home_team,
@@ -1199,9 +1202,14 @@ def _backtest_props(season):
     return pd.DataFrame(), None
 
 
+MOVES = {}
+
+
 def export_site(args, quiet=False):
     """Write site/data.js for the map site: every week of the season. The upcoming week shows the latest
     sim predictions against real lines; past weeks show the backtest's graded picks; later weeks, the schedule."""
+    global MOVES
+    MOVES = load_line_moves("nfl", norm)   # DraftKings line moves from pull_lines.py
     import json
     from zoneinfo import ZoneInfo
     sched = load_schedule(args.nfl)
