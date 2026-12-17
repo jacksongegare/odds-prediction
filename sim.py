@@ -24,7 +24,8 @@ Props covered: pass/rush/receiving yards, receptions, pass TDs, rush TDs, receiv
 anytime TD, longest reception, longest rush.
 
 Commands (run from the odds-prediction folder):
-  python3 sim.py backtest --seasons 2024 2025      # pregame info only (injury report); needs the season before too
+  python3 sim.py backtest --seasons 2024 2025      # vs real DraftKings/ESPN BET closing lines; pregame info only
+  python3 sim.py backtest --seasons 2024 2025 --lines proxy    # vs stand-in lines instead (inflated hit rates)
   python3 sim.py backtest --seasons 2024 2025 --actives actual   # cheat: knows exactly who played
   python3 sim.py predict --props data/odds_api_props.csv [--out "Player A, Player B"] [--play "Player C"]
   python3 sim.py grade   --pred data/predictions/<file>.csv   # after the games, adds results
@@ -533,7 +534,7 @@ def backtest(args):
     inj = load_injuries(args.nfl, args.seasons) if args.actives == "report" else None   # "recent" = no injury report
     olm = ol_missing(args.nfl, sorted(set(args.seasons))) if args.actives == "report" else {}
     rows = []
-    mkt = load_market_lines(args.nfl) if getattr(args, "lines", "proxy") == "espn" else None
+    mkt = load_market_lines(args.nfl) if getattr(args, "lines", "espn") == "espn" else None
     if mkt is not None:
         games = games[games.game_id.isin(set(mkt.nfl_game_id))]
         mkt = {k: g for k, g in mkt.groupby(["nfl_game_id", "player_id"])}
@@ -664,7 +665,8 @@ def load_market_lines(nfl_dir):
     """Real sportsbook closing lines saved by `fetch_espn_lines.py --sport nfl`, keyed to nflverse player ids."""
     f = os.path.join(nfl_dir, "espn_lines_nfl.csv")
     if not os.path.exists(f):
-        sys.exit("No real lines yet. Run: python3 fetch_espn_lines.py --sport nfl --seasons 2024 2025 2026")
+        sys.exit("No real lines yet. Run: python3 fetch_espn_lines.py --sport nfl --seasons 2024 2025 2026"
+                 " (or backtest with --lines proxy for stand-in lines)")
     L = pd.read_csv(f).dropna(subset=["line"])
     ok = (L.over.abs() >= 100) & (L.under.abs() >= 100)       # ESPN keeps NFL lines but usually not their prices
     io, iu = _implied(L.over.where(ok, -110)), _implied(L.under.where(ok, -110))
@@ -698,7 +700,9 @@ def report(bt):
     def ll(p, y):
         p = np.clip(p, eps, 1 - eps)
         return -np.mean(y * np.log(p) + (1 - y) * np.log(1 - p))
-    print("\n=== Over/under accuracy vs proxy lines (median of player's last 8 games rounded to .5; TDs: 0.5, pass TDs: 1.5) ===")
+    which = ("real sportsbook closing lines (ESPN BET / DraftKings)" if "mkt_p_over" in bt
+             else "stand-in lines (median of player's last 8 games rounded to .5; TDs: 0.5, pass TDs: 1.5)")
+    print(f"\n=== Over/under accuracy vs {which} ===")
     print("(sim = calibrated probabilities; raw = before calibration. Lower is better.)")
     print(f"{'stat':<11}{'props':>7}{'over%':>7}{'brier sim':>11}{'brier naive':>12}{'brier 50/50':>12}{'logloss sim':>12}{'logloss raw':>12}{'logloss naive':>14}")
     for stat, g in list(bt.groupby("stat")) + [("ALL", bt)]:
@@ -1195,7 +1199,7 @@ def _backtest_props(season):
             continue
         bt = bt[bt.stat != "anytime_td"].copy()
         po = np.array([float(calibrate(p, s)) for p, s in zip(bt.p_over, bt.stat)])
-        bt["p_over"], bt["p_under"] = po, 1 - po   # proxy lines end in .5, so no pushes
+        bt["p_over"], bt["p_under"] = po, 1 - po   # whole-number real lines can push; _graded marks those
         g = [_graded(o, u, l, a) for o, u, l, a in zip(bt.p_over, bt.p_under, bt.line, bt.actual)]
         bt["pick"], bt["edge"], bt["result"] = [x[0] for x in g], [x[1] for x in g], [x[2] for x in g]
         return bt, os.path.basename(f)
@@ -1276,8 +1280,9 @@ def main():
     b.add_argument("--min-week", type=int, default=1); b.add_argument("--out")
     b.set_defaults(n_sims=3000)
     b.add_argument("--weather", choices=["on", "off"], default="on")
-    b.add_argument("--lines", choices=["proxy", "espn"], default="proxy",
-                   help="espn: grade against real sportsbook lines (fetch_espn_lines.py --sport nfl)")
+    b.add_argument("--lines", choices=["espn", "proxy"], default="espn",
+                   help="espn (default): grade against real sportsbook closing lines (fetch_espn_lines.py --sport nfl); "
+                        "proxy: stand-in lines (median of last 8 games; TDs 0.5/1.5), which inflate hit rates")
     b.add_argument("--actives", choices=["actual", "report", "recent"], default="report",
                    help="actual = players who really played (clean calibration test); "
                         "report = last 2 games minus Out/Doubtful on the injury report (what you know pregame)")

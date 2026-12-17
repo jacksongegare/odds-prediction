@@ -81,4 +81,5 @@ cd site-src-nba && npm install && npx vite build && cp dist/index.html ../site-n
 
 - The raw sims are overconfident against real lines. NBA pricing starts from DraftKings' no-vig price and lets the
   sim tilt it slightly (formula in README). NFL uses `0.2 * logit(sim)` and starts from DK's line when a site differs.
-- Use `--lines espn` for backtests; the default proxy lines inflate hit rates.
+- Backtests grade against real sportsbook closing lines (ESPN BET / DraftKings, `--lines espn`) by default.
+  `--lines proxy` brings back the stand-in lines (player's recent median); they inflate hit rates, so don't quote them.

@@ -51,7 +51,7 @@ It also uses:
   usage and Questionable status, so a WR5 who may sit doesn't soak up targets. Questionable players are marked Q.
 - **Calibration**: yards, receptions and longest plays are refit against real sportsbook lines (ESPN BET/DraftKings,
   27k props from 2024-26: `python3 fetch_espn_lines.py --sport nfl --seasons 2024 2025 2026`, then
-  `python3 sim.py backtest --seasons 2026 --lines espn`). The raw sim is far too confident against real lines: the old
+  `python3 sim.py backtest --seasons 2026`; real lines are the default). The raw sim is far too confident against real lines: the old
   correction (fit on stand-in lines) lost to a coin flip in all three seasons; `0.2 * logit(sim)` beats it in all three.
   The sim's side hits 52-53% of real lines, below pick'em break-even. `predict` also pulls DraftKings' lines (free,
   ESPN; no prices for NFL) and, when a site's line differs, starts from DraftKings' line. TDs keep the old correction
@@ -63,7 +63,7 @@ It also uses:
 
 ```
 python3 fetch_nflverse.py --seasons 2023 2024 2025 2026   # one-time: adds injuries + schedule, 2023 warm-up
-python3 sim.py backtest --seasons 2024 2025                 # calibration report, pregame info only (~1-2 min)
+python3 sim.py backtest --seasons 2024 2025                 # vs real closing lines, pregame info only (~1-2 min)
 
 # each week, before kickoff
 python3 fetch_nflverse.py --seasons 2026        # refresh stats, injury report, schedule
@@ -75,10 +75,12 @@ python3 sim.py grade --pred data/predictions/<file>.csv   # after the games, aft
 One game only (e.g. Thursday night): `python3 fetch_odds_api.py --team SF --out data/props_sf.csv`
 then `python3 sim.py predict --props data/props_sf.csv --team SF`.
 
-Backtest caveat: there are no historical PrizePicks lines, so the backtest uses a proxy line
-(player's median of his last 8 games). Hit rates against that proxy are far higher than you will
-get against real lines. What carries over is calibration: whether "60%" happens about 60% of the
-time. Run predict on pregame lines only (in-game lines move with the score), and grade every week
+Backtests grade against real sportsbook closing lines by default (ESPN BET / DraftKings, saved by
+`fetch_espn_lines.py --sport nfl`). Only games ESPN kept props for are graded, and the only TD prop is pass TDs
+(no anytime/rush/receiving TD lines). There are no historical PrizePicks lines, so this is the closest
+free stand-in for what a pick'em site posted. `--lines proxy` grades against the old stand-in lines instead
+(player's median of his last 8 games; TDs 0.5, pass TDs 1.5); hit rates against those are far higher than
+you will get against real lines. Run predict on pregame lines only (in-game lines move with the score), and grade every week
 to build a real track record.
 
 ## Game map (site/index.html)
@@ -95,9 +97,10 @@ the page. There's a tab for every week of the season: the upcoming week shows li
 lines, past weeks show the backtest's graded picks, later weeks show the schedule.
 
 Past weeks come from `python3 sim.py backtest --seasons 2026` (pregame info only: stats before the game, that
-week's injury report, recorded kickoff weather). They're graded against stand-in lines (each player's median of
-his previous 8 games; TDs 0.5, pass TDs 1.5) because past PrizePicks lines aren't saved anywhere free. TD props
-are left out of the hit rates by default since unders at 0.5 are easy calls; there's a switch to include them.
+week's injury report, recorded kickoff weather). They're graded against the real sportsbook closing lines ESPN
+kept for each game (past PrizePicks lines aren't saved anywhere free). With `--lines proxy` they'd show stand-in
+lines instead (each player's median of his previous 8 games; TDs 0.5, pass TDs 1.5); TD props are left out of
+the hit rates by default since unders at 0.5 are easy calls; there's a switch to include them.
 The Odds API's historical odds endpoint (paid plan) could supply real past lines. Predictions from every run this week are merged (newest line wins per player and stat), so a
 `--team SF` run doesn't wipe the other games. Games without lines yet show as hollow dots.
 
@@ -112,7 +115,7 @@ Same setup as the NFL tools, in separate files; nothing above changes. Seasons a
 
 ```
 python3 fetch_nba.py --seasons 2025 2026 2027      # one-time: box scores, team boxes, schedule (+ ESPN injury report)
-python3 nba_sim.py backtest --seasons 2027         # grade every game so far (~2 min); also rebuilds the map
+python3 nba_sim.py backtest --seasons 2027         # grade every game so far vs real closing lines; rebuilds the map
 python3 nba_sim.py site --open                     # open the map
 
 # game day
@@ -155,7 +158,7 @@ stale or alternate line); those legs are left out of suggested slips. It lists o
 shows all): a player's props hit or miss together, and his best one hit more often than his others in all three seasons.
 
 **Backtests against real lines** (`python3 fetch_espn_lines.py --seasons 2025 2026 2027` once, then
-`python3 nba_sim.py backtest --seasons 2027 --lines espn`). ESPN's feed keeps the sportsbook props it showed for
+`python3 nba_sim.py backtest --seasons 2027`; real lines are the default). ESPN's feed keeps the sportsbook props it showed for
 each game: ESPN BET for all of 2024-25 and the first ~300 games of 2025-26, DraftKings for 2026-27 (opening and
 closing line and price). Log loss, lower is better; a coin flip is 0.6931:
 
@@ -175,12 +178,12 @@ Retested against real lines (2024-25 fit, 2025-26 and 2026-27 test): shot-volume
 usage still help; a shorter or longer memory for rates, minutes memory, wider minutes, a bigger early-exit tail,
 and stronger shrinkage toward position averages didn't beat the current settings in all three seasons.
 
-The old stand-in-line backtest (`--lines proxy`, the default; median of the player's previous 10 games) is still
-there, but its hit rates (~69% at 60%+) were an artifact of weak stand-in lines; use `--lines espn`.
+The old stand-in-line backtest (`--lines proxy`; median of the player's previous 10 games) is still there as an
+opt-in, but its hit rates (~69% at 60%+) were an artifact of weak stand-in lines. Real lines are the default.
 
 **Map (site-nba/index.html):** every game at its arena (Toronto included; Paris, Manchester and Mexico City listed
 under "Abroad"), a tab per week (Monday-Sunday) and day tabs inside it. Finished games show graded picks: your real
-lines if you predicted them, otherwise the backtest. Upcoming games show the latest predictions; Q marks
+lines if you predicted them, otherwise the backtest against real closing lines (book + sim tilt). Upcoming games show the latest predictions; Q marks
 questionable/day-to-day players. To change the design: `cd site-src-nba && npm install && npx vite build && cp dist/index.html ../site-nba/index.html`.
 
 ## Kalshi (read-only)

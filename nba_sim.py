@@ -20,7 +20,7 @@ Each game is simulated possession-volume first, then player by player:
 All inputs are ESPN box scores (hoopR) from before the game, weighted toward recent games.
 
 Commands (run from the odds-prediction folder):
-  python3 nba_sim.py backtest --seasons 2026 2027     # pregame info only; needs the season before too
+  python3 nba_sim.py backtest --seasons 2026 2027     # vs real DraftKings/ESPN BET closing lines; pregame info only
   python3 nba_sim.py predict --props data/nba_odds_props.csv [--out "Player A, Player B"] [--play "Player C"]
   python3 nba_sim.py grade   --pred data/nba_predictions/<file>.csv
   python3 nba_sim.py site --open
@@ -475,7 +475,7 @@ def backtest(args):
     pl, box = D["pl"], D["box"]
     ev = box[box.season.isin(args.seasons)]
     dates = sorted(ev.t.unique())[::args.every]
-    mkt = load_market_lines(args.nba, args.seasons) if getattr(args, "lines", None) == "espn" else None
+    mkt = load_market_lines(args.nba, args.seasons) if getattr(args, "lines", "espn") == "espn" else None
     if mkt is not None:
         ev = ev[ev.game_id.isin(set(mkt.game_id))]
         dates = sorted(ev.t.unique())[::args.every]
@@ -569,7 +569,8 @@ def load_market_lines(nba_dir, seasons):
     """Real sportsbook closing lines saved by fetch_espn_lines.py, with the book's no-vig chance of the over."""
     fr = [pd.read_csv(f) for s in seasons for f in [os.path.join(nba_dir, f"espn_lines_{s}.csv")] if os.path.exists(f)]
     if not fr:
-        sys.exit(f"No real lines in {nba_dir}. Run: python3 fetch_espn_lines.py --seasons {' '.join(map(str, seasons))}")
+        sys.exit(f"No real lines in {nba_dir}. Run: python3 fetch_espn_lines.py --seasons {' '.join(map(str, seasons))}"
+                 " (or backtest with --lines proxy for stand-in lines)")
     L = pd.concat(fr, ignore_index=True).dropna(subset=["line", "over", "under"])
     L = L[(L.over.abs() >= 100) & (L.under.abs() >= 100)]
     io, iu = _implied(L.over), _implied(L.under)
@@ -591,7 +592,9 @@ def report(bt, calib=True):
     def ll(p, y):
         p = np.clip(p, eps, 1 - eps)
         return -np.mean(y * np.log(p) + (1 - y) * np.log(1 - p))
-    print("\n=== Over/under accuracy vs proxy lines (median of player's last 10 games rounded to .5). Lower is better. ===")
+    which = ("real sportsbook closing lines (ESPN BET / DraftKings)" if "mkt_p_over" in bt
+             else "stand-in lines (median of player's last 10 games rounded to .5)")
+    print(f"\n=== Over/under accuracy vs {which}. Lower is better. ===")
     print(f"{'stat':<7}{'props':>8}{'over%':>7}{'brier sim':>11}{'brier naive':>12}{'logloss sim':>12}{'logloss raw':>12}{'logloss naive':>14}")
     for stat, g in list(bt.groupby("stat")) + [("ALL", bt)]:
         print(f"{stat:<7}{len(g):>8}{g.over.mean():>7.1%}{np.mean((g.p_over - g.over) ** 2):>11.4f}"
@@ -978,7 +981,10 @@ def _backtest_props(season):
         if not len(bt):
             continue
         po = calibrate(bt.p_over.values, bt.stat.values)
-        bt["p_over"], bt["p_under"] = po, 1 - po   # proxy lines end in .5, so no pushes
+        if "mkt_p_over" in bt:   # real lines: price it the way predict does, book's no-vig price + sim tilt
+            pb = market_blend(bt.mkt_p_over.values, bt.p_over.values, bt.stat.values, bt.line.values)
+            po = np.where(np.isfinite(pb), pb, po)
+        bt["p_over"], bt["p_under"] = po, 1 - po   # whole-number real lines can push; _graded marks those
         g = [_graded(o, u, l, a) for o, u, l, a in zip(bt.p_over, bt.p_under, bt.line, bt.actual)]
         bt["pick"], bt["edge"], bt["result"] = [x[0] for x in g], [x[1] for x in g], [x[2] for x in g]
         return bt, os.path.basename(f)
@@ -1035,7 +1041,7 @@ MOVES = {}
 
 def export_site(args, quiet=False):
     """Write site-nba/data.js: every week of the season. Finished games show graded picks (real lines if you
-    predicted them, otherwise the backtest against stand-in lines); upcoming games show the latest predictions."""
+    predicted them, otherwise the backtest against real sportsbook lines); upcoming games show the latest predictions."""
     global MOVES
     MOVES = load_line_moves("nba", norm)   # DraftKings line moves from pull_lines.py
     sched = load_schedule(args.nba)
@@ -1160,8 +1166,9 @@ def main():
     b.add_argument("--all-stats", action="store_true", help="also grade Pts+Reb, Pts+Ast, Reb+Ast")
     b.add_argument("--no-calibration", action="store_true"); b.add_argument("--verbose", action="store_true")
     b.add_argument("--every", type=int, default=1, help="only every Nth game day (quick tests)")
-    b.add_argument("--lines", choices=["proxy", "espn"], default="proxy",
-                   help="espn: grade against real sportsbook lines from fetch_espn_lines.py instead of stand-in lines")
+    b.add_argument("--lines", choices=["espn", "proxy"], default="espn",
+                   help="espn (default): grade against real sportsbook closing lines from fetch_espn_lines.py; "
+                        "proxy: stand-in lines (median of the player's last 10 games), which inflate hit rates")
     b.set_defaults(n_sims=2000)
     p = sub.add_parser("predict"); p.add_argument("--props", default="data/lines/nba/latest_props.csv")
     p.add_argument("--out", help='comma-separated players who are out, e.g. "LeBron James, Anthony Davis"')
