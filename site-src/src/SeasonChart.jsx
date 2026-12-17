@@ -6,7 +6,7 @@ import { STAT_LABEL } from './teams.js';
 import { pct } from './format.js';
 
 const TICKS = [0, 0.25, 0.5, 0.75, 1];
-const BREAKEVEN = 0.577; // PrizePicks 2-pick power play, per leg
+const BREAKEVEN = 0.524; // a standard -110 DraftKings bet
 
 export default function SeasonChart({ weeks, current, onPick, noTd, setNoTd }) {
   const ref = useRef(null);
@@ -55,7 +55,7 @@ export default function SeasonChart({ weeks, current, onPick, noTd, setNoTd }) {
         </div>
         <div className="sc-area">
           {TICKS.map(t => <span key={t} className="sc-grid" style={{ bottom: `${t * 100}%` }} aria-hidden="true" />)}
-          <span className="sc-ref" style={{ bottom: `${BREAKEVEN * 100}%` }} aria-hidden="true"><em>57.7% power-play break-even</em></span>
+          <span className="sc-ref" style={{ bottom: `${BREAKEVEN * 100}%` }} aria-hidden="true"><em>52.4% break-even at -110</em></span>
           <ul className="sc-bars">
             {rows.map(({ w, g }) => {
               const graded = w.kind === 'backtest' && g.rate != null;

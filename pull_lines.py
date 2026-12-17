@@ -14,8 +14,8 @@ Output, per sport and US Eastern game date:
   data/lines/<sport>/<YYYY-MM-DD>/dk_lines.csv        latest DraftKings lines (fetch_espn_lines.py --live format)
   data/lines/<sport>/<YYYY-MM-DD>/dk_history.csv      every pull, with its checkpoint
   data/lines/<sport>/<YYYY-MM-DD>/dk_moves.csv        per prop: line at each checkpoint, change, which side it favors
-  data/lines/<sport>/<YYYY-MM-DD>/props_from_dk.csv   latest DK lines in pick'em format, for predict --props
-                                                      (assumes PrizePicks posts the same line: check the app)
+  data/lines/<sport>/<YYYY-MM-DD>/props_from_dk.csv   latest DK lines in the props format predict reads
+  data/lines/<sport>/latest_props.csv                 those lines for every game not started yet (predict's default)
   data/lines/<sport>/<YYYY-MM-DD>/odds_props.csv      PrizePicks etc. from The Odds API, only if pulled
   data/lines/scheduler.log                            what the automatic runs did
 
@@ -222,9 +222,7 @@ def player_names(sport):
 
 
 def dk_as_props(g, rows, at):
-    """DraftKings lines in the pick'em props format, assuming PrizePicks posts the same line (it usually does).
-    bookmaker is 'prizepicks' so predict/picks price them against PrizePicks' break-even; line_source says where the
-    line really came from. Confirm the line in the PrizePicks app before playing it."""
+    """DraftKings lines in the props format predict reads (bookmaker 'draftkings', with DK's American prices)."""
     names, out = player_names(g["sport"]), []
     for r in rows:
         mk, name = DK_MARKET[g["sport"]].get(r["stat"]), names.get(int(r["pid"]))
@@ -232,7 +230,7 @@ def dk_as_props(g, rows, at):
             continue
         for side, px in (("Over", r.get("over")), ("Under", r.get("under"))):
             out.append({"player_name": name, "stat_type": mk, "market": mk, "line_score": r["line"], "side": side,
-                        "price": px, "multiplier": None, "bookmaker": "prizepicks", "line_source": "draftkings",
+                        "price": px, "multiplier": None, "bookmaker": "draftkings",
                         "game": game_label(g), "start_time": g["commence_time"], "pulled_at": at})
     return out
 
@@ -318,7 +316,21 @@ def pull_dk(g, checkpoint, cps):
     props = dk_as_props(g, rows, at)
     if props:
         merge_csv(os.path.join(d, "props_from_dk.csv"), props, lambda r: (r["game"], r["start_time"]))
+        write_latest(g["sport"])
     return len(rows)
+
+
+def write_latest(sport):
+    """data/lines/<sport>/latest_props.csv: the newest DraftKings lines for every game that hasn't started.
+    This is what `nba_sim.py predict` / `sim.py predict` read by default."""
+    import pandas as pd
+    files = sorted(glob.glob(os.path.join(OUT, sport, "*", "props_from_dk.csv")))
+    if not files:
+        return
+    d = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
+    d = d[pd.to_datetime(d.start_time, utc=True) > pd.Timestamp.now(tz="UTC")]
+    d = d.assign(bookmaker="draftkings").drop(columns=["line_source"], errors="ignore")
+    d.to_csv(os.path.join(OUT, sport, "latest_props.csv"), index=False)
 
 
 # ---------------------------------------------------------------- PrizePicks etc. (The Odds API, credits)

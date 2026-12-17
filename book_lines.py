@@ -11,7 +11,8 @@ import numpy as np
 import pandas as pd
 
 BOOK_LABEL = {"prizepicks": "PrizePicks", "underdog": "Underdog", "pick6": "DK Pick6", "parlayplay": "ParlayPlay",
-              "dabble_us_dfs": "Dabble", "betr_us_dfs": "Betr", "fliff": "Fliff"}
+              "dabble_us_dfs": "Dabble", "betr_us_dfs": "Betr", "fliff": "Fliff",
+              "draftkings": "DraftKings"}
 # Sites that pay by multiplier; any other bookmaker (Fliff) is a sportsbook whose American price matters.
 DFS_BOOKS = {"prizepicks", "underdog", "pick6", "parlayplay", "dabble_us_dfs", "betr_us_dfs"}
 

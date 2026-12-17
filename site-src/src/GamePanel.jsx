@@ -34,7 +34,8 @@ export function ProbBar({ p }) {
   );
 }
 
-// Every pick'em site's (and Fliff's) line for this prop, ranked by the sim's chance of hitting there.
+// Every site's line for this prop, ranked by the sim's chance of hitting there (shown when 2+ sites post it).
+// eslint-disable-next-line no-unused-vars -- kept for multi-site pulls; the map shows DraftKings only
 function BookLines({ p }) {
   if (!p.books || p.books.length < 2) return null;
   const best = p.books[0];
@@ -97,6 +98,10 @@ function LineMove({ p }) {
   );
 }
 
+// DraftKings' price on the sim's pick, and the hit rate that price needs to break even.
+const dkBook = p => p.books?.find(b => b.book === 'draftkings' && b.price != null);
+const breakEven = price => (price < 0 ? -price / (-price + 100) : 100 / (price + 100));
+
 function PropRow({ p }) {
   const t = tier(p.edge);
   return (
@@ -119,9 +124,9 @@ function PropRow({ p }) {
         </div>
       </div>
       <ProbBar p={p} />
-      <BookLines p={p} />
       <LineMove p={p} />
       <div className="prop-meta">
+        {dkBook(p) && (() => { const b = dkBook(p); return <span title="DraftKings' American odds on the sim's pick, and the hit rate those odds need to break even">DraftKings <b>{b.price > 0 ? `+${b.price}` : b.price}</b> · needs {pct(breakEven(b.price))}</span>; })()}
         <span>Sim average <b>{num(p.mean)}</b></span>
         {p.median != null && <span>Median <b>{num(p.median)}</b></span>}
         {p.result && (
@@ -289,7 +294,7 @@ export default function GamePanel({ game: g, week, kind, theme, onClose }) {
           )}
         </div>
         {kind === 'backtest' && g.props.length > 0 && (
-          <p className="proxy-note small">Graded against stand-in lines (each player’s median of his previous 8 games), not real PrizePicks lines. The sim only used what was known before kickoff.</p>
+          <p className="proxy-note small">Graded against stand-in lines (each player’s median of his previous 8 games), not real DraftKings lines. The sim only used what was known before kickoff.</p>
         )}
         {g.props.length === 0 && kind !== 'live' ? (
           <div className="empty">
@@ -300,8 +305,8 @@ export default function GamePanel({ game: g, week, kind, theme, onClose }) {
           </div>
         ) : g.props.length === 0 ? (
           <div className="empty">
-            <p><strong>No predictions for this game yet.</strong> Lines usually post a few days before kickoff. On your Mac, run:</p>
-            <pre><code>python3 fetch_odds_api.py --team {g.home} --out data/props_{g.home.toLowerCase()}.csv{'\n'}python3 sim.py predict --props data/props_{g.home.toLowerCase()}.csv --team {g.home}</code></pre>
+            <p><strong>No predictions for this game yet.</strong> The Mac pulls DraftKings props on its own 2 days, 1 day and 6 hours before kickoff; then run:</p>
+            <pre><code>python3 sim.py predict --team {g.home}</code></pre>
             <p className="muted small">The map updates itself after each predict run. Refresh this page to see it.</p>
           </div>
         ) : (

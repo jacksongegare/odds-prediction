@@ -754,7 +754,7 @@ def predict(args):
     names = team_names(sched)
     pp = drop_started(load_props(args.props), args.include_started)
     if not len(pp):
-        sys.exit(f"{args.props} has no lines for games that haven't started. Pull fresh lines (fetch_odds_api_nba.py) "
+        sys.exit(f"{args.props} has no lines for games that haven't started. Pull fresh lines (pull_lines.py run --now) "
                  "or pass the right file with --props.")
     want = {names.get(t.upper(), names.get(t, t.upper())) for t in (args.team or [])}
     print(f"Slate: {gdate:%a %b %d}, {len(games)} games. Ratings use box scores through {pd.Timestamp(EPOCH + pd.Timedelta(days=int(D['pl'].t.max()))).date()}.")
@@ -1163,7 +1163,7 @@ def main():
     b.add_argument("--lines", choices=["proxy", "espn"], default="proxy",
                    help="espn: grade against real sportsbook lines from fetch_espn_lines.py instead of stand-in lines")
     b.set_defaults(n_sims=2000)
-    p = sub.add_parser("predict"); p.add_argument("--props", default="data/nba_odds_props.csv")
+    p = sub.add_parser("predict"); p.add_argument("--props", default="data/lines/nba/latest_props.csv")
     p.add_argument("--out", help='comma-separated players who are out, e.g. "LeBron James, Anthony Davis"')
     p.add_argument("--play", help="comma-separated players to keep even though the injury report lists them Out")
     p.add_argument("--date", help="slate date YYYY-MM-DD (default: next day with games)")

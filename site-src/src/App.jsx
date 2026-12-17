@@ -273,7 +273,7 @@ function Site({ theme, toggleTheme }) {
             <aside className="note" aria-label="How past weeks are graded">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" strokeWidth="1.8" /><path d="M12 11v6M12 7.5v.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
               <p>
-                <strong>These are stand-in lines, not real PrizePicks lines.</strong> Past PrizePicks lines aren’t saved anywhere free, so each prop is set at the player’s median from his previous 8 games (TDs at 0.5, pass TDs at 1.5). Real lines are sharper, so expect lower hit rates against them. The sim saw only stats, injury reports and weather from before each game. The Odds API’s historical odds (a paid plan) could supply the real past lines.
+                <strong>These are stand-in lines, not real DraftKings lines.</strong> So each prop is set at the player’s median from his previous 8 games (TDs at 0.5, pass TDs at 1.5). Real lines are sharper, so expect lower hit rates against them. The sim saw only stats, injury reports and weather from before each game. The Odds API’s historical odds (a paid plan) could supply the real past lines.
               </p>
               <label className="switch">
                 <input type="checkbox" checked={noTd} onChange={e => setNoTd(e.target.checked)} />
@@ -425,14 +425,14 @@ function Site({ theme, toggleTheme }) {
           </div>
           <ol className="steps">
             <li><h3>Pull stats, injuries and schedule</h3><CopyBlock text="python3 fetch_nflverse.py --seasons 2026" /></li>
-            <li><h3>This week: get lines and simulate</h3><CopyBlock text={'python3 fetch_odds_api.py\npython3 sim.py predict'} /></li>
+            <li><h3>This week: simulate on DraftKings’ lines (pulled automatically 2 days, 1 day and 6 hours out)</h3><CopyBlock text={'python3 pull_lines.py status\npython3 sim.py predict'} /></li>
             <li><h3>Past weeks: regrade the season</h3><CopyBlock text={`python3 sim.py backtest --seasons ${DATA.season}\npython3 sim.py site --open`} /></li>
           </ol>
         </section>
       </main>
 
       <footer className="footer">
-        <p>Schedule, scores, injuries and stats from nflverse. Live lines from The Odds API (PrizePicks); past weeks use stand-in lines. Probabilities come from sim.py and are estimates, not guarantees.</p>
+        <p>Schedule, scores, injuries and stats from nflverse. Live lines from DraftKings via ESPN; past weeks use stand-in lines. Probabilities come from sim.py and are estimates, not guarantees.</p>
         <p className="muted">Built with React, GSAP, Lenis and components from React Bits (© David Haz, MIT + Commons Clause). Map: US Census Bureau via us-atlas.</p>
       </footer>
 

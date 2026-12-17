@@ -279,7 +279,7 @@ function Site({ theme, toggleTheme }) {
             <aside className="note" aria-label="How past weeks are graded">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" strokeWidth="1.8" /><path d="M12 11v6M12 7.5v.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
               <p>
-                <strong>These are stand-in lines, not real PrizePicks lines.</strong> Past PrizePicks lines aren’t saved anywhere free, so each prop is set at the player’s median from his previous 10 games. Medians sit low for points and threes, so unders hit more often than they would against real lines; expect lower hit rates against PrizePicks. The sim saw only box scores from before each game and that night’s active roster. Games you ran <code>nba_sim.py predict</code> on are graded against your real lines instead.
+                <strong>These are stand-in lines, not real DraftKings lines.</strong> So each prop is set at the player’s median from his previous 10 games. Medians sit low for points and threes, so unders hit more often than they would against real lines; expect lower hit rates against DraftKings. The sim saw only box scores from before each game and that night’s active roster. Games you ran <code>nba_sim.py predict</code> on are graded against your real lines instead.
               </p>
             </aside>
           )}
@@ -403,14 +403,14 @@ function Site({ theme, toggleTheme }) {
           </div>
           <ol className="steps">
             <li><h3>Every morning: box scores, injuries, schedule</h3><CopyBlock text={`python3 fetch_nba.py --seasons ${DATA.season - 1} ${DATA.season}`} /></li>
-            <li><h3>Game day: get lines and simulate</h3><CopyBlock text={'python3 fetch_odds_api_nba.py --list\npython3 fetch_odds_api_nba.py\npython3 nba_sim.py predict'} /></li>
+            <li><h3>Game day: simulate on DraftKings’ lines (pulled automatically 2 days, 1 day and 6 hours out)</h3><CopyBlock text={'python3 pull_lines.py status\npython3 nba_sim.py predict'} /></li>
             <li><h3>Next day: pull box scores; picks grade themselves</h3><CopyBlock text={`python3 fetch_nba.py --seasons ${DATA.season}\npython3 nba_sim.py site --open`} /></li>
           </ol>
         </section>
       </main>
 
       <footer className="footer">
-        <p>Schedule, scores and box scores from ESPN via hoopR (sportsdataverse); injuries from ESPN. Live lines from The Odds API (PrizePicks); past games use stand-in lines unless you predicted them. Probabilities come from nba_sim.py and are estimates, not guarantees.</p>
+        <p>Schedule, scores and box scores from ESPN via hoopR (sportsdataverse); injuries from ESPN. Live lines from DraftKings via ESPN; past games use stand-in lines unless you predicted them. Probabilities come from nba_sim.py and are estimates, not guarantees.</p>
         <p className="muted">Built with React, GSAP, Lenis and components from React Bits (© David Haz, MIT + Commons Clause). Map: US Census Bureau via us-atlas.</p>
       </footer>
 

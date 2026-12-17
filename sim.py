@@ -861,7 +861,7 @@ def predict(args):
     rng = np.random.default_rng(args.seed)
     pp = drop_started(load_props(args.props), args.include_started)
     if not len(pp):
-        sys.exit(f"{args.props} has no lines for games that haven't started. Pull fresh lines (fetch_odds_api.py) "
+        sys.exit(f"{args.props} has no lines for games that haven't started. Pull fresh lines (pull_lines.py run --now) "
                  "or pass the right file with --props.")
     want = {TEAM_FIX.get(t.upper(), t.upper()) for t in (args.team or [])}
     out_names = {norm(x) for x in (args.out or "").split(",") if x.strip()}
@@ -1281,7 +1281,7 @@ def main():
     b.add_argument("--actives", choices=["actual", "report", "recent"], default="report",
                    help="actual = players who really played (clean calibration test); "
                         "report = last 2 games minus Out/Doubtful on the injury report (what you know pregame)")
-    p = sub.add_parser("predict"); p.add_argument("--props", default="data/odds_api_props.csv")
+    p = sub.add_parser("predict"); p.add_argument("--props", default="data/lines/nfl/latest_props.csv")
     p.add_argument("--out", help='comma-separated players who are out, e.g. "Puka Nacua, Kyren Williams"')
     p.add_argument("--play", help="comma-separated players to keep even though the injury report lists them Out/Doubtful")
     p.add_argument("--no-weather", action="store_true", help="skip the weather forecast")

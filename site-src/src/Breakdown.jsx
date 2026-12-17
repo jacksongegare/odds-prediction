@@ -20,7 +20,7 @@ function Row({ label, t }) {
     <tr>
       <th scope="row">{label}</th>
       <td>{t.n}</td>
-      <td className={t.rate == null || t.n < 5 ? '' : t.rate >= 0.577 ? 'bd-good' : t.rate < 0.5 ? 'bd-bad' : ''}>{pct(t.rate, 1)}</td>
+      <td className={t.rate == null || t.n < 5 ? '' : t.rate >= 0.524 ? 'bd-good' : t.rate < 0.5 ? 'bd-bad' : ''}>{pct(t.rate, 1)}</td>
       <td className="muted">{pct(t.exp, 1)}</td>
     </tr>
   );
@@ -66,7 +66,7 @@ export default function Breakdown({ props, scope }) {
           <Row key="u6" label="Under, 60%+" t={tally(graded.filter(p => p.pick === 'UNDER' && p.edge >= 0.6))} />,
         ]} />
       </div>
-      <p className="bd-note muted">“Sim said” is the average probability the sim gave those picks. When “Hit” is close to it, the sim is calibrated. Green clears 57.7%, the break-even for a 2-pick power play. Everything here is graded against stand-in lines (each player’s median of his previous 8 games; TDs at 0.5, pass TDs at 1.5), not real PrizePicks lines.</p>
+      <p className="bd-note muted">“Sim said” is the average probability the sim gave those picks. When “Hit” is close to it, the sim is calibrated. Green clears 52.4%, the break-even for a standard -110 bet. Everything here is graded against stand-in lines (each player’s median of his previous 8 games; TDs at 0.5, pass TDs at 1.5), not real DraftKings lines.</p>
     </div>
   );
 }

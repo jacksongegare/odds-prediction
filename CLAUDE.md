@@ -17,6 +17,8 @@ and a ranked picks list. README.md has the full detail and the backtest numbers;
 - **Never pair the over and the under of the same player** in a slip or picks list.
 - Don't disturb a live NBA slate: games usually tip around 6 PM Central. Don't rewrite tonight's prediction or
   picks files or rebuild the site mid-slate unless asked.
+- **The sites show DraftKings lines only** (Jackson, 2026-12-17): predict defaults to pull_lines.py's DK props.
+  PrizePicks via The Odds API is opt-in (`pull_lines.py run --now --team X --sources odds`, `--props <file>`).
 - Odds API credits are limited (free plan, 500/month). Prefer `--list` (free), `--team`, `--max-events 1` or fewer
   `--markets` when testing.
 - Seasons are named by the year they end (NBA 2027 = 2026-27).
@@ -47,9 +49,8 @@ Python 3.9 (macOS built-in), `pandas` and `pyarrow` (see requirements.txt).
 
 ```
 python3 fetch_nba.py --seasons 2027                 # last night's box scores + today's injuries
-python3 fetch_odds_api_nba.py --list                # free: tonight's games, credits left
-python3 fetch_odds_api_nba.py                       # all sites' lines -> data/nba_odds_props.csv (~5 credits/game)
-python3 nba_sim.py predict --props data/nba_odds_props.csv   # refreshes injuries + DK lines if 45+ min old
+python3 pull_lines.py status                        # DK lines pulled automatically 48/24/6 h before each game (free)
+python3 nba_sim.py predict                          # reads data/lines/nba/latest_props.csv (DraftKings lines)
 python3 picks.py --sport nba                        # best leg per player, priced off DraftKings
 python3 nba_sim.py site                             # rebuild site-nba/data.js (predict also does this)
 # next morning, after fetch_nba.py:
@@ -63,8 +64,8 @@ picks.py flags legs whose site line is 1.5+ from DraftKings' (likely stale) and 
 
 ```
 python3 fetch_nflverse.py --seasons 2026            # stats, injury report, schedule
-python3 fetch_odds_api.py                           # pregame lines (--team SF --out data/props_sf.csv for one game)
-python3 sim.py predict                              # --out / --play to override the injury report
+python3 pull_lines.py status                        # DK lines pulled automatically 48/24/6 h before each game (free)
+python3 sim.py predict                              # reads data/lines/nfl/latest_props.csv; --out / --play for injuries
 python3 picks.py --sport nfl
 python3 sim.py grade --pred data/predictions/<file>.csv   # after the games, after refreshing nflverse
 ```
