@@ -1,8 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import './fonts.css';
+import '@shared/fonts.css';
 import './styles.css';
-import './futuristic.css';
+import '@shared/futuristic.css';
 import App from './App.jsx';
 
 createRoot(document.getElementById('root')).render(

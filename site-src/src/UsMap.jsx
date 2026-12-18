@@ -3,7 +3,7 @@ import { geoAlbersUsa, geoPath } from 'd3-geo';
 import { feature, merge, mesh } from 'topojson-client';
 import us from 'us-atlas/states-albers-10m.json';
 import { gsap } from 'gsap';
-import { HoloDefs } from './HoloLayer.jsx';
+import { HoloDefs } from '@shared/HoloLayer.jsx';
 import { useGSAP } from '@gsap/react';
 import { team } from './teams.js';
 import { kickoff } from './format.js';

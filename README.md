@@ -106,6 +106,8 @@ The Odds API's historical odds endpoint (paid plan) could supply real past lines
 
 To change the design, edit `site-src/` (React + GSAP + Lenis + React Bits) and rebuild:
 `cd site-src && npm install && npx vite build && cp dist/index.html ../site/index.html`.
+Pieces both maps use (React Bits effects, HoloLayer, fonts.css, futuristic.css) live in `site-shared/` and are
+imported as `@shared/...`; a change there shows up in both maps once each is rebuilt.
 
 ---
 
@@ -184,7 +186,7 @@ opt-in, but its hit rates (~69% at 60%+) were an artifact of weak stand-in lines
 **Map (site-nba/index.html):** every game at its arena (Toronto included; Paris, Manchester and Mexico City listed
 under "Abroad"), a tab per week (Monday-Sunday) and day tabs inside it. Finished games show graded picks: your real
 lines if you predicted them, otherwise the backtest against real closing lines (book + sim tilt). Upcoming games show the latest predictions; Q marks
-questionable/day-to-day players. To change the design: `cd site-src-nba && npm install && npx vite build && cp dist/index.html ../site-nba/index.html`.
+questionable/day-to-day players. To change the design: `cd site-src-nba && npm install && npx vite build && cp dist/index.html ../site-nba/index.html`. Shared pieces are in `site-shared/` (see the NFL map above).
 
 ## Kalshi (read-only)
 

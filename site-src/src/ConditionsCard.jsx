@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
-import PixelSnow from './reactbits/PixelSnow.jsx';
-import Threads from './reactbits/Threads.jsx';
+import PixelSnow from '@shared/reactbits/PixelSnow.jsx';
+import Threads from '@shared/reactbits/Threads.jsx';
 import WxIcon from './WxIcon.jsx';
 import { compass, windAngle } from './weather.js';
 import { roofLabel } from './format.js';
