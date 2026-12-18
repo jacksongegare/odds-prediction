@@ -71,6 +71,7 @@
     const more = $(".more", li);
     const add = (k, v) => { const dt = document.createElement("dt"); dt.textContent = k; const dd = document.createElement("dd"); dd.textContent = v; more.append(dt, dd); };
     if (p.proj != null) add("Projection", `${p.proj} ${p.stat}`);
+    if (p.news) add("Check news", p.news);
     add("Price", p.priceEst ? `${p.price} (assumed; ESPN has no NFL prices)` : `${p.price} at DraftKings`);
     add("Win chance", `${pct(p.p, 1)} vs ${pct(p.breakeven, 1)} to break even`);
     add("Stake", neg ? "No bet" : `${pct(p.stake, 1)} of bankroll (quarter-Kelly), or 1 unit flat`);

@@ -7,7 +7,8 @@ FORCE="${FORCE:-0}"
 
 python3 pull_lines.py run --now --no-box || echo "line pull had errors"
 
-hash_now=$(cat data/lines/*/latest_props.csv 2>/dev/null | cut -d, -f1-6 | sort | sha1sum | cut -c1-12)
+# players_out.txt is in the hash so editing it re-runs the sims on the next refresh
+hash_now=$( (cat data/lines/*/latest_props.csv 2>/dev/null | cut -d, -f1-6 | sort; cat players_out.txt 2>/dev/null) | sha1sum | cut -c1-12)
 hash_old=$(cat data/lines/.last_hash 2>/dev/null || echo none)
 echo "lines hash: $hash_old -> $hash_now"
 date -u +%Y-%m-%dT%H:%M:%SZ > data/lines/.last_check

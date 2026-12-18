@@ -52,6 +52,10 @@ python3 nba_sim.py site                             # rebuild site-nba/data.js (
 python3 nba_sim.py grade --pred data/nba_predictions/<file>.csv
 ```
 
+Players who are out but not on the injury report (retired, personal, late scratch): add them to `players_out.txt`
+(both sims read it; editing it re-runs the cloud job). The NFL sim flags props as "Check news" when a team's lead
+RB or WR/TE has no DraftKings props while teammates do.
+
 Useful predict flags: `--team LAL`, `--out "Name, Name"`, `--play "Name"`, `--date YYYY-MM-DD`, `--no-refresh`.
 
 ## Weekly NFL flow (before kickoff)

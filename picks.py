@@ -79,6 +79,8 @@ def score(pr):
         po, pu, push = float(r.p_over), float(r.p_under), float(getattr(r, "p_push", 0) or 0)
         q = str(getattr(r, "questionable", "") or "")
         q = "" if q in ("nan", "False", "0", "0.0") else "Q"
+        news = getattr(r, "news", "")
+        news = news if isinstance(news, str) else ""
         px_o, px_u = dk_prices(getattr(r, "books", None))
         est = px_o is None
         if est:
@@ -93,7 +95,8 @@ def score(pr):
             kelly = max((p_c * (dec - 1) - (1 - p_c)) / (dec - 1), 0) / 4
             rows.append(dict(sport=r.sport, player=r.player, team=r.team, opp=r.opp, stat=r.stat, line=r.line,
                              side=side, price=f"{int(px):+d}", price_est=est, p=p_c, breakeven=implied(px),
-                             ev=ev, kelly=min(kelly, 0.02), q=q, sim_mean=r.sim_mean, start=r.start, src=r.src))
+                             ev=ev, kelly=min(kelly, 0.02), q=q, sim_mean=r.sim_mean, start=r.start, src=r.src,
+                             news=news))
     out = pd.DataFrame(rows)
     return out.sort_values("ev", ascending=False) if len(out) else out
 
