@@ -1,0 +1,605 @@
+{
+ "nba:401910132": {
+  "dk": {
+   "24h": {
+    "at": "2026-12-18T01:30:13+00:00",
+    "missed": true
+   },
+   "48h": {
+    "at": "2026-12-18T01:30:13+00:00",
+    "missed": true
+   },
+   "6h": {
+    "at": "2026-12-18T01:30:14+00:00",
+    "props": 95
+   },
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:14+00:00",
+    "props": 95
+   }
+  },
+  "game": "Atlanta Hawks @ Denver Nuggets",
+  "sport": "nba",
+  "start": "2026-12-18T02:00:00Z"
+ },
+ "nba:401910133": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:14+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:14+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:14+00:00"
+  },
+  "game": "Oklahoma City Thunder @ Charlotte Hornets",
+  "sport": "nba",
+  "start": "2026-12-19T00:00:00Z"
+ },
+ "nba:401910134": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:15+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:15+00:00"
+  },
+  "game": "LA Clippers @ Miami Heat",
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "nba:401910135": {
+  "dk": {
+   "24h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "props": 48
+   },
+   "48h": {
+    "at": "2026-12-18T01:30:14+00:00",
+    "missed": true
+   },
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "props": 48
+   }
+  },
+  "game": "New York Knicks @ Washington Wizards",
+  "sport": "nba",
+  "start": "2026-12-19T00:00:00Z"
+ },
+ "nba:401910136": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:15+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:15+00:00"
+  },
+  "game": "Utah Jazz @ Boston Celtics",
+  "sport": "nba",
+  "start": "2026-12-19T00:30:00Z"
+ },
+ "nba:401910137": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:15+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:15+00:00"
+  },
+  "game": "Orlando Magic @ Brooklyn Nets",
+  "sport": "nba",
+  "start": "2026-12-19T00:30:00Z"
+ },
+ "nba:401910138": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:15+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:15+00:00"
+  },
+  "game": "Cleveland Cavaliers @ Detroit Pistons",
+  "sport": "nba",
+  "start": "2026-12-19T00:30:00Z"
+ },
+ "nba:401910139": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:15+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:15+00:00"
+  },
+  "game": "Golden State Warriors @ Toronto Raptors",
+  "sport": "nba",
+  "start": "2026-12-19T00:00:00Z"
+ },
+ "nba:401910140": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:15+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:15+00:00"
+  },
+  "game": "Houston Rockets @ Memphis Grizzlies",
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "nba:401910141": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:15+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:15+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:15+00:00"
+  },
+  "game": "Phoenix Suns @ Milwaukee Bucks",
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "nba:401910142": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:16+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:16+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Los Angeles Lakers @ Minnesota Timberwolves",
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "nba:401910143": {
+  "dk": {
+   "24h": {
+    "at": "2026-12-18T01:30:16+00:00",
+    "props": 99
+   },
+   "48h": {
+    "at": "2026-12-18T01:30:16+00:00",
+    "missed": true
+   },
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:16+00:00",
+    "props": 99
+   }
+  },
+  "game": "Sacramento Kings @ New Orleans Pelicans",
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "nba:401910144": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:16+00:00",
+    "missed": true
+   }
+  },
+  "dk_first_try": {
+   "24h": "2026-12-18T01:30:16+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Chicago Bulls @ San Antonio Spurs",
+  "sport": "nba",
+  "start": "2026-12-19T01:00:00Z"
+ },
+ "nba:401910145": {
+  "dk": {},
+  "dk_first_try": {
+   "48h": "2026-12-18T01:30:16+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Portland Trail Blazers @ Charlotte Hornets",
+  "sport": "nba",
+  "start": "2026-12-19T23:00:00Z"
+ },
+ "nba:401910146": {
+  "dk": {},
+  "dk_first_try": {
+   "48h": "2026-12-18T01:30:16+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Orlando Magic @ Atlanta Hawks",
+  "sport": "nba",
+  "start": "2026-12-20T00:00:00Z"
+ },
+ "nba:401910147": {
+  "dk": {},
+  "dk_first_try": {
+   "48h": "2026-12-18T01:30:16+00:00",
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Chicago Bulls @ Dallas Mavericks",
+  "sport": "nba",
+  "start": "2026-12-20T01:00:00Z"
+ },
+ "nba:401910148": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Los Angeles Lakers @ Denver Nuggets",
+  "sport": "nba",
+  "start": "2026-12-20T02:00:00Z"
+ },
+ "nba:401910149": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Washington Wizards @ Brooklyn Nets",
+  "sport": "nba",
+  "start": "2026-12-20T20:00:00Z"
+ },
+ "nba:401910150": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:16+00:00"
+  },
+  "game": "Houston Rockets @ Toronto Raptors",
+  "sport": "nba",
+  "start": "2026-12-20T20:30:00Z"
+ },
+ "nba:401910151": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Phoenix Suns @ Memphis Grizzlies",
+  "sport": "nba",
+  "start": "2026-12-20T21:00:00Z"
+ },
+ "nba:401910152": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Utah Jazz @ Cleveland Cavaliers",
+  "sport": "nba",
+  "start": "2026-12-20T23:00:00Z"
+ },
+ "nba:401910153": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Sacramento Kings @ Miami Heat",
+  "sport": "nba",
+  "start": "2026-12-20T23:00:00Z"
+ },
+ "nba:401910154": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Oklahoma City Thunder @ Atlanta Hawks",
+  "sport": "nba",
+  "start": "2026-12-21T00:00:00Z"
+ },
+ "nba:401910155": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "San Antonio Spurs @ New Orleans Pelicans",
+  "sport": "nba",
+  "start": "2026-12-21T00:00:00Z"
+ },
+ "nba:401910156": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Detroit Pistons @ Boston Celtics",
+  "sport": "nba",
+  "start": "2026-12-21T01:00:00Z"
+ },
+ "nba:401910157": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Golden State Warriors @ Milwaukee Bucks",
+  "sport": "nba",
+  "start": "2026-12-21T01:00:00Z"
+ },
+ "nba:401910158": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Indiana Pacers @ LA Clippers",
+  "sport": "nba",
+  "start": "2026-12-21T03:00:00Z"
+ },
+ "nba:401910159": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Philadelphia 76ers @ Charlotte Hornets",
+  "sport": "nba",
+  "start": "2026-12-22T00:00:00Z"
+ },
+ "nba:401910160": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "New York Knicks @ Cleveland Cavaliers",
+  "sport": "nba",
+  "start": "2026-12-22T00:00:00Z"
+ },
+ "nba:401910161": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Sacramento Kings @ Orlando Magic",
+  "sport": "nba",
+  "start": "2026-12-22T00:00:00Z"
+ },
+ "nba:401910162": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Portland Trail Blazers @ Brooklyn Nets",
+  "sport": "nba",
+  "start": "2026-12-22T00:30:00Z"
+ },
+ "nba:401910163": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Chicago Bulls @ Miami Heat",
+  "sport": "nba",
+  "start": "2026-12-22T00:30:00Z"
+ },
+ "nba:401910164": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Phoenix Suns @ Minnesota Timberwolves",
+  "sport": "nba",
+  "start": "2026-12-22T01:00:00Z"
+ },
+ "nba:401910165": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Memphis Grizzlies @ New Orleans Pelicans",
+  "sport": "nba",
+  "start": "2026-12-22T01:00:00Z"
+ },
+ "nba:401910166": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Milwaukee Bucks @ San Antonio Spurs",
+  "sport": "nba",
+  "start": "2026-12-22T01:00:00Z"
+ },
+ "nba:401910167": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Indiana Pacers @ Los Angeles Lakers",
+  "sport": "nba",
+  "start": "2026-12-22T03:00:00Z"
+ },
+ "nba:401910168": {
+  "dk": {},
+  "dk_first_try": {
+   "manual 12-17 19:30": "2026-12-18T01:30:17+00:00"
+  },
+  "game": "Denver Nuggets @ LA Clippers",
+  "sport": "nba",
+  "start": "2026-12-22T03:30:00Z"
+ },
+ "nfl:401873125": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:18+00:00",
+    "props": 55
+   },
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:18+00:00",
+    "props": 55
+   }
+  },
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "sport": "nfl",
+  "start": "2026-12-19T22:00:00Z"
+ },
+ "nfl:401873126": {
+  "dk": {
+   "48h": {
+    "at": "2026-12-18T01:30:18+00:00",
+    "props": 70
+   },
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:19+00:00",
+    "props": 70
+   }
+  },
+  "game": "Chicago Bears @ Buffalo Bills",
+  "sport": "nfl",
+  "start": "2026-12-20T01:20:00Z"
+ },
+ "nfl:401873127": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:20+00:00",
+    "props": 35
+   }
+  },
+  "game": "Atlanta Falcons @ Washington Commanders",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873128": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:20+00:00",
+    "props": 65
+   }
+  },
+  "game": "Baltimore Ravens @ Pittsburgh Steelers",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873129": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:21+00:00",
+    "props": 62
+   }
+  },
+  "game": "Cincinnati Bengals @ Carolina Panthers",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873130": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:19+00:00",
+    "props": 34
+   }
+  },
+  "game": "Cleveland Browns @ New York Giants",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873131": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:19+00:00",
+    "props": 44
+   }
+  },
+  "game": "Indianapolis Colts @ Tennessee Titans",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873132": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:21+00:00",
+    "props": 35
+   }
+  },
+  "game": "Jacksonville Jaguars @ Houston Texans",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873133": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:19+00:00",
+    "props": 32
+   }
+  },
+  "game": "Miami Dolphins @ Green Bay Packers",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873134": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:20+00:00",
+    "props": 51
+   }
+  },
+  "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+  "sport": "nfl",
+  "start": "2026-12-20T18:00:00Z"
+ },
+ "nfl:401873135": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:22+00:00",
+    "props": 49
+   }
+  },
+  "game": "New York Jets @ Arizona Cardinals",
+  "sport": "nfl",
+  "start": "2026-12-20T21:05:00Z"
+ },
+ "nfl:401873136": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:23+00:00",
+    "props": 52
+   }
+  },
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "sport": "nfl",
+  "start": "2026-12-20T21:25:00Z"
+ },
+ "nfl:401873137": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:22+00:00",
+    "props": 58
+   }
+  },
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "sport": "nfl",
+  "start": "2026-12-20T21:25:00Z"
+ },
+ "nfl:401873138": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:24+00:00",
+    "props": 52
+   }
+  },
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "sport": "nfl",
+  "start": "2026-12-21T01:20:00Z"
+ },
+ "nfl:401873139": {
+  "dk": {
+   "manual 12-17 19:30": {
+    "at": "2026-12-18T01:30:24+00:00",
+    "props": 54
+   }
+  },
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "sport": "nfl",
+  "start": "2026-12-22T01:15:00Z"
+ }
+}
