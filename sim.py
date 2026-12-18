@@ -27,7 +27,7 @@ Commands (run from the odds-prediction folder):
   python3 sim.py backtest --seasons 2024 2025      # vs real DraftKings/ESPN BET closing lines; pregame info only
   python3 sim.py backtest --seasons 2024 2025 --lines proxy    # vs stand-in lines instead (inflated hit rates)
   python3 sim.py backtest --seasons 2024 2025 --actives actual   # cheat: knows exactly who played
-  python3 sim.py predict --props data/odds_api_props.csv [--out "Player A, Player B"] [--play "Player C"]
+  python3 sim.py predict --props data/lines/nfl/latest_props.csv [--out "Player A, Player B"] [--play "Player C"]
   python3 sim.py grade   --pred data/predictions/<file>.csv   # after the games, adds results
 """
 import argparse, datetime as dt, glob, os, re, sys
@@ -726,7 +726,7 @@ def report(bt):
         m = side_p >= th
         if m.sum():
             print(f"  >= {th:.0%}: {m.sum():>5} picks, hit {hit[m].mean():6.1%}  (sim expected {side_p[m].mean():5.1%})")
-    print("  (PrizePicks 2-pick power play breaks even at 57.7% per leg; 6-pick flex ~54.2%.)")
+    print("  (A DraftKings prop at -110 breaks even at 52.4%; at -115, 53.5%.)")
 
     print("\n=== Full-distribution check (PIT): share of actual results in each sim decile; ideal is 10% each ===")
     for stat, g in bt.groupby("stat"):

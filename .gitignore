@@ -3,7 +3,6 @@
 .env.*
 *.pem
 *.key
-kalshi_key*
 
 # Python / Node / OS
 __pycache__/
@@ -23,7 +22,7 @@ site/data.js
 site-nba/data.js
 
 # Small track-record folders ARE tracked:
-# data/predictions/, data/nba_predictions/, data/picks/, data/kalshi/
+# data/predictions/, data/nba_predictions/, data/picks/
 
 # Scheduled line pulls (pull_lines.py): snapshots, record, log
 data/lines/

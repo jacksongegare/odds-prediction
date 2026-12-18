@@ -1,6 +1,5 @@
 """Pull each game's DraftKings prop lines 2 days, 1 day and 6 hours before it starts (free, from ESPN), and track how
 the lines move between those pulls. NBA and NFL. Meant to run every 15 minutes from launchd; also works by hand.
-PrizePicks lines from The Odds API (costs credits) are optional: add --sources dk odds, or pull one game by hand.
 
 Games come from ESPN's scoreboard (free, no key), 4 days ahead. For each game and each checkpoint (default 48, 24
 and 6 hours before start) there is one DraftKings pull, made the first time a run lands in that checkpoint's
@@ -19,7 +18,6 @@ Output, per sport and US Eastern game date:
   data/lines/<sport>/<YYYY-MM-DD>/dk_moves.csv        per prop: line at each checkpoint, change, which side it favors
   data/lines/<sport>/<YYYY-MM-DD>/props_from_dk.csv   latest DK lines in the props format predict reads
   data/lines/<sport>/latest_props.csv                 those lines for every game not started yet (predict's default)
-  data/lines/<sport>/<YYYY-MM-DD>/odds_props.csv      PrizePicks etc. from The Odds API, only if pulled
   data/lines/scheduler.log                            what the automatic runs did
 
 Usage:
@@ -27,7 +25,6 @@ Usage:
   python3 pull_lines.py run                      # pull whatever is due now (what launchd runs)
   python3 pull_lines.py run --dry-run            # show what would be pulled
   python3 pull_lines.py run --now --team LAL     # extra DraftKings pull for a game right now
-  python3 pull_lines.py run --now --team LAL --sources odds   # PrizePicks for one game now (~5 credits NBA, ~9 NFL)
   python3 pull_lines.py grade                    # NBA box scores + site rebuild now (run also does it once a day)
   python3 pull_lines.py moves                    # big DraftKings line moves for games that haven't started
   python3 pull_lines.py mark --date today        # record games as pulled without pulling
@@ -38,8 +35,6 @@ from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import fetch_odds_api as nfl_api            # noqa: E402
-import fetch_odds_api_nba as nba_api        # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 CT = ZoneInfo("America/Chicago")
@@ -47,7 +42,7 @@ OUT = os.path.join(HERE, "data", "lines")
 RECORD = os.path.join(OUT, "pulled.json")
 LABEL = "com.oddsprediction.pull-lines"
 PLIST = os.path.expanduser(f"~/Library/LaunchAgents/{LABEL}.plist")
-SPORTS = {"nba": nba_api, "nfl": nfl_api}
+SPORTS = ["nba", "nfl"]
 ESPN_SB = {"nba": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d}",
            "nfl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={d}"}
 CHECKPOINTS = [48.0, 24.0, 6.0]
@@ -55,13 +50,20 @@ RETRY_EMPTY = dt.timedelta(hours=2)        # keep retrying an empty checkpoint t
 BOX_STATE = os.path.join(OUT, "box_refresh.json")
 BOX_HOURS_CT = (5, 16)                     # daily box-score refresh + site rebuild only 5 AM-4 PM CT (never mid-slate)
 BOX_RETRY = dt.timedelta(hours=2)          # hoopR rebuilds overnight; until last night's games are in, retry this often
+NBA_ABBR = {"ATL": "Hawks", "BOS": "Celtics", "BKN": "Nets", "CHA": "Hornets", "CHI": "Bulls", "CLE": "Cavaliers",
+            "DAL": "Mavericks", "DEN": "Nuggets", "DET": "Pistons", "GS": "Warriors", "GSW": "Warriors", "HOU": "Rockets",
+            "IND": "Pacers", "LAC": "Clippers", "LAL": "Lakers", "MEM": "Grizzlies", "MIA": "Heat", "MIL": "Bucks",
+            "MIN": "Timberwolves", "NO": "Pelicans", "NOP": "Pelicans", "NY": "Knicks", "NYK": "Knicks",
+            "OKC": "Thunder", "ORL": "Magic", "PHI": "76ers", "PHX": "Suns", "POR": "Trail Blazers", "SAC": "Kings",
+            "SA": "Spurs", "SAS": "Spurs", "TOR": "Raptors", "UTAH": "Jazz", "UTA": "Jazz", "WSH": "Wizards",
+            "WAS": "Wizards"}
 NFL_ABBR = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "CAR": "Panthers", "CHI": "Bears",
             "CIN": "Bengals", "CLE": "Browns", "DAL": "Cowboys", "DEN": "Broncos", "DET": "Lions", "GB": "Packers",
             "HOU": "Texans", "IND": "Colts", "JAX": "Jaguars", "KC": "Chiefs", "LV": "Raiders", "LAC": "Chargers",
             "LA": "Rams", "LAR": "Rams", "MIA": "Dolphins", "MIN": "Vikings", "NE": "Patriots", "NO": "Saints",
             "NYG": "Giants", "NYJ": "Jets", "PHI": "Eagles", "PIT": "Steelers", "SF": "49ers", "SEA": "Seahawks",
             "TB": "Buccaneers", "TEN": "Titans", "WAS": "Commanders"}
-# ESPN stat keys -> the Odds API market names that predict/picks read
+# ESPN stat keys -> the market names that predict/picks read
 DK_MARKET = {"nba": {"pts": "player_points", "reb": "player_rebounds", "ast": "player_assists", "fg3m": "player_threes",
                      "pra": "player_points_rebounds_assists", "pr": "player_points_rebounds",
                      "pa": "player_points_assists", "ra": "player_rebounds_assists"},
@@ -186,7 +188,7 @@ def game_label(g):
 
 
 def team_match(g, teams):
-    abbr = nba_api.ABBR if g["sport"] == "nba" else NFL_ABBR
+    abbr = NBA_ABBR if g["sport"] == "nba" else NFL_ABBR
     keys = [abbr.get(t.upper(), t).lower() for t in teams]
     return any(k in g["home_team"].lower() or k in g["away_team"].lower() for k in keys)
 
@@ -340,66 +342,9 @@ def write_latest(sport):
     d.to_csv(os.path.join(OUT, sport, "latest_props.csv"), index=False)
 
 
-# ---------------------------------------------------------------- PrizePicks etc. (The Odds API, credits)
-
-def odds_event(g, key):
-    """The Odds API's id for this game (its event list is free)."""
-    mod = SPORTS[g["sport"]]
-    try:
-        events, (_, remaining) = mod.get("/events", {"apiKey": key})
-    except SystemExit as e:
-        log(f"  Odds API error: {e}")
-        return None, None
-    start = parse(g["commence_time"])
-    for e in events:
-        if e["home_team"].endswith(g["home_nick"]) and e["away_team"].endswith(g["away_nick"]) \
-                and abs(parse(e["commence_time"]) - start) < dt.timedelta(hours=6):
-            return e, int(remaining) if remaining else None
-    return None, int(remaining) if remaining else None
-
-
-def pull_odds(g, key, reserve):
-    """One game's pick'em + Fliff lines. Returns rows saved (0 = none posted, free) or None if skipped/failed."""
-    mod = SPORTS[g["sport"]]
-    e, remaining = odds_event(g, key)
-    if not e:
-        log(f"  {game_label(g)}: not on The Odds API's list yet")
-        return None
-    if remaining is not None and remaining - len(mod.DEFAULT_MARKETS) < reserve:
-        log(f"  {game_label(g)}: skipping PrizePicks, {remaining} credits left and the reserve is {reserve}")
-        return None
-    try:
-        data, (cost, remaining) = mod.get(f"/events/{e['id']}/odds", {
-            "apiKey": key, "bookmakers": ",".join(mod.DEFAULT_BOOKS), "markets": ",".join(mod.DEFAULT_MARKETS),
-            "oddsFormat": "american", "includeMultipliers": "true"})
-    except SystemExit as ex:
-        log(f"  Odds API error: {ex}")
-        return None
-    at, rows, books = stamp(), [], set()
-    for b in data.get("bookmakers", []):
-        books.add(b["key"])
-        for m in b.get("markets", []):
-            for o in m.get("outcomes", []):
-                r = {"player_name": o.get("description")}
-                if g["sport"] == "nfl":
-                    r.update(team="", position="")
-                r.update({"stat_type": mod.STAT_NAMES.get(m["key"], m["key"]), "market": m["key"],
-                          "line_score": o.get("point"), "side": o.get("name"), "price": o.get("price"),
-                          "multiplier": o.get("multiplier"), "bookmaker": b["key"], "game": game_label(g),
-                          "start_time": g["commence_time"], "pulled_at": at})
-                rows.append(r)
-    log(f"  {game_label(g)}: PrizePicks etc. {len(rows)} rows from {sorted(books) or 'no books'}, "
-        f"cost {cost}, credits left {remaining}")
-    if rows:
-        merge_csv(os.path.join(day_dir(g["sport"], g["commence_time"]), "odds_props.csv"), rows,
-                  lambda r: (r["game"], r["start_time"]))
-    return len(rows)
-
-
 # ---------------------------------------------------------------- commands
 
 def cmd_run(args):
-    key = nba_api.load_key() if "odds" in args.sources else None
     with run_lock():
         rec, t = load_record(), now_utc()
         for sport in args.sports:
@@ -415,41 +360,32 @@ def cmd_run(args):
                 when = f"{start.astimezone(CT):%a %I:%M %p} CT"
                 changed = False
 
-                if "dk" in args.sources:
-                    todo = []
-                    for name, opens, closes in windows(start, args.checkpoints):
-                        if name in dk or t < opens:
-                            continue
-                        if t >= closes:
-                            dk[name] = {"missed": True, "at": stamp()}
-                            changed = True
-                        else:
-                            todo.append((name, opens, closes))
-                    if args.now:
-                        todo.append((f"manual {dt.datetime.now(CT):%m-%d %H:%M}", t, start))
-                    for name, opens, closes in todo:
-                        if args.dry_run:
-                            log(f"  would pull DraftKings {name} for {game_label(g)} ({when})")
-                            continue
-                        n = pull_dk(g, name, args.checkpoints)
-                        if n:
-                            dk[name] = {"at": stamp(), "props": n}
-                            log(f"  {sport.upper()} {game_label(g)} ({when}): DraftKings {name} pull, {n} props")
-                        elif n == 0:
-                            first = parse(r.setdefault("dk_first_try", {}).setdefault(name, stamp()))
-                        if n == 0 and (t - first >= RETRY_EMPTY or closes - t <= dt.timedelta(minutes=20)):
-                            dk[name] = {"at": stamp(), "props": 0, "not_posted": True}
-                            log(f"  {sport.upper()} {game_label(g)} ({when}): DraftKings {name}: no props posted")
+                todo = []
+                for name, opens, closes in windows(start, args.checkpoints):
+                    if name in dk or t < opens:
+                        continue
+                    if t >= closes:
+                        dk[name] = {"missed": True, "at": stamp()}
                         changed = True
-
-                if "odds" in args.sources and not r.get("odds") and (args.now or start - t <= dt.timedelta(hours=args.odds_hours)):
-                    if args.dry_run:
-                        log(f"  would pull PrizePicks for {game_label(g)} ({when}): ~{len(SPORTS[sport].DEFAULT_MARKETS)} credits")
                     else:
-                        n = pull_odds(g, key, args.reserve)
-                        if n:
-                            r["odds"] = {"at": stamp(), "rows": n}
-                        changed = True
+                        todo.append((name, opens, closes))
+                if args.now:
+                    todo.append((f"manual {dt.datetime.now(CT):%m-%d %H:%M}", t, start))
+                for name, opens, closes in todo:
+                    if args.dry_run:
+                        log(f"  would pull DraftKings {name} for {game_label(g)} ({when})")
+                        continue
+                    n = pull_dk(g, name, args.checkpoints)
+                    if n:
+                        dk[name] = {"at": stamp(), "props": n}
+                        log(f"  {sport.upper()} {game_label(g)} ({when}): DraftKings {name} pull, {n} props")
+                    elif n == 0:
+                        first = parse(r.setdefault("dk_first_try", {}).setdefault(name, stamp()))
+                    if n == 0 and (t - first >= RETRY_EMPTY or closes - t <= dt.timedelta(minutes=20)):
+                        dk[name] = {"at": stamp(), "props": 0, "not_posted": True}
+                        log(f"  {sport.upper()} {game_label(g)} ({when}): DraftKings {name}: no props posted")
+                    changed = True
+
                 if changed and not args.dry_run:
                     save_record(rec)
         old = [k for k, v in rec.items() if "start" in v and parse(v["start"]) < t - dt.timedelta(days=14)]
@@ -533,8 +469,6 @@ def cmd_status(args):
                 else:
                     s = f"done ({v['props']})"
                 parts.append(f"{name} {s}")
-            if r.get("odds"):
-                parts.append("PrizePicks pulled")
             print(f"  {start.astimezone(CT):%a %b %d %I:%M %p} CT  {game_label(g):46s} " + " | ".join(parts))
 
 
@@ -581,8 +515,6 @@ def cmd_mark(args):
                 r["start"] = g["commence_time"]
                 for h in args.checkpoints:
                     r.setdefault("dk", {}).setdefault(cp_name(h), {"at": stamp(), "marked": args.note})
-                if args.odds:
-                    r.setdefault("odds", {"at": stamp(), "marked": args.note})
                 print(f"  marked {sport.upper()} {game_label(g)}")
         save_record(rec)
 
@@ -593,8 +525,7 @@ def cmd_install(args):
     import shlex, tempfile
     os.makedirs(OUT, exist_ok=True)
     argv = ["/usr/bin/python3", os.path.join(HERE, "pull_lines.py"), "run", "--sports", *args.sports,
-            "--sources", *args.sources, "--checkpoints", *[f"{h:g}" for h in args.checkpoints],
-            "--reserve", str(args.reserve)]
+            "--checkpoints", *[f"{h:g}" for h in args.checkpoints]]
     log_path = os.path.join(OUT, "scheduler.log")
     shell = f"cd {shlex.quote(HERE)} && {' '.join(shlex.quote(a) for a in argv)} >> {shlex.quote(log_path)} 2>&1"
     app = os.path.expanduser("~/Applications/PullLines.app")
@@ -658,16 +589,15 @@ def main():
         return p
 
     def pulling(p):
-        p.add_argument("--sources", nargs="+", choices=["dk", "odds"], default=["dk"],
-                       help="dk = DraftKings via ESPN (free, default); odds = PrizePicks etc. via The Odds API (credits)")
-        p.add_argument("--reserve", type=int, default=30, help="never let a PrizePicks pull take credits below this")
+        # DraftKings via ESPN is the only source. These two are still accepted so an older launchd job keeps working.
+        p.add_argument("--sources", nargs="+", choices=["dk"], default=["dk"], help=argparse.SUPPRESS)
+        p.add_argument("--reserve", type=int, default=30, help=argparse.SUPPRESS)
         return p
 
     p = pulling(common(sub.add_parser("run", help="pull whatever is due")))
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--now", action="store_true", help="pull now, outside the checkpoints (use with --team)")
     p.add_argument("--team", nargs="+")
-    p.add_argument("--odds-hours", type=float, default=6.0, help="with --sources odds: pull PrizePicks this close to start")
     p.add_argument("--no-box", action="store_true", help="skip the daily NBA box-score refresh and site rebuild")
     p = sub.add_parser("grade", help="pull NBA box scores now and rebuild the NBA site (grades finished nights)")
     p = common(sub.add_parser("status", help="upcoming games and checkpoint state (free)"))
@@ -678,7 +608,6 @@ def main():
     p = common(sub.add_parser("mark", help="record games as pulled without pulling"))
     p.add_argument("--date", default="today", help="today, tomorrow or YYYY-MM-DD (US Eastern)")
     p.add_argument("--team", nargs="+")
-    p.add_argument("--odds", action="store_true", help="also mark PrizePicks as pulled")
     p.add_argument("--note", default="marked by hand")
     p = pulling(common(sub.add_parser("install", help="turn on the launchd job")))
     p.add_argument("--every", type=int, default=15, help="minutes between checks (default 15)")

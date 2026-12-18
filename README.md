@@ -8,32 +8,23 @@ python3 -m pip install --user -r requirements.txt
 python3 fetch_nflverse.py --seasons 2024 2025 2026   # pbp + weekly player stats + player IDs
 ```
 
-**Prop lines via The Odds API** (licensed; PrizePicks' own feed returns 403):
-
-```
-python3 fetch_odds_api.py --list            # free: upcoming games + credits left
-python3 fetch_odds_api.py --max-events 1    # one game (~4 credits)
-python3 fetch_odds_api.py                   # every upcoming game
-```
-
-**Every pick'em site at once:** both fetchers pull PrizePicks, Underdog, DraftKings Pick6 and ParlayPlay in the same
-request (The Odds API's `us_dfs` sites). Up to 10 bookmakers count as one region, so this costs the same credits as
-PrizePicks alone. Dabble is on paid plans only (`--bookmakers prizepicks underdog pick6 parlayplay dabble_us_dfs`).
-The sim runs each distinct line once, and on both maps each prop lists every site's line ranked by the sim's chance
-of hitting there, best first ("Best line on any site" sorts the whole game that way). Multipliers other than 1x show
-next to the site, since a better line can come with a smaller payout.
-
-**Fliff** rides in the same request (bookmaker key `fliff`, The Odds API's us2 region). Tested 2026-12-16: Fliff plus
-PrizePicks on one NBA game cost 5 credits, the same as the pick'em sites alone, because the bookmakers list counts as
-one region. Fliff posts American odds, not multipliers, so the maps show its price on the sim's pick (e.g. Under -145)
-and `picks.py` scores it like a sportsbook (EV against that price). Leave it out with `--bookmakers prizepicks underdog pick6 parlayplay`.
-
-Your key lives in `.env` (`ODDS_API_KEY=...`) in this folder only. Don't share or commit it.
+**Prop lines:** DraftKings only, free from ESPN's odds feed (`pull_lines.py`, `fetch_espn_lines.py --live`).
+PrizePicks, The Odds API, Fliff and Kalshi were removed on 2026-12-18.
 
 - **nflverse** (nflfastR data): parquet files from github.com/nflverse/nflverse-data releases.
   Tested 2026-12-15: 2026 pbp has 36,071 plays through week 14; weekly stats have 14,349 player-weeks.
-- **PrizePicks** lines come through The Odds API. The old direct-feed scripts (fetch_prizepicks.py, join_check.py,
-  lines_template.csv) were retired on 2026-12-16; copies are in backups/pre-audit-20261216/project.tgz.
+
+## Does it make money? (flat 1-unit ROI vs DraftKings, 2026-12-18)
+
+Trained on the two previous seasons, tested on the current one, every bet 1 unit at DraftKings' price.
+
+- **NFL 2026:** about +4% to +6% ROI, ~56% hit rate on 1,200-2,000 bets. ESPN has no NFL prop prices, so this
+  assumes -110/-115; confirm with real prices before trusting it. Receptions, rush yards and pass TDs did best;
+  pass yards lost.
+- **NBA 2026-27:** about -5% to -9% ROI at real closing prices for every edge threshold tried. The sim does not beat
+  DraftKings' ~7% vig. Opening prices were about break-even on small samples.
+
+`picks.py` ranks props by EV against DraftKings prices (NFL at an assumed -110, marked "est.").
 
 ## Game simulator (sim.py)
 
@@ -67,13 +58,12 @@ python3 sim.py backtest --seasons 2024 2025                 # vs real closing li
 
 # each week, before kickoff
 python3 fetch_nflverse.py --seasons 2026        # refresh stats, injury report, schedule
-python3 fetch_odds_api.py                       # pregame lines
+python3 pull_lines.py status                    # DraftKings lines (pulled automatically)
 python3 sim.py predict --out "Player A"         # --out: extra players to sit; --play: keep someone the report lists Out
 python3 sim.py grade --pred data/predictions/<file>.csv   # after the games, after refreshing nflverse
 ```
 
-One game only (e.g. Thursday night): `python3 fetch_odds_api.py --team SF --out data/props_sf.csv`
-then `python3 sim.py predict --props data/props_sf.csv --team SF`.
+One game only (e.g. Thursday night): `python3 pull_lines.py run --now --team SF` then `python3 sim.py predict --team SF`.
 
 Backtests grade against real sportsbook closing lines by default (ESPN BET / DraftKings, saved by
 `fetch_espn_lines.py --sport nfl`). Only games ESPN kept props for are graded, and the only TD prop is pass TDs
@@ -101,7 +91,7 @@ week's injury report, recorded kickoff weather). They're graded against the real
 kept for each game (past PrizePicks lines aren't saved anywhere free). With `--lines proxy` they'd show stand-in
 lines instead (each player's median of his previous 8 games; TDs 0.5, pass TDs 1.5); TD props are left out of
 the hit rates by default since unders at 0.5 are easy calls; there's a switch to include them.
-The Odds API's historical odds endpoint (paid plan) could supply real past lines. Predictions from every run this week are merged (newest line wins per player and stat), so a
+Predictions from every run this week are merged (newest line wins per player and stat), so a
 `--team SF` run doesn't wipe the other games. Games without lines yet show as hollow dots.
 
 To change the design, edit `site-src/` (React + GSAP + Lenis + React Bits) and rebuild:
@@ -122,17 +112,13 @@ python3 nba_sim.py site --open                     # open the map
 
 # game day
 python3 fetch_nba.py --seasons 2027                # last night's box scores + today's injury report
-python3 fetch_odds_api_nba.py --list               # free: tonight's games and credits left
-python3 fetch_odds_api_nba.py                      # every pick'em site's lines, ~5 credits a game (5 markets)
+python3 pull_lines.py status                       # DraftKings lines (pulled automatically, free)
 python3 nba_sim.py predict                         # re-pulls injuries + DraftKings lines (free, ESPN) if 45+ min old
 # predict (both sims) skips games that already started, so a late re-run doesn't replace their pregame picks;
 # --include-started keeps them.
-python3 picks.py --sport nba                       # legs that beat PrizePicks' break-even, priced off DraftKings
+python3 picks.py --sport nba                       # best EV vs DraftKings prices
 python3 nba_sim.py grade --pred data/nba_predictions/<file>.csv   # next morning, after fetch_nba.py
 ```
-
-Saving credits (free plan, 500/month): `--markets player_points player_points_rebounds_assists` (2 a game),
-`--team LAL` for one game, `--max-events 1`. `--game-lines` adds spreads and totals for the whole slate for 2 credits.
 
 **Data (free, no key):** box scores and schedule come from hoopR / sportsdataverse (ESPN data rebuilt daily, published
 as parquet on GitHub, like nflverse). The injury report is ESPN's public feed (unofficial; can change). nba_api /
@@ -187,13 +173,3 @@ opt-in, but its hit rates (~69% at 60%+) were an artifact of weak stand-in lines
 under "Abroad"), a tab per week (Monday-Sunday) and day tabs inside it. Finished games show graded picks: your real
 lines if you predicted them, otherwise the backtest against real closing lines (book + sim tilt). Upcoming games show the latest predictions; Q marks
 questionable/day-to-day players. To change the design: `cd site-src-nba && npm install && npx vite build && cp dist/index.html ../site-nba/index.html`. Shared pieces are in `site-shared/` (see the NFL map above).
-
-## Kalshi (read-only)
-
-`kalshi.py` logs your Kalshi NBA/NFL trades as picks, grades them when markets settle, and compares each price
-(implied %) with the sim. It only sends GET requests; it can't trade. Setup and usage are at the top of the file.
-
-- `python3 kalshi.py scan` (no key): open Kalshi player props where the sim and the price disagree, after fees.
-- `python3 kalshi.py log`: pull new fills into `data/kalshi/kalshi_picks.csv`, grade settled ones, print record, P&L and sim-vs-price log loss.
-- `python3 kalshi.py positions`: open positions with current bid and the sim's number.
-- Key: `KALSHI_KEY_ID` in `.env`, private key in `kalshi_key.pem` (both gitignored).

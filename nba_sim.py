@@ -613,7 +613,7 @@ def report(bt, calib=True):
         m = side_p >= th
         if m.sum():
             print(f"  >= {th:.0%}: {m.sum():>6} picks, hit {hit[m].mean():6.1%}  (sim expected {side_p[m].mean():5.1%})")
-    print("  (PrizePicks 2-pick power play breaks even at 57.7% per leg; 6-pick flex ~54.2%.)")
+    print("  (A DraftKings prop at -110 breaks even at 52.4%; at -115, 53.5%.)")
     if "mkt_p_over" in bt:
         y = bt.over.values
         pm = bt.mkt_p_over.values
@@ -628,7 +628,7 @@ def report(bt, calib=True):
             m = side_b >= th
             if m.sum():
                 print(f"    >= {th:.1%}: {m.sum():>6} picks, hit {hit_b[m].mean():6.1%}")
-        print("  (These assume a pick'em site posts the book's line at even money; the edge comes from sites lagging the book.)")
+        print("  (Hit rates only. At DraftKings' own prices these lost money in the 2026-27 test: see picks.py.)")
         flat = np.abs(pm - 0.5) < 0.025
         if flat.sum():
             hs = np.where(bt.p_raw.values >= 0.5, y, 1 - y)
