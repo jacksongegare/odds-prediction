@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Predictions</title>
+<style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1.25rem;line-height:1.5}
+a{display:block;padding:1rem;margin:.75rem 0;border:1px solid #ccc;border-radius:.6rem;text-decoration:none;color:inherit;font-size:1.1rem}</style>
+</head><body>
+<h1>Best Predictions</h1>
+<p>Temporary page while the new site is built. Lines refresh every 15 minutes from DraftKings (via ESPN).</p>
+<a href="nba/">NBA map</a><a href="nfl/">NFL map</a>
+<p id="t"></p>
+<script>fetch('last_refresh.txt').then(r=>r.ok?r.text():'').then(t=>{if(t)document.getElementById('t').textContent='Last refresh: '+new Date(t.trim()).toLocaleString()})</script>
+</body></html>
