@@ -26,3 +26,6 @@ site-nba/data.js
 
 # Scheduled line pulls (pull_lines.py): snapshots, record, log
 data/lines/
+
+# Built phone-site data (export_web.py); deployed from the data branch
+public/

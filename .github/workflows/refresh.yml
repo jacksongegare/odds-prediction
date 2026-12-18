@@ -80,11 +80,10 @@ jobs:
         if: steps.run.outputs.changed == '1' || github.event_name == 'workflow_dispatch'
         run: |
           mkdir -p state/data state/public
-          rsync -a --delete --exclude '*.parquet' --exclude 'nflverse/' --exclude 'nba/' data/ state/data/
-          rsync -a --delete site/ state/public/nfl/
-          rsync -a --delete site-nba/ state/public/nba/
-          cp web/index.html state/public/index.html
-          cp data/lines/.last_refresh state/public/last_refresh.txt 2>/dev/null || true
+          rsync -a --delete --exclude '*.parquet' --exclude '/nflverse/' --exclude '/nba/' data/ state/data/
+          rm -rf state/public && mkdir -p state/public
+          cp web/* state/public/
+          cp public/data.json state/public/data.json 2>/dev/null || true
           cd state
           git add -A
           git -c user.name="odds-refresh-bot" -c user.email="actions@users.noreply.github.com" \

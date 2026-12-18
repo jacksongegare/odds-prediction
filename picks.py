@@ -2,7 +2,7 @@
 
 Reads the predictions that `nba_sim.py predict` and `sim.py predict` write (no new simulation). Each prediction row
 carries DraftKings' line and, for the NBA, its over/under prices. ESPN's feed has no NFL prop prices, so NFL props are
-scored at an assumed -110 and marked "est. price": check the real price in the DraftKings app before you bet.
+scored at an assumed -110 and marked "est. price" (pass TDs are skipped): check the real price in the DraftKings app before you bet.
 
 Usage:
   python3 picks.py                      # every upcoming NBA + NFL prop, best EV first, one per player
@@ -82,8 +82,8 @@ def score(pr):
         px_o, px_u = dk_prices(getattr(r, "books", None))
         est = px_o is None
         if est:
-            if r.stat == "pass_tds" and float(r.line) < 1:
-                continue   # Over 0.5 pass TDs is priced far from -110 (often -300 or worse): an assumed price is meaningless
+            if r.stat == "pass_tds":
+                continue   # pass TD lines are priced far from -110 (often -200 or worse): an assumed price is meaningless
             px_o = px_u = ASSUMED_PRICE
         for side, p, px in (("OVER", po, px_o), ("UNDER", pu, px_u)):
             lose = max(1 - p - push, 0)

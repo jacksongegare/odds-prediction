@@ -1,12 +1,107 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101214">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Predictions">
 <title>Best Predictions</title>
-<style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1.25rem;line-height:1.5}
-a{display:block;padding:1rem;margin:.75rem 0;border:1px solid #ccc;border-radius:.6rem;text-decoration:none;color:inherit;font-size:1.1rem}</style>
-</head><body>
-<h1>Best Predictions</h1>
-<p>Temporary page while the new site is built. Lines refresh every 15 minutes from DraftKings (via ESPN).</p>
-<a href="nba/">NBA map</a><a href="nfl/">NFL map</a>
-<p id="t"></p>
-<script>fetch('last_refresh.txt').then(r=>r.ok?r.text():'').then(t=>{if(t)document.getElementById('t').textContent='Last refresh: '+new Date(t.trim()).toLocaleString()})</script>
-</body></html>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <h1>Best Predictions</h1>
+    <p class="updated" id="updated" aria-live="polite">Loading lines…</p>
+  </div>
+  <nav class="views" aria-label="Views">
+    <button class="view is-on" data-view="picks" aria-pressed="true">Picks</button>
+    <button class="view" data-view="record" aria-pressed="false">Track record</button>
+  </nav>
+</header>
+
+<main>
+  <section id="picks-view">
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Sport">
+        <button data-sport="ALL" class="is-on" aria-pressed="true">All</button>
+        <button data-sport="NFL" aria-pressed="false">NFL</button>
+        <button data-sport="NBA" aria-pressed="false">NBA</button>
+      </div>
+      <div class="filters">
+        <label class="field">
+          <span>Min edge</span>
+          <select id="min-ev">
+            <option value="0">Any +EV</option>
+            <option value="0.03">+3%</option>
+            <option value="0.05" selected>+5%</option>
+            <option value="0.10">+10%</option>
+            <option value="-1">Show all</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Prop</span>
+          <select id="stat"><option value="">All props</option></select>
+        </label>
+        <label class="field">
+          <span>Sort</span>
+          <select id="sort">
+            <option value="ev">Best edge</option>
+            <option value="start">Start time</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="one-per" checked> One per player</label>
+      </div>
+    </div>
+    <p class="summary" id="summary"></p>
+    <ol class="list" id="list" aria-busy="true">
+      <li class="skel"></li><li class="skel"></li><li class="skel"></li><li class="skel"></li>
+    </ol>
+  </section>
+
+  <section id="record-view" hidden>
+    <h2>Does the model make money?</h2>
+    <p class="lede">Flat 1-unit bets at DraftKings prices. Each model was trained on the two previous seasons and
+      tested on the current one, which it never saw.</p>
+    <div id="record"></div>
+    <h3>How to read a pick</h3>
+    <dl class="howto">
+      <dt>Edge</dt><dd>Expected profit per $1 bet at the listed price. +5% means about 5 cents per dollar over
+        many bets, not on any one bet.</dd>
+      <dt>The bar</dt><dd>How often the model thinks the pick wins, against the win rate the price needs to break
+        even (the tick). The green part past the tick is the edge.</dd>
+      <dt>Stake</dt><dd>Quarter-Kelly, capped at 2% of your bankroll. Flat 1 unit is simpler and is what the
+        backtest measured.</dd>
+      <dt>Est. price</dt><dd>ESPN doesn't publish NFL prop prices, so NFL props assume -110. Check the real price
+        in DraftKings before you bet; at -130 a +5% edge can disappear.</dd>
+      <dt>Check news</dt><dd>The model's projection is far from the line. That usually means news it doesn't
+        know about yet, like a role change or injury.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer class="foot">Lines from DraftKings via ESPN, checked every 15 minutes. For entertainment; bet what you can lose.</footer>
+
+<template id="row">
+  <li class="pick">
+    <button class="pick-main" aria-expanded="false">
+      <span class="who">
+        <span class="player"></span>
+        <span class="meta"></span>
+      </span>
+      <span class="ev"></span>
+      <span class="bet"></span>
+      <span class="bar" aria-hidden="true"><span class="fill"></span><span class="edge"></span><span class="tick"></span></span>
+      <span class="bar-labels"><span class="model"></span><span class="needs"></span></span>
+      <span class="tags"></span>
+    </button>
+    <dl class="more" hidden></dl>
+  </li>
+</template>
+<script src="app.js"></script>
+</body>
+</html>

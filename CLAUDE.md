@@ -31,6 +31,8 @@ and a ranked picks list. README.md has the full detail and the backtest numbers;
 | `fetch_espn_lines.py` | DraftKings/ESPN BET prop lines (free); `--live` for today, `--seasons` for history |
 | `pull_lines.py` | DraftKings lines per game 48/24/6 h before start (free, launchd every 15 min), line moves -> `data/lines/` |
 | `book_lines.py` | Shared book-line helpers |
+| `export_web.py`, `web/` | Phone site: `export_web.py` writes `public/data.json`; `web/` is the static site (no build step) |
+| `cloud_refresh.sh`, `.github/workflows/refresh.yml` | Cloud job every 15 min: pull DK lines, re-run sims when a line moved, deploy to GitHub Pages. State lives on the `data` branch |
 | `site-src/`, `site-src-nba/` | React + Vite sources for the maps |
 | `site/`, `site-nba/` | Built single-file maps (`index.html` tracked; `data.js` is generated, gitignored) |
 | `data/predictions/`, `data/nba_predictions/`, `data/picks/` | Track record (tracked) |
