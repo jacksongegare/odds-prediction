@@ -28,7 +28,7 @@ Seasons are named by the year they end: 2027 = 2026-27.
 """
 import argparse, datetime as dt, glob, json, os, re, sys
 import numpy as np
-from book_lines import anchor_to_market, attach_books, drop_started, line_move, load_line_moves, merge_lines, newest_per_prop, pick_headline
+from book_lines import anchor_to_market, attach_books, drop_started, line_move, load_line_moves, merge_lines, newest_per_prop, pick_headline, players_out
 import pandas as pd
 
 NBA_DIR = "data/nba"
@@ -791,7 +791,10 @@ def predict(args):
     if not market and not args.no_market:
         print("No DraftKings lines for this slate (python3 fetch_espn_lines.py --live). Every prop is priced off the sim "
               "alone, shrunk hard toward 50%: expect few or no playable picks.")
-    out_names = {norm(x) for x in (args.out or "").split(",") if x.strip()}
+    file_out = players_out()
+    out_names = {norm(x) for x in (args.out or "").split(",") + file_out if x.strip()}
+    if file_out:
+        print(f"players_out.txt: {', '.join(file_out)} (treated as out)")
     in_names = {norm(x) for x in (args.play or "").split(",") if x.strip()}
 
     by_name = {}

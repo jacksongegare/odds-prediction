@@ -1,0 +1,4 @@
+# Players known to be out whom the injury report doesn't list (retired, personal, late scratch).
+# One name per line, spelled as on the site. Both sims (NFL and NBA) read this file on every cloud refresh,
+# and editing it re-runs them. Delete a line once the player is back or off the roster.
+Bucky Irving  # TB, announced retirement Dec 2026; not on the week 15 report as Out

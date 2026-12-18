@@ -32,7 +32,7 @@ Commands (run from the odds-prediction folder):
 """
 import argparse, datetime as dt, glob, os, re, sys
 import numpy as np
-from book_lines import anchor_to_market, attach_books, drop_started, line_move, load_line_moves, merge_lines, newest_per_prop, pick_headline
+from book_lines import anchor_to_market, attach_books, drop_started, line_move, load_line_moves, merge_lines, newest_per_prop, pick_headline, players_out
 import pandas as pd
 
 NFL_DIR = "data/nflverse"
@@ -92,6 +92,9 @@ PLAY_PROB = {
     ("none", 1): [0.43, 0.52, 0.57, 0.57], ("none", 2): [0.72, 0.79, 0.90, 0.95],
 }
 USAGE_TIERS = [0.03, 0.08, 0.15]   # touch-share cut points for the 4 tiers above
+# A team's lead RB (carry share) or lead WR/TE (target share) at or above this share, with no DraftKings props while
+# at least NO_PROPS_MIN_TEAMMATES teammates have some, gets his position-mates' props flagged "check news"
+NO_PROPS_SHARE, NO_PROPS_MIN_TEAMMATES = 0.15, 5
 
 
 def play_prob(R, pid, pos, status, n_recent):
@@ -868,7 +871,10 @@ def predict(args):
         sys.exit(f"{args.props} has no lines for games that haven't started. Pull fresh lines (pull_lines.py run --now) "
                  "or pass the right file with --props.")
     want = {TEAM_FIX.get(t.upper(), t.upper()) for t in (args.team or [])}
-    out_names = {norm(x) for x in (args.out or "").split(",") if x.strip()}
+    file_out = players_out()
+    out_names = {norm(x) for x in (args.out or "").split(",") + file_out if x.strip()}
+    if file_out:
+        print(f"players_out.txt: {', '.join(file_out)} (treated as out)")
     in_names = {norm(x) for x in (args.play or "").split(",") if x.strip()}
     sched_up, sw = upcoming_games(load_schedule(args.nfl))
     team_game = {}
@@ -931,7 +937,7 @@ def predict(args):
             continue
         games.setdefault(gk, []).append((r, m.player_id, m.team))
 
-    results, wx_rows = [], []
+    results, wx_rows, no_props_lead = [], [], []
     market = None
     for gk, plist in games.items():
         g = team_game.get(gk[1]) if team_game.get(gk[1]) is not None and team_game[gk[1]].away_team == gk[0] else None
@@ -953,6 +959,7 @@ def predict(args):
             for _, pid, tm in plist:
                 if tm == team and pid not in rec:
                     rec[pid] = 2 if pid in latest_team.index else 1
+            prop_pids = {pid for _, pid, tm in plist if tm == team}
             actives = []
             for i, n in rec.items():
                 nm = norm(R["name"].get(i, ""))
@@ -963,6 +970,20 @@ def predict(args):
                 if i in inj_out:
                     continue
                 actives.append((i, R["pos"][i], play_prob(R, i, R["pos"][i], "Questionable" if i in inj_q else None, n)))
+            # DraftKings posts props for a team's lead back and lead receiver. When it has none for him while his
+            # teammates have theirs, the book likely has him out (retirement, personal, late news the report
+            # missed); the sim still gives him his usual volume, so flag his position-mates' props.
+            no_props = {}
+            if len(prop_pids) >= NO_PROPS_MIN_TEAMMATES:
+                for grp, k in ((("RB",), 1), (("WR", "TE"), 0)):
+                    cands = [(player_params(R, a[0], a[1])[k], a[0]) for a in actives if a[1] in grp and a[2] >= 0.5]
+                    if cands:
+                        share, lead = max(cands)
+                        if share >= NO_PROPS_SHARE and lead not in prop_pids:
+                            nm = R["name"].get(lead, lead)
+                            no_props_lead.append(f"  {team}: {nm} ({R['pos'][lead]}, {share:.0%} share)")
+                            for gp in grp:
+                                no_props[gp] = f"{nm} has no DraftKings props: if he is out, this projection is too low"
             prop_qbs = [pid for r, pid, tm in plist if tm == team and r.stat == "pass_yds" and pid in {a[0] for a in actives}]
             qb = prop_qbs[0] if prop_qbs else pick_qb(R, actives)
             olv = olm.get((sw[0], sw[1], team), 0.0) if sw else 0.0
@@ -1001,6 +1022,7 @@ def predict(args):
                                 "p_over": round(po, 3), "p_under": round(pu, 3), "p_push": round(push, 3),
                                 "pick": "OVER" if po > pu else "UNDER", "edge": round(max(po, pu), 3),
                                 "questionable": "Q" if pid in inj_q else "", "weather": wxtxt,
+                                "news": no_props.get(R["pos"].get(pid), ""),
                                 "player_id": pid, "start_time": getattr(r, "start_time", ""),
                                 "season": sw[0] if sw else int(wk.season.max()), "week": sw[1] if sw else None,
                                 "books": getattr(r, "books", "")})
@@ -1021,6 +1043,9 @@ def predict(args):
               "near a player's average, the median (and the under) is usually on the other side.")
     if inj_q and any(res.questionable == "Q"):
         print("\nQ = Questionable. The sim assumes they play; if one is ruled out, re-run with --out.")
+    if no_props_lead:
+        print("\nLead players with no DraftKings props while teammates have theirs (if one is out, add him to "
+              "players_out.txt or re-run with --out):\n" + "\n".join(no_props_lead))
     if unmatched:
         print("\nSkipped:", "; ".join(sorted(set(unmatched))))
     print(f"\nSaved -> {f}\nAfter the games, refresh nflverse and run: python3 sim.py grade --pred {f}")

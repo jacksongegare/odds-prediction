@@ -181,3 +181,13 @@ def line_move(moves, game_id, player, stat, pick, line, norm):
     if _f(line) is not None and out["to"] is not None:
         out["vs_dk"] = round(out["to"] - _f(line), 1)
     return out
+
+
+def players_out(path="players_out.txt"):
+    """Names in players_out.txt (one per line, '#' starts a comment): players known to be out whom the injury
+    report doesn't list (retired, personal, late scratch). The cloud job reads it on every run."""
+    try:
+        with open(path) as f:
+            return [ln.split("#", 1)[0].strip() for ln in f if ln.split("#", 1)[0].strip()]
+    except FileNotFoundError:
+        return []

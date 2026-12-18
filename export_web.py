@@ -51,8 +51,10 @@ def main():
                     "proj": clean(round(float(r.sim_mean), 1)) if pd.notna(r.sim_mean) else None,
                     "start": r.start.isoformat().replace("+00:00", "Z"),
                     # the sim far from the posted line usually means news it doesn't know (minutes, injury)
-                    "check": bool(pd.notna(r.sim_mean) and float(r.line) >= 3
-                                  and abs(float(r.sim_mean) - float(r.line)) / float(r.line) > 0.45),
+                    "check": bool(r.news or (pd.notna(r.sim_mean) and float(r.line) >= 3
+                                  and abs(float(r.sim_mean) - float(r.line)) / float(r.line) > 0.45)),
+                    # e.g. the team's lead back has no DraftKings props (likely out; the sim still has him)
+                    "news": r.news or None,
                 })
     rows.sort(key=lambda x: -x["ev"])
     last = os.path.join(HERE, "data", "lines", ".last_refresh")
