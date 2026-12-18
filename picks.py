@@ -82,6 +82,8 @@ def score(pr):
         px_o, px_u = dk_prices(getattr(r, "books", None))
         est = px_o is None
         if est:
+            if r.stat == "pass_tds" and float(r.line) < 1:
+                continue   # Over 0.5 pass TDs is priced far from -110 (often -300 or worse): an assumed price is meaningless
             px_o = px_u = ASSUMED_PRICE
         for side, p, px in (("OVER", po, px_o), ("UNDER", pu, px_u)):
             lose = max(1 - p - push, 0)
