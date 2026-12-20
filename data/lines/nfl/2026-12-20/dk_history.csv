@@ -121481,3 +121481,710 @@ pid,stat,line,over,under,line_open,over_open,under_open,updated,game_id,book,pul
 3042519,rush_long,10.5,,,10.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T08:15:57+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:15
 4360569,rush_long,11.5,,,11.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T08:15:57+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:15
 4429795,rush_long,16.5,,,15.5,,,2026-12-18T03:16Z,401873138,draftkings,2026-12-20T08:15:57+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:15
+4036378,pass_yds,284.5,,,285.5,,,2026-12-16T22:01Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242512,pass_yds,178.5,,,174.5,,,2026-12-20T08:48Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4036378,pass_cmp,22.5,,,22.5,,,2026-12-16T02:32Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242512,pass_cmp,16.5,,,15.5,,,2026-12-19T21:22Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4036378,pass_tds,2.5,,,2.5,,,2026-12-16T23:16Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242512,pass_tds,0.5,,,0.5,,,2026-12-16T23:23Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047365,carries,18.5,,,17.5,,,2026-12-20T00:09Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242512,carries,4.5,,,4.5,,,2026-12-16T23:26Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3149687,rush_yds,3.5,,,3.5,,,2026-12-20T07:05Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4036378,rush_yds,1.5,,,1.5,,,2026-12-19T02:12Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047365,rush_yds,66.5,,,62.5,,,2026-12-20T02:33Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242512,rush_yds,27.5,,,29.5,,,2026-12-19T22:01Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431487,rush_yds,8.5,,,8.5,,,2026-12-19T22:01Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3054212,rec_yds,15.5,,,10.5,,,2026-12-20T08:18Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047365,rec_yds,18.5,,,18.5,,,2026-12-19T02:22Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4248528,rec_yds,79.5,,,80.5,,,2026-12-20T05:43Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4249417,rec_yds,7.5,,,7.5,,,2026-12-20T10:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4367209,rec_yds,22.5,,,21.5,,,2026-12-19T18:56Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431487,rec_yds,23.5,,,22.5,,,2026-12-20T05:43Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685307,rec_yds,16.5,,,14.5,,,2026-12-19T22:34Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4701936,rec_yds,81.5,,,84.5,,,2026-12-20T09:07Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4869645,rec_yds,43.5,,,47.5,,,2026-12-19T22:39Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4869961,rec_yds,25.5,,,24.5,,,2026-12-20T08:19Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3054212,receptions,1.5,,,1.5,,,2026-12-16T02:48Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047365,receptions,3.5,,,3.5,,,2026-12-17T01:16Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4248528,receptions,4.5,,,4.5,,,2026-12-16T02:48Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4249417,receptions,0.5,,,0.5,,,2026-12-20T10:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4367209,receptions,2.5,,,2.5,,,2026-12-20T06:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431487,receptions,2.5,,,2.5,,,2026-12-16T02:48Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685307,receptions,1.5,,,1.5,,,2026-12-20T06:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4701936,receptions,5.5,,,5.5,,,2026-12-16T02:48Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4869645,receptions,3.5,,,3.5,,,2026-12-20T06:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4869961,receptions,2.5,,,2.5,,,2026-12-20T06:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4036378,pass_att,31.5,,,33.5,,,2026-12-20T05:43Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242512,pass_att,28.5,,,28.5,,,2026-12-19T21:16Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3054212,rec_long,11.5,,,9.5,,,2026-12-17T02:10Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047365,rec_long,10.5,,,8.5,,,2026-12-17T15:42Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4248528,rec_long,29.5,,,29.5,,,2026-12-19T07:12Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4367209,rec_long,12.5,,,11.5,,,2026-12-20T02:33Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431487,rec_long,14.5,,,12.5,,,2026-12-18T08:15Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685307,rec_long,11.5,,,9.5,,,2026-12-19T22:32Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4701936,rec_long,28.5,,,28.5,,,2026-12-20T04:04Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4869645,rec_long,19.5,,,19.5,,,2026-12-20T06:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4869961,rec_long,14.5,,,14.5,,,2026-12-19T22:25Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047365,rush_rec_yds,89.5,,,84.5,,,2026-12-20T06:06Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431487,rush_rec_yds,36.5,,,34.5,,,2026-12-20T01:03Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047365,rush_long,15.5,,,15.5,,,2026-12-19T00:23Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242512,rush_long,12.5,,,12.5,,,2026-12-19T02:19Z,401873133,draftkings,2026-12-20T08:30:44+00:00,2026-12-20,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429084,pass_yds,197.5,,,197.5,,,2026-12-20T09:07Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4688380,pass_yds,237.5,,,246.5,,,2026-12-20T11:28Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429084,pass_cmp,16.5,,,16.5,,,2026-12-16T08:28Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4688380,pass_cmp,21.5,,,22.5,,,2026-12-19T06:45Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429084,pass_tds,1.5,,,1.5,,,2026-12-16T08:28Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4688380,pass_tds,1.5,,,1.5,,,2026-12-16T08:04Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916148,carries,20.5,,,18.5,,,2026-12-20T00:08Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242335,carries,16.5,,,16.5,,,2026-12-18T23:44Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916148,rush_yds,82.5,,,75.5,,,2026-12-20T07:07Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242335,rush_yds,71.5,,,75.5,,,2026-12-20T04:32Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429084,rush_yds,49.5,,,48.5,,,2026-12-20T04:31Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685555,rush_yds,3.5,,,3.5,,,2026-12-20T07:08Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4686468,rush_yds,24.5,,,19.5,,,2026-12-20T04:32Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4688380,rush_yds,16.5,,,18.5,,,2026-12-20T03:54Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3051889,rec_yds,28.5,,,31.5,,,2026-12-20T04:38Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916148,rec_yds,19.5,,,18.5,,,2026-12-19T22:55Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3925357,rec_yds,8.5,,,11.5,,,2026-12-19T21:21Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4061956,rec_yds,15.5,,,14.5,,,2026-12-20T04:41Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242335,rec_yds,23.5,,,23.5,,,2026-12-20T07:06Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361516,rec_yds,10.5,,,9.5,,,2026-12-18T14:47Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429684,rec_yds,28.5,,,26.5,,,2026-12-20T04:32Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431353,rec_yds,27.5,,,30.5,,,2026-12-20T04:31Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431459,rec_yds,36.5,,,37.5,,,2026-12-20T07:39Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4683151,rec_yds,13.5,,,12.5,,,2026-12-20T10:37Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4686728,rec_yds,24.5,,,24.5,,,2026-12-19T22:55Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4871023,rec_yds,79.5,,,81.5,,,2026-12-20T02:35Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4883647,rec_yds,32.5,,,29.5,,,2026-12-19T23:37Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3051889,receptions,2.5,,,2.5,,,2026-12-16T10:25Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916148,receptions,3.5,,,3.5,,,2026-12-18T07:47Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3925357,receptions,1.5,,,1.5,,,2026-12-19T21:21Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4061956,receptions,1.5,,,1.5,,,2026-12-18T23:04Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242335,receptions,2.5,,,3.5,,,2026-12-18T20:49Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361516,receptions,1.5,,,1.5,,,2026-12-17T04:00Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429684,receptions,2.5,,,2.5,,,2026-12-16T23:50Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431353,receptions,3.5,,,3.5,,,2026-12-16T10:35Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431459,receptions,3.5,,,4.5,,,2026-12-20T09:44Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4683151,receptions,1.5,,,1.5,,,2026-12-17T04:04Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4686728,receptions,3.5,,,3.5,,,2026-12-16T10:35Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4871023,receptions,5.5,,,6.5,,,2026-12-19T21:21Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4883647,receptions,2.5,,,2.5,,,2026-12-16T10:35Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429084,pass_att,27.5,,,27.5,,,2026-12-19T06:45Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4688380,pass_att,32.5,,,33.5,,,2026-12-18T22:10Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3051889,rec_long,15.5,,,16.5,,,2026-12-19T22:55Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916148,rec_long,10.5,,,10.5,,,2026-12-18T07:49Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4061956,rec_long,12.5,,,13.5,,,2026-12-20T09:44Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242335,rec_long,13.5,,,13.5,,,2026-12-18T23:34Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361516,rec_long,7.5,,,7.5,,,2026-12-20T10:37Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429684,rec_long,16.5,,,14.5,,,2026-12-17T23:56Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431353,rec_long,13.5,,,14.5,,,2026-12-20T11:27Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4431459,rec_long,15.5,,,15.5,,,2026-12-19T06:46Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4683151,rec_long,11.5,,,10.5,,,2026-12-20T10:37Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4686728,rec_long,11.5,,,12.5,,,2026-12-20T04:29Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4871023,rec_long,25.5,,,25.5,,,2026-12-20T04:32Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4883647,rec_long,16.5,,,16.5,,,2026-12-18T23:10Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916148,rush_rec_yds,106.5,,,98.5,,,2026-12-20T11:27Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242335,rush_rec_yds,100.5,,,105.5,,,2026-12-20T10:38Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916148,rush_long,16.5,,,15.5,,,2026-12-18T19:39Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4242335,rush_long,15.5,,,15.5,,,2026-12-17T23:56Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4688380,rush_long,10.5,,,10.5,,,2026-12-20T08:20Z,401873131,draftkings,2026-12-20T08:30:45+00:00,2026-12-20,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432762,pass_yds,222.5,,,216.5,,,2026-12-20T06:47Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4433970,pass_yds,212.5,,,215.5,,,2026-12-20T02:29Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432762,pass_cmp,20.5,,,20.5,,,2026-12-19T23:09Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4433970,pass_cmp,16.5,,,17.5,,,2026-12-16T22:38Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432762,pass_tds,1.5,,,1.5,,,2026-12-16T22:38Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4433970,pass_tds,1.5,,,1.5,,,2026-12-16T02:05Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4601080,carries,13.5,,,13.5,,,2026-12-20T02:29Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4696981,carries,13.5,,,13.5,,,2026-12-16T02:05Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081397,carries,7.5,,,6.5,,,2026-12-18T23:06Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360516,rush_yds,19.5,,,17.5,,,2026-12-20T00:27Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432762,rush_yds,29.5,,,30.5,,,2026-12-20T11:27Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4433970,rush_yds,13.5,,,12.5,,,2026-12-19T02:55Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4601080,rush_yds,45.5,,,47.5,,,2026-12-20T02:30Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4696981,rush_yds,51.5,,,53.5,,,2026-12-20T00:41Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081397,rush_yds,25.5,,,23.5,,,2026-12-20T02:30Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360516,rec_yds,7.5,,,8.5,,,2026-12-19T02:44Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361050,rec_yds,50.5,,,49.5,,,2026-12-20T02:29Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4427278,rec_yds,5.5,,,4.5,,,2026-12-20T07:38Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4595348,rec_yds,62.5,,,61.5,,,2026-12-20T00:42Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4682648,rec_yds,29.5,,,34.5,,,2026-12-18T23:17Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4696981,rec_yds,5.5,,,6.5,,,2026-12-20T00:41Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4832800,rec_yds,33.5,,,33.5,,,2026-12-20T04:23Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870653,rec_yds,46.5,,,49.5,,,2026-12-20T00:27Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081397,rec_yds,27.5,,,27.5,,,2026-12-20T02:33Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5083076,rec_yds,50.5,,,50.5,,,2026-12-19T15:22Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360516,receptions,1.5,,,1.5,,,2026-12-16T02:05Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361050,receptions,4.5,,,4.5,,,2026-12-16T02:05Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4427278,receptions,0.5,,,0.5,,,2026-12-19T04:47Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4595348,receptions,5.5,,,5.5,,,2026-12-17T14:15Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4682648,receptions,2.5,,,2.5,,,2026-12-17T14:14Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4696981,receptions,1.5,,,1.5,,,2026-12-16T02:05Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4832800,receptions,2.5,,,2.5,,,2026-12-18T22:42Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870653,receptions,4.5,,,4.5,,,2026-12-18T01:49Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081397,receptions,3.5,,,3.5,,,2026-12-18T22:42Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5083076,receptions,4.5,,,4.5,,,2026-12-18T01:49Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432762,pass_att,32.5,,,30.5,,,2026-12-17T15:32Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4433970,pass_att,30.5,,,31.5,,,2026-12-16T15:55Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360516,rec_long,6.5,,,6.5,,,2026-12-18T23:20Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361050,rec_long,21.5,,,19.5,,,2026-12-18T01:00Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4595348,rec_long,23.5,,,21.5,,,2026-12-20T02:29Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4682648,rec_long,18.5,,,18.5,,,2026-12-17T21:26Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4696981,rec_long,6.5,,,6.5,,,2026-12-19T01:29Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4832800,rec_long,19.5,,,18.5,,,2026-12-20T04:23Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870653,rec_long,17.5,,,18.5,,,2026-12-18T22:42Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081397,rec_long,11.5,,,11.5,,,2026-12-19T17:24Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5083076,rec_long,18.5,,,18.5,,,2026-12-18T09:49Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360516,rush_rec_yds,32.5,,,30.5,,,2026-12-20T02:29Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4696981,rush_rec_yds,61.5,,,63.5,,,2026-12-20T11:27Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081397,rush_rec_yds,56.5,,,57.5,,,2026-12-20T02:30Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360516,rush_long,8.5,,,9.5,,,2026-12-20T11:06Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432762,rush_long,13.5,,,14.5,,,2026-12-19T04:47Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4433970,rush_long,8.5,,,8.5,,,2026-12-18T13:16Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4601080,rush_long,12.5,,,12.5,,,2026-12-20T02:29Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+4696981,rush_long,13.5,,,13.5,,,2026-12-18T13:16Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081397,rush_long,9.5,,,9.5,,,2026-12-18T23:05Z,401873130,draftkings,2026-12-20T08:30:46+00:00,2026-12-20,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,manual 12-20 02:30
+2578570,pass_yds,229.5,,,233.5,,,2026-12-20T11:28Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116407,pass_yds,203.5,,,198.5,,,2026-12-19T22:38Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+2578570,pass_cmp,20.5,,,19.5,,,2026-12-19T23:33Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116407,pass_cmp,18.5,,,17.5,,,2026-12-19T07:24Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+2578570,pass_tds,1.5,,,1.5,,,2026-12-16T08:32Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116407,pass_tds,1.5,,,1.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3043078,carries,16.5,,,16.5,,,2026-12-17T09:17Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038815,carries,7.5,,,7.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569987,carries,14.5,,,16.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+2578570,rush_yds,3.5,,,4.5,,,2026-12-20T01:17Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3043078,rush_yds,62.5,,,63.5,,,2026-12-20T06:52Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116407,rush_yds,4.5,,,5.5,,,2026-12-20T06:47Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038441,rush_yds,16.5,,,16.5,,,2026-12-20T02:26Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038815,rush_yds,28.5,,,22.5,,,2026-12-20T05:40Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569987,rush_yds,59.5,,,74.5,,,2026-12-19T23:51Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3043078,rec_yds,7.5,,,6.5,,,2026-12-19T22:34Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116365,rec_yds,18.5,,,18.5,,,2026-12-17T09:17Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4035687,rec_yds,10.5,,,12.5,,,2026-12-20T06:47Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038441,rec_yds,19.5,,,17.5,,,2026-12-20T08:59Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038815,rec_yds,8.5,,,8.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047650,rec_yds,50.5,,,44.5,,,2026-12-19T23:51Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360939,rec_yds,20.5,,,21.5,,,2026-12-20T11:28Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361411,rec_yds,27.5,,,26.5,,,2026-12-20T06:06Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429615,rec_yds,79.5,,,76.5,,,2026-12-19T22:34Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430802,rec_yds,15.5,,,14.5,,,2026-12-19T22:38Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432260,rec_yds,10.5,,,10.5,,,2026-12-20T06:47Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569987,rec_yds,15.5,,,16.5,,,2026-12-20T06:06Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685261,rec_yds,18.5,,,22.5,,,2026-12-20T07:19Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870847,rec_yds,18.5,,,19.5,,,2026-12-19T23:31Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4876132,rec_yds,10.5,,,11.5,,,2026-12-20T00:16Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3043078,receptions,1.5,,,1.5,,,2026-12-17T03:46Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116365,receptions,2.5,,,2.5,,,2026-12-16T08:32Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4035687,receptions,1.5,,,1.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038441,receptions,2.5,,,2.5,,,2026-12-17T03:46Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038815,receptions,1.5,,,1.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047650,receptions,3.5,,,3.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360939,receptions,1.5,,,1.5,,,2026-12-17T03:46Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361411,receptions,2.5,,,2.5,,,2026-12-20T06:06Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429615,receptions,5.5,,,5.5,,,2026-12-16T14:59Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430802,receptions,1.5,,,1.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432260,receptions,1.5,,,1.5,,,2026-12-18T02:56Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569987,receptions,2.5,,,3.5,,,2026-12-20T01:04Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685261,receptions,2.5,,,2.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870847,receptions,1.5,,,1.5,,,2026-12-17T03:46Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4876132,receptions,1.5,,,1.5,,,2026-12-18T02:56Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+2578570,pass_att,32.5,,,32.5,,,2026-12-16T08:32Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116407,pass_att,30.5,,,31.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116365,rec_long,10.5,,,9.5,,,2026-12-19T06:53Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4035687,rec_long,8.5,,,9.5,,,2026-12-20T06:50Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038441,rec_long,9.5,,,8.5,,,2026-12-20T11:08Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038815,rec_long,7.5,,,7.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4047650,rec_long,22.5,,,21.5,,,2026-12-19T18:12Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360939,rec_long,15.5,,,15.5,,,2026-12-18T16:29Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361411,rec_long,13.5,,,13.5,,,2026-12-20T06:06Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429615,rec_long,25.5,,,24.5,,,2026-12-17T04:12Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430802,rec_long,12.5,,,11.5,,,2026-12-19T23:52Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432260,rec_long,8.5,,,8.5,,,2026-12-18T02:56Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569987,rec_long,9.5,,,8.5,,,2026-12-18T15:42Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685261,rec_long,11.5,,,12.5,,,2026-12-20T06:05Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870847,rec_long,14.5,,,14.5,,,2026-12-17T04:51Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4876132,rec_long,8.5,,,8.5,,,2026-12-18T16:29Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3043078,rush_rec_yds,73.5,,,72.5,,,2026-12-20T02:26Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038441,rush_rec_yds,39.5,,,38.5,,,2026-12-20T11:08Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038815,rush_rec_yds,40.5,,,35.5,,,2026-12-20T11:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569987,rush_rec_yds,78.5,,,95.5,,,2026-12-20T11:28Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+2578570,rush_long,4.5,,,4.5,,,2026-12-17T14:11Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3043078,rush_long,13.5,,,13.5,,,2026-12-20T06:24Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116407,rush_long,4.5,,,4.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4038815,rush_long,9.5,,,9.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569987,rush_long,14.5,,,16.5,,,2026-12-19T07:27Z,401873128,draftkings,2026-12-20T08:30:47+00:00,2026-12-20,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3052587,pass_yds,236.5,,,238.5,,,2026-12-19T09:09Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426339,pass_yds,206.5,,,200.5,,,2026-12-20T10:28Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3052587,pass_cmp,20.5,,,20.5,,,2026-12-19T23:47Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426339,pass_cmp,19.5,,,19.5,,,2026-12-16T21:38Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3052587,pass_tds,1.5,,,1.5,,,2026-12-17T02:29Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426339,pass_tds,1.5,,,1.5,,,2026-12-16T21:38Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239996,carries,12.5,,,13.5,,,2026-12-19T23:47Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430871,carries,16.5,,,14.5,,,2026-12-19T22:36Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3052587,rush_yds,14.5,,,14.5,,,2026-12-17T16:23Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239996,rush_yds,44.5,,,42.5,,,2026-12-17T23:57Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426339,rush_yds,18.5,,,16.5,,,2026-12-19T09:09Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430871,rush_yds,68.5,,,57.5,,,2026-12-20T04:05Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4568024,rush_yds,22.5,,,20.5,,,2026-12-19T15:16Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569682,rush_yds,22.5,,,23.5,,,2026-12-20T01:43Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116165,rec_yds,26.5,,,28.5,,,2026-12-17T21:31Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3929645,rec_yds,26.5,,,23.5,,,2026-12-20T04:05Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4036131,rec_yds,6.5,,,6.5,,,2026-12-17T17:34Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239996,rec_yds,10.5,,,11.5,,,2026-12-17T02:29Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4243331,rec_yds,31.5,,,32.5,,,2026-12-20T03:55Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361370,rec_yds,71.5,,,61.5,,,2026-12-19T23:52Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430834,rec_yds,14.5,,,17.5,,,2026-12-20T04:05Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430871,rec_yds,7.5,,,6.5,,,2026-12-20T09:32Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4567750,rec_yds,45.5,,,51.5,,,2026-12-20T10:28Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4568024,rec_yds,13.5,,,10.5,,,2026-12-20T04:27Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569559,rec_yds,28.5,,,28.5,,,2026-12-19T09:07Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569682,rec_yds,0.5,,,1.5,,,2026-12-18T11:54Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4880281,rec_yds,33.5,,,28.5,,,2026-12-19T23:52Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+5220680,rec_yds,42.5,,,41.5,,,2026-12-20T04:06Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116165,receptions,3.5,,,3.5,,,2026-12-17T15:35Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3929645,receptions,2.5,,,2.5,,,2026-12-16T21:38Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4036131,receptions,1.5,,,1.5,,,2026-12-17T15:40Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239996,receptions,1.5,,,1.5,,,2026-12-17T23:57Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4243331,receptions,3.5,,,3.5,,,2026-12-17T15:35Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361370,receptions,5.5,,,5.5,,,2026-12-19T04:41Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430834,receptions,1.5,,,1.5,,,2026-12-17T19:43Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430871,receptions,1.5,,,1.5,,,2026-12-20T06:47Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4567750,receptions,4.5,,,4.5,,,2026-12-17T02:29Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4568024,receptions,1.5,,,1.5,,,2026-12-19T00:03Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569559,receptions,3.5,,,3.5,,,2026-12-18T02:32Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569682,receptions,0.5,,,0.5,,,2026-12-18T10:11Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4880281,receptions,3.5,,,3.5,,,2026-12-16T22:20Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+5220680,receptions,3.5,,,3.5,,,2026-12-17T15:38Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3052587,pass_att,29.5,,,31.5,,,2026-12-20T02:31Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426339,pass_att,32.5,,,32.5,,,2026-12-17T01:44Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116165,rec_long,12.5,,,13.5,,,2026-12-17T21:30Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3929645,rec_long,15.5,,,13.5,,,2026-12-18T10:06Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239996,rec_long,7.5,,,8.5,,,2026-12-18T02:34Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4243331,rec_long,15.5,,,15.5,,,2026-12-20T00:26Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361370,rec_long,25.5,,,23.5,,,2026-12-19T09:09Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430834,rec_long,11.5,,,12.5,,,2026-12-19T16:40Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4567750,rec_long,18.5,,,19.5,,,2026-12-20T00:46Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4568024,rec_long,8.5,,,7.5,,,2026-12-18T23:57Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569559,rec_long,14.5,,,14.5,,,2026-12-18T16:58Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4880281,rec_long,17.5,,,15.5,,,2026-12-20T01:43Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+5220680,rec_long,22.5,,,20.5,,,2026-12-18T19:42Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239996,rush_rec_yds,58.5,,,58.5,,,2026-12-17T15:40Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430871,rush_rec_yds,80.5,,,80.5,,,2026-12-20T10:25Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4568024,rush_rec_yds,43.5,,,36.5,,,2026-12-20T04:27Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569682,rush_rec_yds,29.5,,,31.5,,,2026-12-19T09:58Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3052587,rush_long,9.5,,,8.5,,,2026-12-17T18:14Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239996,rush_long,10.5,,,10.5,,,2026-12-17T14:27Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426339,rush_long,9.5,,,8.5,,,2026-12-19T15:29Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430871,rush_long,15.5,,,15.5,,,2026-12-19T16:57Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4569682,rush_long,8.5,,,8.5,,,2026-12-18T11:34Z,401873134,draftkings,2026-12-20T08:30:48+00:00,2026-12-20,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,manual 12-20 02:30
+14012,pass_yds,213.5,,,214.5,,,2026-12-20T10:53Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426348,pass_yds,222.5,,,207.5,,,2026-12-16T17:01Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+14012,pass_cmp,20.5,,,20.5,,,2026-12-16T16:55Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426348,pass_cmp,20.5,,,19.5,,,2026-12-16T17:01Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+14012,pass_tds,1.5,,,1.5,,,2026-12-20T11:00Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426348,pass_tds,1.5,,,1.5,,,2026-12-16T04:44Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426348,carries,5.5,,,5.5,,,2026-12-17T19:24Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430807,carries,18.5,,,18.5,,,2026-12-20T07:55Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4575131,carries,15.5,,,15.5,,,2026-12-16T16:55Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+14012,rush_yds,0.5,,,0.5,,,2026-12-18T08:09Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+3068267,rush_yds,17.5,,,17.5,,,2026-12-20T11:23Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241474,rush_yds,17.5,,,17.5,,,2026-12-20T11:00Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426348,rush_yds,26.5,,,27.5,,,2026-12-18T08:42Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430807,rush_yds,78.5,,,77.5,,,2026-12-20T11:01Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4575131,rush_yds,60.5,,,63.5,,,2026-12-20T10:53Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4697815,rush_yds,9.5,,,11.5,,,2026-12-20T11:00Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+2976212,rec_yds,49.5,,,47.5,,,2026-12-20T11:28Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+3068267,rec_yds,10.5,,,10.5,,,2026-12-20T10:53Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360248,rec_yds,35.5,,,31.5,,,2026-12-20T11:12Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360635,rec_yds,38.5,,,40.5,,,2026-12-20T10:44Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361409,rec_yds,26.5,,,25.5,,,2026-12-20T10:45Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426502,rec_yds,80.5,,,72.5,,,2026-12-20T11:13Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430807,rec_yds,26.5,,,24.5,,,2026-12-20T11:20Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4575131,rec_yds,2.5,,,2.5,,,2026-12-20T10:44Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870612,rec_yds,19.5,,,14.5,,,2026-12-20T11:12Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081432,rec_yds,33.5,,,41.5,,,2026-12-20T11:23Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+2976212,receptions,4.5,,,4.5,,,2026-12-16T16:53Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+3068267,receptions,2.5,,,2.5,,,2026-12-18T20:07Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360248,receptions,3.5,,,3.5,,,2026-12-16T04:19Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360635,receptions,4.5,,,3.5,,,2026-12-16T17:35Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361409,receptions,1.5,,,1.5,,,2026-12-16T04:19Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426502,receptions,6.5,,,6.5,,,2026-12-16T04:19Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430807,receptions,3.5,,,3.5,,,2026-12-16T04:19Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4575131,receptions,0.5,,,0.5,,,2026-12-18T07:58Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870612,receptions,2.5,,,1.5,,,2026-12-19T17:13Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081432,receptions,3.5,,,3.5,,,2026-12-19T22:31Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+14012,pass_att,32.5,,,33.5,,,2026-12-20T11:00Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426348,pass_att,29.5,,,29.5,,,2026-12-16T16:52Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+2976212,rec_long,19.5,,,19.5,,,2026-12-18T12:25Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+3068267,rec_long,8.5,,,7.5,,,2026-12-19T07:37Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360248,rec_long,15.5,,,15.5,,,2026-12-20T11:00Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4360635,rec_long,16.5,,,16.5,,,2026-12-19T04:34Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4361409,rec_long,18.5,,,16.5,,,2026-12-19T02:26Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426502,rec_long,25.5,,,25.5,,,2026-12-16T22:19Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430807,rec_long,11.5,,,11.5,,,2026-12-16T22:19Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4870612,rec_long,12.5,,,9.5,,,2026-12-19T22:31Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+5081432,rec_long,16.5,,,18.5,,,2026-12-19T07:44Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+3068267,rush_rec_yds,32.5,,,32.5,,,2026-12-19T04:27Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430807,rush_rec_yds,110.5,,,107.5,,,2026-12-20T11:21Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4575131,rush_rec_yds,68.5,,,64.5,,,2026-12-19T22:47Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+3068267,rush_long,8.5,,,8.5,,,2026-12-19T04:27Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4426348,rush_long,12.5,,,12.5,,,2026-12-18T12:25Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430807,rush_long,15.5,,,15.5,,,2026-12-19T23:20Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+4575131,rush_long,14.5,,,13.5,,,2026-12-20T11:28Z,401873127,draftkings,2026-12-20T08:30:49+00:00,2026-12-20,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,manual 12-20 02:30
+3915511,pass_yds,306.5,,,300.5,,,2026-12-20T00:52Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685720,pass_yds,259.5,,,258.5,,,2026-12-20T11:26Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3915511,pass_cmp,26.5,,,24.5,,,2026-12-17T02:54Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685720,pass_cmp,21.5,,,21.5,,,2026-12-16T01:07Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3915511,pass_tds,2.5,,,2.5,,,2026-12-16T01:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685720,pass_tds,1.5,,,1.5,,,2026-12-16T01:07Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241416,carries,18.5,,,18.5,,,2026-12-16T03:25Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362238,carries,14.5,,,12.5,,,2026-12-18T20:50Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3915511,rush_yds,10.5,,,9.5,,,2026-12-18T19:51Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241416,rush_yds,84.5,,,78.5,,,2026-12-20T03:20Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362238,rush_yds,56.5,,,46.5,,,2026-12-20T05:36Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4678008,rush_yds,13.5,,,13.5,,,2026-12-20T00:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685720,rush_yds,4.5,,,2.5,,,2026-12-19T21:02Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116164,rec_yds,21.5,,,23.5,,,2026-12-20T11:15Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239993,rec_yds,72.5,,,72.5,,,2026-12-20T00:52Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241416,rec_yds,19.5,,,19.5,,,2026-12-19T23:51Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362238,rec_yds,29.5,,,26.5,,,2026-12-20T05:25Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362628,rec_yds,97.5,,,91.5,,,2026-12-20T11:23Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4368003,rec_yds,10.5,,,13.5,,,2026-12-19T06:03Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4372780,rec_yds,44.5,,,38.5,,,2026-12-20T11:20Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4567096,rec_yds,5.5,,,6.5,,,2026-12-20T00:35Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4678008,rec_yds,7.5,,,7.5,,,2026-12-20T10:16Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4683243,rec_yds,18.5,,,18.5,,,2026-12-20T00:18Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685472,rec_yds,64.5,,,64.5,,,2026-12-20T11:24Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4695883,rec_yds,59.5,,,51.5,,,2026-12-20T11:19Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+5085189,rec_yds,10.5,,,10.5,,,2026-12-20T00:02Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116164,receptions,1.5,,,1.5,,,2026-12-16T01:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239993,receptions,4.5,,,4.5,,,2026-12-16T01:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241416,receptions,2.5,,,2.5,,,2026-12-18T00:38Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362238,receptions,4.5,,,3.5,,,2026-12-18T19:47Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362628,receptions,7.5,,,6.5,,,2026-12-17T19:50Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4368003,receptions,1.5,,,1.5,,,2026-12-16T01:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4372780,receptions,3.5,,,3.5,,,2026-12-18T03:15Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4567096,receptions,0.5,,,0.5,,,2026-12-18T03:15Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4678008,receptions,1.5,,,1.5,,,2026-12-16T01:07Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4683243,receptions,2.5,,,1.5,,,2026-12-18T22:45Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685472,receptions,4.5,,,5.5,,,2026-12-18T00:36Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4695883,receptions,4.5,,,3.5,,,2026-12-20T11:19Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+5085189,receptions,1.5,,,1.5,,,2026-12-16T03:40Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3915511,pass_att,37.5,,,36.5,,,2026-12-17T01:10Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685720,pass_att,34.5,,,33.5,,,2026-12-18T00:22Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3116164,rec_long,15.5,,,16.5,,,2026-12-19T23:38Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4239993,rec_long,27.5,,,27.5,,,2026-12-19T19:49Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241416,rec_long,10.5,,,10.5,,,2026-12-20T00:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362238,rec_long,12.5,,,12.5,,,2026-12-18T15:19Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362628,rec_long,28.5,,,27.5,,,2026-12-18T22:43Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4368003,rec_long,8.5,,,9.5,,,2026-12-18T19:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4372780,rec_long,18.5,,,17.5,,,2026-12-20T09:00Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4567096,rec_long,4.5,,,4.5,,,2026-12-18T21:28Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4683243,rec_long,11.5,,,12.5,,,2026-12-20T05:36Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685472,rec_long,24.5,,,24.5,,,2026-12-18T00:46Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4695883,rec_long,23.5,,,22.5,,,2026-12-18T00:21Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+5085189,rec_long,8.5,,,8.5,,,2026-12-18T15:19Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241416,rush_rec_yds,109.5,,,103.5,,,2026-12-20T10:24Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362238,rush_rec_yds,92.5,,,78.5,,,2026-12-20T05:36Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4678008,rush_rec_yds,24.5,,,25.5,,,2026-12-20T00:53Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+3915511,rush_long,7.5,,,7.5,,,2026-12-18T19:51Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241416,rush_long,17.5,,,17.5,,,2026-12-18T00:31Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4362238,rush_long,12.5,,,12.5,,,2026-12-18T21:23Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4678008,rush_long,6.5,,,6.5,,,2026-12-20T05:36Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685720,rush_long,4.5,,,3.5,,,2026-12-19T21:02Z,401873129,draftkings,2026-12-20T08:30:50+00:00,2026-12-20,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432577,pass_yds,250.5,,,250.5,,,2026-12-20T06:41Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4889929,pass_yds,178.5,,,178.5,,,2026-12-18T19:56Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432577,pass_cmp,22.5,,,22.5,,,2026-12-20T06:07Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4889929,pass_cmp,16.5,,,16.5,,,2026-12-18T18:58Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432577,pass_tds,1.5,,,1.5,,,2026-12-16T05:05Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4889929,pass_tds,0.5,,,0.5,,,2026-12-18T18:58Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429059,carries,11.5,,,11.5,,,2026-12-18T21:49Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429939,carries,8.5,,,8.5,,,2026-12-18T21:49Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4882093,carries,15.5,,,17.5,,,2026-12-19T23:14Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241985,rush_yds,22.5,,,23.5,,,2026-12-19T22:43Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429059,rush_yds,38.5,,,39.5,,,2026-12-18T20:08Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429939,rush_yds,29.5,,,34.5,,,2026-12-20T05:09Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432577,rush_yds,11.5,,,11.5,,,2026-12-19T23:22Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4882093,rush_yds,61.5,,,66.5,,,2026-12-20T00:10Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4889929,rush_yds,6.5,,,7.5,,,2026-12-18T20:11Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3117256,rec_yds,23.5,,,22.5,,,2026-12-19T21:55Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916433,rec_yds,29.5,,,29.5,,,2026-12-19T13:26Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4258173,rec_yds,65.5,,,62.5,,,2026-12-19T22:43Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4366031,rec_yds,32.5,,,29.5,,,2026-12-19T23:24Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429022,rec_yds,12.5,,,20.5,,,2026-12-19T21:36Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429059,rec_yds,14.5,,,16.5,,,2026-12-19T21:55Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430539,rec_yds,23.5,,,21.5,,,2026-12-20T09:11Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432620,rec_yds,50.5,,,55.5,,,2026-12-20T00:10Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432708,rec_yds,27.5,,,30.5,,,2026-12-19T21:37Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432773,rec_yds,7.5,,,7.5,,,2026-12-19T09:12Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685415,rec_yds,4.5,,,4.5,,,2026-12-18T22:09Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4686422,rec_yds,32.5,,,34.5,,,2026-12-19T09:14Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4879194,rec_yds,11.5,,,11.5,,,2026-12-19T09:14Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4882093,rec_yds,11.5,,,10.5,,,2026-12-18T22:09Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3117256,receptions,2.5,,,2.5,,,2026-12-16T05:05Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916433,receptions,3.5,,,3.5,,,2026-12-18T19:06Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4258173,receptions,4.5,,,4.5,,,2026-12-17T22:04Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4366031,receptions,2.5,,,2.5,,,2026-12-16T05:05Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429022,receptions,1.5,,,1.5,,,2026-12-17T17:19Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429059,receptions,2.5,,,2.5,,,2026-12-16T05:05Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430539,receptions,2.5,,,2.5,,,2026-12-18T19:06Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432620,receptions,3.5,,,3.5,,,2026-12-18T18:32Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432708,receptions,2.5,,,2.5,,,2026-12-16T05:05Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432773,receptions,1.5,,,0.5,,,2026-12-19T17:13Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4685415,receptions,0.5,,,0.5,,,2026-12-18T21:05Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4686422,receptions,2.5,,,3.5,,,2026-12-18T17:32Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4879194,receptions,1.5,,,1.5,,,2026-12-18T19:06Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4882093,receptions,1.5,,,1.5,,,2026-12-18T19:03Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432577,pass_att,35.5,,,36.5,,,2026-12-18T20:08Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4889929,pass_att,28.5,,,28.5,,,2026-12-19T17:13Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3117256,rec_long,12.5,,,11.5,,,2026-12-18T20:15Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+3916433,rec_long,15.5,,,15.5,,,2026-12-18T20:11Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4258173,rec_long,23.5,,,23.5,,,2026-12-18T20:08Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4366031,rec_long,17.5,,,17.5,,,2026-12-20T10:19Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429022,rec_long,10.5,,,14.5,,,2026-12-19T13:48Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429059,rec_long,9.5,,,9.5,,,2026-12-17T22:22Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4430539,rec_long,12.5,,,12.5,,,2026-12-18T19:06Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432620,rec_long,21.5,,,22.5,,,2026-12-18T19:03Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432708,rec_long,15.5,,,18.5,,,2026-12-17T22:31Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4686422,rec_long,16.5,,,16.5,,,2026-12-18T19:57Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4879194,rec_long,9.5,,,9.5,,,2026-12-18T19:06Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4882093,rec_long,8.5,,,8.5,,,2026-12-18T22:09Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429059,rush_rec_yds,57.5,,,61.5,,,2026-12-19T23:34Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4882093,rush_rec_yds,78.5,,,83.5,,,2026-12-20T00:10Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4241985,rush_long,8.5,,,8.5,,,2026-12-18T22:09Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4429059,rush_long,10.5,,,10.5,,,2026-12-18T13:03Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4432577,rush_long,8.5,,,9.5,,,2026-12-18T21:49Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+4882093,rush_long,13.5,,,14.5,,,2026-12-20T08:29Z,401873132,draftkings,2026-12-20T08:30:51+00:00,2026-12-20,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,manual 12-20 02:30
+15864,pass_yds,225.5,,,223.5,,,2026-12-20T02:27Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4428512,pass_yds,200.5,,,201.5,,,2026-12-20T00:18Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+15864,pass_cmp,20.5,,,20.5,,,2026-12-20T09:15Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4428512,pass_cmp,19.5,,,19.5,,,2026-12-17T23:53Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+15864,pass_tds,1.5,,,1.5,,,2026-12-16T19:07Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4428512,pass_tds,1.5,,,1.5,,,2026-12-17T03:11Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4373626,carries,14.5,,,14.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427366,carries,11.5,,,11.5,,,2026-12-16T19:10Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427728,carries,7.5,,,7.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4685247,carries,13.5,,,13.5,,,2026-12-16T19:10Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+15864,rush_yds,4.5,,,4.5,,,2026-12-17T02:21Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4373626,rush_yds,54.5,,,54.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427366,rush_yds,46.5,,,44.5,,,2026-12-20T00:45Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427728,rush_yds,28.5,,,28.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4428512,rush_yds,9.5,,,8.5,,,2026-12-20T03:14Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4685247,rush_yds,58.5,,,58.5,,,2026-12-20T02:30Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4360739,rec_yds,19.5,,,21.5,,,2026-12-20T02:28Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4361307,rec_yds,63.5,,,65.5,,,2026-12-20T08:15Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4373626,rec_yds,8.5,,,9.5,,,2026-12-20T04:17Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4426844,rec_yds,8.5,,,8.5,,,2026-12-20T08:15Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427366,rec_yds,21.5,,,24.5,,,2026-12-19T23:29Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4569618,rec_yds,57.5,,,58.5,,,2026-12-19T23:16Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4597500,rec_yds,38.5,,,36.5,,,2026-12-20T09:15Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4685247,rec_yds,8.5,,,9.5,,,2026-12-17T23:51Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4699354,rec_yds,42.5,,,42.5,,,2026-12-20T02:29Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4723820,rec_yds,34.5,,,33.5,,,2026-12-20T02:28Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4808766,rec_yds,21.5,,,23.5,,,2026-12-20T02:27Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4869132,rec_yds,20.5,,,16.5,,,2026-12-17T03:17Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+5083315,rec_yds,15.5,,,16.5,,,2026-12-17T02:55Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4360739,receptions,1.5,,,2.5,,,2026-12-17T03:24Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4361307,receptions,6.5,,,6.5,,,2026-12-18T18:43Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4373626,receptions,1.5,,,1.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4426844,receptions,1.5,,,1.5,,,2026-12-20T07:02Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427366,receptions,2.5,,,3.5,,,2026-12-16T19:48Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4569618,receptions,4.5,,,4.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4597500,receptions,2.5,,,2.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4685247,receptions,1.5,,,1.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4699354,receptions,3.5,,,4.5,,,2026-12-19T05:38Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4723820,receptions,2.5,,,2.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4808766,receptions,2.5,,,2.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4869132,receptions,1.5,,,1.5,,,2026-12-17T03:11Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+5083315,receptions,1.5,,,1.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+15864,pass_att,29.5,,,29.5,,,2026-12-16T19:07Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4428512,pass_att,31.5,,,30.5,,,2026-12-18T22:46Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4360739,rec_long,12.5,,,12.5,,,2026-12-17T08:16Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4361307,rec_long,19.5,,,20.5,,,2026-12-17T08:16Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4426844,rec_long,7.5,,,7.5,,,2026-12-20T10:34Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427366,rec_long,11.5,,,11.5,,,2026-12-18T18:43Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4569618,rec_long,22.5,,,22.5,,,2026-12-17T08:17Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4597500,rec_long,21.5,,,21.5,,,2026-12-18T23:27Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4685247,rec_long,7.5,,,7.5,,,2026-12-20T00:19Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4699354,rec_long,18.5,,,18.5,,,2026-12-19T05:38Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4723820,rec_long,18.5,,,17.5,,,2026-12-17T08:31Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4808766,rec_long,11.5,,,11.5,,,2026-12-17T08:31Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4869132,rec_long,16.5,,,16.5,,,2026-12-17T12:51Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+5083315,rec_long,11.5,,,11.5,,,2026-12-17T08:17Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4373626,rush_rec_yds,67.5,,,68.5,,,2026-12-20T08:14Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427366,rush_rec_yds,72.5,,,74.5,,,2026-12-19T16:01Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4685247,rush_rec_yds,71.5,,,71.5,,,2026-12-20T02:27Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4427366,rush_long,13.5,,,13.5,,,2026-12-18T22:32Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4685247,rush_long,12.5,,,12.5,,,2026-12-19T19:17Z,401873135,draftkings,2026-12-20T08:30:53+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 02:30
+4426338,pass_yds,229.5,,,228.5,,,2026-12-20T08:19Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4837248,pass_yds,191.5,,,190.5,,,2026-12-20T02:25Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4426338,pass_cmp,21.5,,,21.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4837248,pass_cmp,17.5,,,17.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4426338,pass_tds,1.5,,,1.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4837248,pass_tds,1.5,,,1.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4686658,carries,7.5,,,7.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4702555,carries,17.5,,,17.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4837248,carries,4.5,,,4.5,,,2026-12-17T20:23Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4890973,carries,12.5,,,12.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4426338,rush_yds,8.5,,,8.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4568490,rush_yds,16.5,,,16.5,,,2026-12-16T02:00Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4686658,rush_yds,27.5,,,28.5,,,2026-12-18T02:11Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4702555,rush_yds,72.5,,,71.5,,,2026-12-20T06:45Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4837248,rush_yds,17.5,,,17.5,,,2026-12-18T14:41Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4890973,rush_yds,46.5,,,43.5,,,2026-12-20T01:38Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3051876,rec_yds,17.5,,,16.5,,,2026-12-18T02:12Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3128429,rec_yds,21.5,,,20.5,,,2026-12-20T02:24Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3911853,rec_yds,7.5,,,8.5,,,2026-12-18T02:12Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4372016,rec_yds,42.5,,,43.5,,,2026-12-20T06:38Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4428718,rec_yds,27.5,,,28.5,,,2026-12-19T22:18Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429086,rec_yds,24.5,,,25.5,,,2026-12-20T02:24Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4432665,rec_yds,62.5,,,60.5,,,2026-12-19T22:18Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4568490,rec_yds,28.5,,,24.5,,,2026-12-20T06:36Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4600981,rec_yds,46.5,,,39.5,,,2026-12-20T02:24Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4702555,rec_yds,8.5,,,7.5,,,2026-12-19T08:33Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4890973,rec_yds,28.5,,,28.5,,,2026-12-19T22:43Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3051876,receptions,2.5,,,2.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3128429,receptions,2.5,,,2.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3911853,receptions,1.5,,,1.5,,,2026-12-17T20:19Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4372016,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4428718,receptions,2.5,,,2.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429086,receptions,2.5,,,2.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4432665,receptions,5.5,,,5.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4568490,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4600981,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4702555,receptions,1.5,,,1.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4890973,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4426338,pass_att,33.5,,,33.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4837248,pass_att,30.5,,,30.5,,,2026-12-16T18:22Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3051876,rec_long,12.5,,,13.5,,,2026-12-16T02:54Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+3128429,rec_long,14.5,,,14.5,,,2026-12-17T16:45Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4372016,rec_long,19.5,,,19.5,,,2026-12-17T12:29Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4428718,rec_long,18.5,,,19.5,,,2026-12-20T10:31Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429086,rec_long,13.5,,,14.5,,,2026-12-19T20:32Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4432665,rec_long,20.5,,,20.5,,,2026-12-18T23:51Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4568490,rec_long,13.5,,,14.5,,,2026-12-17T16:45Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4600981,rec_long,20.5,,,19.5,,,2026-12-17T21:51Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4702555,rec_long,7.5,,,7.5,,,2026-12-16T08:37Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4890973,rec_long,13.5,,,14.5,,,2026-12-18T21:49Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4568490,rush_rec_yds,48.5,,,45.5,,,2026-12-20T06:36Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4702555,rush_rec_yds,86.5,,,83.5,,,2026-12-20T06:38Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4890973,rush_rec_yds,80.5,,,76.5,,,2026-12-20T02:24Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4568490,rush_long,7.5,,,8.5,,,2026-12-18T02:11Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4686658,rush_long,10.5,,,10.5,,,2026-12-18T01:18Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4702555,rush_long,13.5,,,15.5,,,2026-12-19T13:55Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4837248,rush_long,9.5,,,8.5,,,2026-12-18T14:12Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+4890973,rush_long,13.5,,,12.5,,,2026-12-18T02:11Z,401873137,draftkings,2026-12-20T08:30:54+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 02:30
+12483,pass_yds,231.5,,,237.5,,,2026-12-20T08:11Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2577417,pass_yds,260.5,,,256.5,,,2026-12-20T04:13Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+12483,pass_cmp,19.5,,,19.5,,,2026-12-15T17:24Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2577417,pass_cmp,23.5,,,23.5,,,2026-12-15T17:23Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+12483,pass_tds,1.5,,,1.5,,,2026-12-15T17:02Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2577417,pass_tds,1.5,,,1.5,,,2026-12-15T17:02Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4361579,carries,16.5,,,17.5,,,2026-12-19T09:07Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429096,carries,19.5,,,19.5,,,2026-12-15T18:28Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4430737,carries,8.5,,,8.5,,,2026-12-15T18:28Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+12483,rush_yds,0.5,,,0.5,,,2026-12-15T18:29Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2577417,rush_yds,10.5,,,9.5,,,2026-12-20T02:51Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4361579,rush_yds,61.5,,,64.5,,,2026-12-19T19:06Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4372519,rush_yds,10.5,,,10.5,,,2026-12-20T07:08Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429096,rush_yds,98.5,,,95.5,,,2026-12-20T02:37Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4430737,rush_yds,36.5,,,36.5,,,2026-12-20T04:47Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2573401,rec_yds,36.5,,,37.5,,,2026-12-18T23:48Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4241389,rec_yds,90.5,,,87.5,,,2026-12-20T08:57Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4242557,rec_yds,27.5,,,28.5,,,2026-12-17T20:38Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4360797,rec_yds,18.5,,,20.5,,,2026-12-20T02:19Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4361579,rec_yds,10.5,,,11.5,,,2026-12-16T16:12Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4426354,rec_yds,62.5,,,65.5,,,2026-12-20T08:08Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429096,rec_yds,13.5,,,12.5,,,2026-12-19T21:18Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4430737,rec_yds,17.5,,,14.5,,,2026-12-20T09:18Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4605951,rec_yds,11.5,,,11.5,,,2026-12-18T23:48Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4710855,rec_yds,50.5,,,48.5,,,2026-12-18T23:44Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4833029,rec_yds,7.5,,,6.5,,,2026-12-20T10:34Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+5083754,rec_yds,27.5,,,29.5,,,2026-12-19T07:24Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2573401,receptions,3.5,,,3.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4241389,receptions,7.5,,,7.5,,,2026-12-15T18:38Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4242557,receptions,3.5,,,3.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4360797,receptions,1.5,,,1.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4361579,receptions,2.5,,,2.5,,,2026-12-15T18:38Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4426354,receptions,5.5,,,5.5,,,2026-12-15T18:38Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429096,receptions,1.5,,,1.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4430737,receptions,2.5,,,2.5,,,2026-12-16T23:07Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4605951,receptions,1.5,,,1.5,,,2026-12-18T23:48Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4710855,receptions,3.5,,,3.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4833029,receptions,0.5,,,0.5,,,2026-12-18T23:48Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+5083754,receptions,2.5,,,3.5,,,2026-12-17T08:44Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+12483,pass_att,28.5,,,30.5,,,2026-12-19T08:49Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2577417,pass_att,36.5,,,36.5,,,2026-12-15T17:23Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2573401,rec_long,17.5,,,18.5,,,2026-12-19T21:17Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4241389,rec_long,26.5,,,26.5,,,2026-12-16T04:22Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4242557,rec_long,12.5,,,14.5,,,2026-12-18T02:59Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4360797,rec_long,15.5,,,16.5,,,2026-12-20T04:47Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4361579,rec_long,7.5,,,7.5,,,2026-12-16T10:59Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4426354,rec_long,22.5,,,22.5,,,2026-12-16T23:07Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429096,rec_long,9.5,,,9.5,,,2026-12-16T00:15Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4430737,rec_long,10.5,,,9.5,,,2026-12-20T09:18Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4605951,rec_long,10.5,,,10.5,,,2026-12-18T23:48Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4710855,rec_long,22.5,,,21.5,,,2026-12-20T04:55Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+5083754,rec_long,14.5,,,14.5,,,2026-12-16T01:14Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4361579,rush_rec_yds,76.5,,,79.5,,,2026-12-19T21:19Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429096,rush_rec_yds,118.5,,,114.5,,,2026-12-20T08:57Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4430737,rush_rec_yds,59.5,,,57.5,,,2026-12-19T21:18Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+2577417,rush_long,7.5,,,7.5,,,2026-12-19T22:17Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4361579,rush_long,12.5,,,14.5,,,2026-12-20T10:41Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4429096,rush_long,19.5,,,19.5,,,2026-12-16T23:07Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+4430737,rush_long,12.5,,,12.5,,,2026-12-18T20:24Z,401873136,draftkings,2026-12-20T08:30:55+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 02:30
+14880,pass_yds,244.5,,,241.5,,,2026-12-20T08:49Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3046779,pass_yds,239.5,,,235.5,,,2026-12-20T03:50Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+14880,pass_cmp,22.5,,,22.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3046779,pass_cmp,21.5,,,21.5,,,2026-12-15T15:41Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+14880,pass_tds,1.5,,,1.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3046779,pass_tds,1.5,,,1.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3042519,carries,9.5,,,9.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4360569,carries,12.5,,,12.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429795,carries,20.5,,,20.5,,,2026-12-15T23:52Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+14880,rush_yds,0.5,,,0.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3042519,rush_yds,33.5,,,32.5,,,2026-12-20T01:53Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3046779,rush_yds,1.5,,,2.5,,,2026-12-20T07:57Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4360569,rush_yds,42.5,,,43.5,,,2026-12-19T21:29Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4383429,rush_yds,3.5,,,3.5,,,2026-12-20T07:59Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429795,rush_yds,91.5,,,87.5,,,2026-12-20T08:51Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3042519,rec_yds,15.5,,,12.5,,,2026-12-20T01:53Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4036133,rec_yds,44.5,,,41.5,,,2026-12-20T01:53Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4241983,rec_yds,0.5,,,7.5,,,2026-12-20T00:09Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4262921,rec_yds,90.5,,,85.5,,,2026-12-18T03:16Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4360569,rec_yds,2.5,,,2.5,,,2026-12-20T06:54Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4374302,rec_yds,75.5,,,72.5,,,2026-12-20T07:57Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4426388,rec_yds,47.5,,,50.5,,,2026-12-19T23:02Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429205,rec_yds,43.5,,,40.5,,,2026-12-19T18:53Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429795,rec_yds,26.5,,,23.5,,,2026-12-19T23:02Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4430027,rec_yds,36.5,,,40.5,,,2026-12-20T03:48Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4433959,rec_yds,6.5,,,5.5,,,2026-12-18T23:07Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+5123663,rec_yds,12.5,,,13.5,,,2026-12-19T18:47Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3042519,receptions,2.5,,,2.5,,,2026-12-17T05:03Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4036133,receptions,4.5,,,4.5,,,2026-12-15T14:17Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4262921,receptions,7.5,,,7.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4360569,receptions,0.5,,,0.5,,,2026-12-20T06:54Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4374302,receptions,7.5,,,6.5,,,2026-12-20T00:14Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4426388,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429205,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429795,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4430027,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4433959,receptions,0.5,,,0.5,,,2026-12-18T13:56Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+5123663,receptions,1.5,,,1.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+14880,pass_att,35.5,,,35.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3046779,pass_att,33.5,,,32.5,,,2026-12-17T04:59Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3042519,rec_long,9.5,,,8.5,,,2026-12-18T00:55Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4036133,rec_long,17.5,,,17.5,,,2026-12-18T19:14Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4262921,rec_long,24.5,,,24.5,,,2026-12-20T07:50Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4374302,rec_long,23.5,,,22.5,,,2026-12-19T02:42Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4426388,rec_long,22.5,,,21.5,,,2026-12-18T20:37Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429205,rec_long,20.5,,,19.5,,,2026-12-18T19:14Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429795,rec_long,12.5,,,11.5,,,2026-12-19T18:47Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4430027,rec_long,18.5,,,18.5,,,2026-12-18T20:34Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+5123663,rec_long,12.5,,,12.5,,,2026-12-20T02:28Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3042519,rush_rec_yds,53.5,,,49.5,,,2026-12-19T18:10Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4360569,rush_rec_yds,48.5,,,48.5,,,2026-12-20T06:54Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429795,rush_rec_yds,123.5,,,115.5,,,2026-12-20T00:11Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+3042519,rush_long,10.5,,,10.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4360569,rush_long,11.5,,,11.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
+4429795,rush_long,16.5,,,15.5,,,2026-12-18T03:16Z,401873138,draftkings,2026-12-20T08:30:56+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 02:30
