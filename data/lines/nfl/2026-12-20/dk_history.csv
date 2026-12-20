@@ -152613,3 +152613,240 @@ pid,stat,line,over,under,line_open,over_open,under_open,updated,game_id,book,pul
 3042519,rush_long,10.5,,,10.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T19:31:00+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:30
 4360569,rush_long,11.5,,,11.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T19:31:00+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:30
 4429795,rush_long,16.5,,,15.5,,,2026-12-18T03:16Z,401873138,draftkings,2026-12-20T19:31:00+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:30
+15864,pass_yds,227.5,,,223.5,,,2026-12-20T22:02Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4428512,pass_yds,200.5,,,201.5,,,2026-12-20T14:09Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+15864,pass_cmp,19.5,,,20.5,,,2026-12-20T17:26Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4428512,pass_cmp,19.5,,,19.5,,,2026-12-17T23:53Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+15864,pass_tds,1.5,,,1.5,,,2026-12-16T19:07Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4428512,pass_tds,1.5,,,1.5,,,2026-12-17T03:11Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4373626,carries,14.5,,,14.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427366,carries,11.5,,,11.5,,,2026-12-16T19:10Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427728,carries,7.5,,,7.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4685247,carries,13.5,,,13.5,,,2026-12-16T19:10Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+15864,rush_yds,4.5,,,4.5,,,2026-12-17T02:21Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4373626,rush_yds,54.5,,,54.5,,,2026-12-20T19:08Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427366,rush_yds,46.5,,,44.5,,,2026-12-20T18:23Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427728,rush_yds,28.5,,,28.5,,,2026-12-20T18:00Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4428512,rush_yds,9.5,,,8.5,,,2026-12-20T17:53Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4685247,rush_yds,58.5,,,58.5,,,2026-12-20T17:53Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4360739,rec_yds,20.5,,,21.5,,,2026-12-17T03:16Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4361307,rec_yds,61.5,,,65.5,,,2026-12-20T22:02Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4373626,rec_yds,9.5,,,9.5,,,2026-12-20T18:38Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4426844,rec_yds,7.5,,,8.5,,,2026-12-20T22:30Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427366,rec_yds,20.5,,,24.5,,,2026-12-20T17:53Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4569618,rec_yds,58.5,,,58.5,,,2026-12-20T17:25Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4597500,rec_yds,38.5,,,36.5,,,2026-12-20T17:26Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4685247,rec_yds,8.5,,,9.5,,,2026-12-20T17:27Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4699354,rec_yds,45.5,,,42.5,,,2026-12-20T21:12Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4723820,rec_yds,34.5,,,33.5,,,2026-12-20T17:27Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4808766,rec_yds,22.5,,,23.5,,,2026-12-20T19:08Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4869132,rec_yds,20.5,,,16.5,,,2026-12-20T18:38Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+5083315,rec_yds,15.5,,,16.5,,,2026-12-17T02:55Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4360739,receptions,2.5,,,2.5,,,2026-12-17T03:24Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4361307,receptions,6.5,,,6.5,,,2026-12-20T16:01Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4373626,receptions,1.5,,,1.5,,,2026-12-20T00:25Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4426844,receptions,1.5,,,1.5,,,2026-12-20T07:02Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427366,receptions,2.5,,,3.5,,,2026-12-16T19:48Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4569618,receptions,4.5,,,4.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4597500,receptions,2.5,,,2.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4685247,receptions,1.5,,,1.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4699354,receptions,3.5,,,4.5,,,2026-12-20T14:10Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4723820,receptions,2.5,,,2.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4808766,receptions,2.5,,,2.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4869132,receptions,1.5,,,1.5,,,2026-12-17T03:11Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+5083315,receptions,1.5,,,1.5,,,2026-12-16T19:22Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+15864,pass_att,29.5,,,29.5,,,2026-12-16T19:07Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4428512,pass_att,30.5,,,30.5,,,2026-12-18T22:46Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4360739,rec_long,12.5,,,12.5,,,2026-12-20T18:38Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4361307,rec_long,18.5,,,20.5,,,2026-12-20T18:00Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4426844,rec_long,7.5,,,7.5,,,2026-12-20T10:34Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427366,rec_long,11.5,,,11.5,,,2026-12-18T18:43Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4569618,rec_long,22.5,,,22.5,,,2026-12-17T08:17Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4597500,rec_long,20.5,,,21.5,,,2026-12-20T19:08Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4685247,rec_long,7.5,,,7.5,,,2026-12-20T00:19Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4699354,rec_long,19.5,,,18.5,,,2026-12-20T16:05Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4723820,rec_long,18.5,,,17.5,,,2026-12-17T08:31Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4808766,rec_long,12.5,,,11.5,,,2026-12-20T17:53Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4869132,rec_long,16.5,,,16.5,,,2026-12-17T12:51Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+5083315,rec_long,11.5,,,11.5,,,2026-12-17T08:17Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4373626,rush_rec_yds,68.5,,,68.5,,,2026-12-20T18:38Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427366,rush_rec_yds,73.5,,,74.5,,,2026-12-20T17:25Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4685247,rush_rec_yds,71.5,,,71.5,,,2026-12-20T17:53Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4373626,rush_long,13.5,,,13.5,,,2026-12-20T14:04Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427366,rush_long,13.5,,,13.5,,,2026-12-18T22:32Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4427728,rush_long,10.5,,,9.5,,,2026-12-20T20:30Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4428512,rush_long,7.5,,,7.5,,,2026-12-20T18:00Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4685247,rush_long,12.5,,,12.5,,,2026-12-19T19:17Z,401873135,draftkings,2026-12-20T19:46:01+00:00,2026-12-20,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,manual 12-20 13:46
+4426338,pass_yds,232.5,,,228.5,,,2026-12-20T18:30Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4837248,pass_yds,193.5,,,190.5,,,2026-12-20T22:01Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426338,pass_cmp,21.5,,,21.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4837248,pass_cmp,17.5,,,17.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426338,pass_tds,1.5,,,1.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4837248,pass_tds,1.5,,,1.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4686658,carries,7.5,,,7.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4702555,carries,17.5,,,17.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4837248,carries,4.5,,,4.5,,,2026-12-17T20:23Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4890973,carries,12.5,,,12.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426338,rush_yds,8.5,,,8.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4568490,rush_yds,16.5,,,16.5,,,2026-12-16T02:00Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4686658,rush_yds,26.5,,,28.5,,,2026-12-18T02:12Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4702555,rush_yds,73.5,,,71.5,,,2026-12-20T06:45Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4837248,rush_yds,17.5,,,17.5,,,2026-12-18T14:41Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4890973,rush_yds,45.5,,,43.5,,,2026-12-20T20:31Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3051876,rec_yds,21.5,,,16.5,,,2026-12-20T18:48Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3128429,rec_yds,22.5,,,20.5,,,2026-12-20T21:10Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3911853,rec_yds,7.5,,,8.5,,,2026-12-20T18:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4372016,rec_yds,42.5,,,43.5,,,2026-12-20T18:47Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4428718,rec_yds,29.5,,,28.5,,,2026-12-20T21:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429086,rec_yds,21.5,,,25.5,,,2026-12-20T18:28Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4432665,rec_yds,62.5,,,60.5,,,2026-12-20T21:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4568490,rec_yds,27.5,,,24.5,,,2026-12-20T21:10Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4600981,rec_yds,44.5,,,39.5,,,2026-12-20T18:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4702555,rec_yds,8.5,,,7.5,,,2026-12-19T08:33Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4890973,rec_yds,28.5,,,28.5,,,2026-12-20T21:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3051876,receptions,2.5,,,2.5,,,2026-12-20T18:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3128429,receptions,2.5,,,2.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3911853,receptions,1.5,,,1.5,,,2026-12-17T20:19Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4372016,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4428718,receptions,2.5,,,2.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429086,receptions,2.5,,,2.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4432665,receptions,5.5,,,5.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4568490,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4600981,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4702555,receptions,1.5,,,1.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4890973,receptions,3.5,,,3.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426338,pass_att,33.5,,,33.5,,,2026-12-16T02:08Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4837248,pass_att,30.5,,,30.5,,,2026-12-16T18:22Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3051876,rec_long,12.5,,,13.5,,,2026-12-20T18:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+3128429,rec_long,14.5,,,14.5,,,2026-12-17T16:45Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4372016,rec_long,20.5,,,19.5,,,2026-12-17T16:45Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4428718,rec_long,18.5,,,19.5,,,2026-12-20T21:46Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429086,rec_long,12.5,,,14.5,,,2026-12-20T20:32Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4432665,rec_long,20.5,,,20.5,,,2026-12-20T19:13Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4568490,rec_long,13.5,,,14.5,,,2026-12-20T21:10Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4600981,rec_long,20.5,,,19.5,,,2026-12-17T21:51Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4702555,rec_long,7.5,,,7.5,,,2026-12-20T20:01Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4890973,rec_long,13.5,,,14.5,,,2026-12-20T21:27Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4568490,rush_rec_yds,47.5,,,45.5,,,2026-12-20T08:18Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4702555,rush_rec_yds,86.5,,,83.5,,,2026-12-20T18:30Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4890973,rush_rec_yds,79.5,,,76.5,,,2026-12-20T21:06Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426338,rush_long,6.5,,,6.5,,,2026-12-20T19:36Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4568490,rush_long,7.5,,,8.5,,,2026-12-18T02:11Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4686658,rush_long,10.5,,,10.5,,,2026-12-18T01:18Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4702555,rush_long,13.5,,,15.5,,,2026-12-19T13:55Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4837248,rush_long,9.5,,,8.5,,,2026-12-18T14:12Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+4890973,rush_long,12.5,,,12.5,,,2026-12-18T02:11Z,401873137,draftkings,2026-12-20T19:46:03+00:00,2026-12-20,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,manual 12-20 13:46
+12483,pass_yds,230.5,,,237.5,,,2026-12-20T20:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2577417,pass_yds,261.5,,,256.5,,,2026-12-20T22:30Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+12483,pass_cmp,19.5,,,19.5,,,2026-12-15T17:24Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2577417,pass_cmp,23.5,,,23.5,,,2026-12-15T17:23Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+12483,pass_tds,1.5,,,1.5,,,2026-12-15T17:02Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2577417,pass_tds,1.5,,,1.5,,,2026-12-15T17:02Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4361579,carries,16.5,,,17.5,,,2026-12-19T09:07Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429096,carries,19.5,,,19.5,,,2026-12-15T18:28Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4430737,carries,8.5,,,8.5,,,2026-12-15T18:28Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+12483,rush_yds,0.5,,,0.5,,,2026-12-15T18:29Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2577417,rush_yds,10.5,,,9.5,,,2026-12-20T22:26Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4361579,rush_yds,61.5,,,64.5,,,2026-12-20T22:26Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4372519,rush_yds,10.5,,,10.5,,,2026-12-20T07:08Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429096,rush_yds,95.5,,,95.5,,,2026-12-20T18:28Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4430737,rush_yds,36.5,,,36.5,,,2026-12-20T04:47Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2573401,rec_yds,36.5,,,37.5,,,2026-12-20T15:21Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4241389,rec_yds,91.5,,,87.5,,,2026-12-20T22:30Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4242557,rec_yds,27.5,,,28.5,,,2026-12-17T20:38Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4360797,rec_yds,18.5,,,20.5,,,2026-12-20T19:49Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4361579,rec_yds,9.5,,,11.5,,,2026-12-16T16:54Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426354,rec_yds,59.5,,,65.5,,,2026-12-20T22:26Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429096,rec_yds,13.5,,,12.5,,,2026-12-20T18:10Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4430737,rec_yds,17.5,,,14.5,,,2026-12-20T20:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4605951,rec_yds,10.5,,,11.5,,,2026-12-20T22:26Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4710855,rec_yds,49.5,,,48.5,,,2026-12-20T19:49Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4833029,rec_yds,6.5,,,6.5,,,2026-12-20T21:00Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+5083754,rec_yds,29.5,,,29.5,,,2026-12-16T01:14Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2573401,receptions,3.5,,,3.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4241389,receptions,7.5,,,7.5,,,2026-12-15T18:38Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4242557,receptions,3.5,,,3.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4360797,receptions,1.5,,,1.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4361579,receptions,2.5,,,2.5,,,2026-12-15T18:38Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426354,receptions,4.5,,,5.5,,,2026-12-20T18:27Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429096,receptions,1.5,,,1.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4430737,receptions,2.5,,,2.5,,,2026-12-16T23:07Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4605951,receptions,1.5,,,1.5,,,2026-12-18T23:48Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4710855,receptions,3.5,,,3.5,,,2026-12-15T18:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4833029,receptions,0.5,,,0.5,,,2026-12-18T23:48Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+5083754,receptions,2.5,,,3.5,,,2026-12-17T08:44Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+12483,pass_att,28.5,,,30.5,,,2026-12-19T08:49Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2577417,pass_att,36.5,,,36.5,,,2026-12-15T17:23Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2573401,rec_long,17.5,,,18.5,,,2026-12-19T21:17Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4241389,rec_long,26.5,,,26.5,,,2026-12-16T04:22Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4242557,rec_long,12.5,,,14.5,,,2026-12-18T02:59Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4360797,rec_long,15.5,,,16.5,,,2026-12-20T04:47Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4361579,rec_long,7.5,,,7.5,,,2026-12-16T10:59Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4426354,rec_long,21.5,,,22.5,,,2026-12-20T18:25Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429096,rec_long,9.5,,,9.5,,,2026-12-16T00:15Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4430737,rec_long,10.5,,,9.5,,,2026-12-20T09:18Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4605951,rec_long,10.5,,,10.5,,,2026-12-20T22:26Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4710855,rec_long,22.5,,,21.5,,,2026-12-20T04:55Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+5083754,rec_long,15.5,,,14.5,,,2026-12-20T20:57Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4361579,rush_rec_yds,75.5,,,79.5,,,2026-12-20T22:26Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429096,rush_rec_yds,114.5,,,114.5,,,2026-12-20T18:25Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4430737,rush_rec_yds,60.5,,,57.5,,,2026-12-20T18:43Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+2577417,rush_long,7.5,,,7.5,,,2026-12-20T17:03Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4361579,rush_long,12.5,,,14.5,,,2026-12-20T10:41Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4429096,rush_long,19.5,,,19.5,,,2026-12-16T23:07Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+4430737,rush_long,12.5,,,12.5,,,2026-12-20T17:03Z,401873136,draftkings,2026-12-20T19:46:05+00:00,2026-12-20,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,manual 12-20 13:46
+14880,pass_yds,247.5,,,241.5,,,2026-12-20T20:15Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3046779,pass_yds,243.5,,,235.5,,,2026-12-20T20:15Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+14880,pass_cmp,22.5,,,22.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3046779,pass_cmp,21.5,,,21.5,,,2026-12-15T15:41Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+14880,pass_tds,1.5,,,1.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3046779,pass_tds,1.5,,,1.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3042519,carries,9.5,,,9.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4360569,carries,12.5,,,12.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429795,carries,20.5,,,20.5,,,2026-12-15T23:52Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+14880,rush_yds,0.5,,,0.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3042519,rush_yds,32.5,,,32.5,,,2026-12-20T20:15Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3046779,rush_yds,1.5,,,2.5,,,2026-12-20T07:57Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4360569,rush_yds,42.5,,,43.5,,,2026-12-20T18:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4383429,rush_yds,3.5,,,3.5,,,2026-12-20T07:59Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429795,rush_yds,86.5,,,87.5,,,2026-12-20T16:52Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3042519,rec_yds,15.5,,,12.5,,,2026-12-20T18:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4036133,rec_yds,43.5,,,41.5,,,2026-12-20T19:09Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4241983,rec_yds,0.5,,,7.5,,,2026-12-20T00:09Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4262921,rec_yds,92.5,,,85.5,,,2026-12-20T19:15Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4360569,rec_yds,2.5,,,2.5,,,2026-12-20T18:22Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4374302,rec_yds,78.5,,,72.5,,,2026-12-20T21:57Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4426388,rec_yds,47.5,,,50.5,,,2026-12-20T14:00Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429205,rec_yds,42.5,,,40.5,,,2026-12-20T16:37Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429795,rec_yds,27.5,,,23.5,,,2026-12-20T18:24Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4430027,rec_yds,38.5,,,40.5,,,2026-12-19T10:46Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4433959,rec_yds,6.5,,,5.5,,,2026-12-20T19:38Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+5123663,rec_yds,12.5,,,13.5,,,2026-12-20T19:09Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3042519,receptions,2.5,,,2.5,,,2026-12-17T05:03Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4036133,receptions,4.5,,,4.5,,,2026-12-15T14:17Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4262921,receptions,7.5,,,7.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4360569,receptions,0.5,,,0.5,,,2026-12-20T06:54Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4374302,receptions,7.5,,,6.5,,,2026-12-20T00:14Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4426388,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429205,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429795,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4430027,receptions,3.5,,,3.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4433959,receptions,0.5,,,0.5,,,2026-12-18T13:56Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+5123663,receptions,1.5,,,1.5,,,2026-12-15T07:30Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+14880,pass_att,35.5,,,35.5,,,2026-12-15T07:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3046779,pass_att,33.5,,,32.5,,,2026-12-20T18:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3042519,rec_long,9.5,,,8.5,,,2026-12-20T16:29Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4036133,rec_long,17.5,,,17.5,,,2026-12-18T19:14Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4262921,rec_long,25.5,,,24.5,,,2026-12-20T12:42Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4374302,rec_long,23.5,,,22.5,,,2026-12-19T02:42Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4426388,rec_long,22.5,,,21.5,,,2026-12-18T20:37Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429205,rec_long,20.5,,,19.5,,,2026-12-18T19:14Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429795,rec_long,12.5,,,11.5,,,2026-12-19T18:47Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4430027,rec_long,18.5,,,18.5,,,2026-12-18T20:34Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+5123663,rec_long,12.5,,,12.5,,,2026-12-20T16:29Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3042519,rush_rec_yds,53.5,,,49.5,,,2026-12-20T18:25Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4360569,rush_rec_yds,48.5,,,48.5,,,2026-12-20T16:11Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429795,rush_rec_yds,118.5,,,115.5,,,2026-12-20T18:23Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+3042519,rush_long,10.5,,,10.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4360569,rush_long,11.5,,,11.5,,,2026-12-15T07:36Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
+4429795,rush_long,16.5,,,15.5,,,2026-12-18T03:16Z,401873138,draftkings,2026-12-20T19:46:07+00:00,2026-12-20,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,manual 12-20 13:46
