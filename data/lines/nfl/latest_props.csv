@@ -1,203 +1,203 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-Kirk Cousins,player_pass_yds,player_pass_yds,250.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Kirk Cousins,player_pass_yds,player_pass_yds,250.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jared Goff,player_pass_yds,player_pass_yds,245.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jared Goff,player_pass_yds,player_pass_yds,245.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Kirk Cousins,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Kirk Cousins,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jared Goff,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jared Goff,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Kirk Cousins,player_rush_yds,player_rush_yds,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Kirk Cousins,player_rush_yds,player_rush_yds,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_rush_yds,player_rush_yds,33.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_rush_yds,player_rush_yds,33.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jared Goff,player_rush_yds,player_rush_yds,2.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jared Goff,player_rush_yds,player_rush_yds,2.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_rush_yds,player_rush_yds,45.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_rush_yds,player_rush_yds,45.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jacob Saylors,player_rush_yds,player_rush_yds,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jacob Saylors,player_rush_yds,player_rush_yds,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_rush_yds,player_rush_yds,85.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_rush_yds,player_rush_yds,85.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-T.J. Hockenson,player_reception_yds,player_reception_yds,44.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-T.J. Hockenson,player_reception_yds,player_reception_yds,44.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Cody White,player_reception_yds,player_reception_yds,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Cody White,player_reception_yds,player_reception_yds,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Justin Jefferson,player_reception_yds,player_reception_yds,89.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Justin Jefferson,player_reception_yds,player_reception_yds,89.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_reception_yds,player_reception_yds,2.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_reception_yds,player_reception_yds,2.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Amon-Ra St. Brown,player_reception_yds,player_reception_yds,77.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Amon-Ra St. Brown,player_reception_yds,player_reception_yds,77.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jameson Williams,player_reception_yds,player_reception_yds,48.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jameson Williams,player_reception_yds,player_reception_yds,48.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Addison,player_reception_yds,player_reception_yds,45.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Addison,player_reception_yds,player_reception_yds,45.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_reception_yds,player_reception_yds,26.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_reception_yds,player_reception_yds,26.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Sam LaPorta,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Sam LaPorta,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Ben Yurosek,player_reception_yds,player_reception_yds,6.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Ben Yurosek,player_reception_yds,player_reception_yds,6.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Isaac TeSlaa,player_reception_yds,player_reception_yds,11.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Isaac TeSlaa,player_reception_yds,player_reception_yds,11.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_receptions,player_receptions,2.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_receptions,player_receptions,2.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-T.J. Hockenson,player_receptions,player_receptions,4.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-T.J. Hockenson,player_receptions,player_receptions,4.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Justin Jefferson,player_receptions,player_receptions,7.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Justin Jefferson,player_receptions,player_receptions,7.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_receptions,player_receptions,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_receptions,player_receptions,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Amon-Ra St. Brown,player_receptions,player_receptions,7.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Amon-Ra St. Brown,player_receptions,player_receptions,7.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jameson Williams,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jameson Williams,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Addison,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Addison,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Sam LaPorta,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Sam LaPorta,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Ben Yurosek,player_receptions,player_receptions,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Ben Yurosek,player_receptions,player_receptions,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Isaac TeSlaa,player_receptions,player_receptions,1.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Isaac TeSlaa,player_receptions,player_receptions,1.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-T.J. Hockenson,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-T.J. Hockenson,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Justin Jefferson,player_reception_longest,player_reception_longest,25.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Justin Jefferson,player_reception_longest,player_reception_longest,25.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jameson Williams,player_reception_longest,player_reception_longest,22.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jameson Williams,player_reception_longest,player_reception_longest,22.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Addison,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Addison,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Sam LaPorta,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Sam LaPorta,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Isaac TeSlaa,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Isaac TeSlaa,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_rush_longest,player_rush_longest,10.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Aaron Jones,player_rush_longest,player_rush_longest,10.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jordan Mason,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_rush_longest,player_rush_longest,16.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Jahmyr Gibbs,player_rush_longest,player_rush_longest,16.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:15:31+00:00
-Patrick Mahomes,player_pass_yds,player_pass_yds,225.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Patrick Mahomes,player_pass_yds,player_pass_yds,225.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_pass_yds,player_pass_yds,160.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_pass_yds,player_pass_yds,160.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Patrick Mahomes,player_rush_yds,player_rush_yds,7.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Patrick Mahomes,player_rush_yds,player_rush_yds,7.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_rush_yds,player_rush_yds,14.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_rush_yds,player_rush_yds,14.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_rush_yds,player_rush_yds,86.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_rush_yds,player_rush_yds,86.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_rush_yds,player_rush_yds,49.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_rush_yds,player_rush_yds,49.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_rush_yds,player_rush_yds,12.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_rush_yds,player_rush_yds,12.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Travis Kelce,player_reception_yds,player_reception_yds,41.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Travis Kelce,player_reception_yds,player_reception_yds,41.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Mack Hollins,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Mack Hollins,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Hunter Henry,player_reception_yds,player_reception_yds,26.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Hunter Henry,player_reception_yds,player_reception_yds,26.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Noah Gray,player_reception_yds,player_reception_yds,11.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Noah Gray,player_reception_yds,player_reception_yds,11.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Romeo Doubs,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Romeo Doubs,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-DeMario Douglas,player_reception_yds,player_reception_yds,23.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-DeMario Douglas,player_reception_yds,player_reception_yds,23.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rashee Rice,player_reception_yds,player_reception_yds,34.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rashee Rice,player_reception_yds,player_reception_yds,34.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Xavier Worthy,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Xavier Worthy,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Josh Downs,player_reception_yds,player_reception_yds,40.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Josh Downs,player_reception_yds,player_reception_yds,40.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Eli Raridon,player_reception_yds,player_reception_yds,18.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Eli Raridon,player_reception_yds,player_reception_yds,18.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Cyrus Allen,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Cyrus Allen,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Travis Kelce,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Travis Kelce,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Mack Hollins,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Mack Hollins,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Hunter Henry,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Hunter Henry,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Noah Gray,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Noah Gray,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Romeo Doubs,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Romeo Doubs,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-DeMario Douglas,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-DeMario Douglas,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rashee Rice,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rashee Rice,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Xavier Worthy,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Xavier Worthy,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Josh Downs,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Josh Downs,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Eli Raridon,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Eli Raridon,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Cyrus Allen,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Cyrus Allen,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Travis Kelce,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Travis Kelce,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Mack Hollins,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Mack Hollins,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Hunter Henry,player_reception_longest,player_reception_longest,14.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Hunter Henry,player_reception_longest,player_reception_longest,14.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Noah Gray,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Noah Gray,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Romeo Doubs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Romeo Doubs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-DeMario Douglas,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-DeMario Douglas,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rashee Rice,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rashee Rice,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Xavier Worthy,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Xavier Worthy,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Josh Downs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Josh Downs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Eli Raridon,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Eli Raridon,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Cyrus Allen,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Cyrus Allen,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Patrick Mahomes,player_rush_longest,player_rush_longest,6.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Patrick Mahomes,player_rush_longest,player_rush_longest,6.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_rush_longest,player_rush_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Tommy DeVito,player_rush_longest,player_rush_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_rush_longest,player_rush_longest,15.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Kenneth Walker III,player_rush_longest,player_rush_longest,15.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Rhamondre Stevenson,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_rush_longest,player_rush_longest,6.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
-Emmett Johnson,player_rush_longest,player_rush_longest,6.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:15:32+00:00
+Kirk Cousins,player_pass_yds,player_pass_yds,252.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Kirk Cousins,player_pass_yds,player_pass_yds,252.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jared Goff,player_pass_yds,player_pass_yds,246.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jared Goff,player_pass_yds,player_pass_yds,246.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Kirk Cousins,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Kirk Cousins,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jared Goff,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jared Goff,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Kirk Cousins,player_rush_yds,player_rush_yds,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Kirk Cousins,player_rush_yds,player_rush_yds,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_rush_yds,player_rush_yds,33.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_rush_yds,player_rush_yds,33.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jared Goff,player_rush_yds,player_rush_yds,2.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jared Goff,player_rush_yds,player_rush_yds,2.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_rush_yds,player_rush_yds,44.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_rush_yds,player_rush_yds,44.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jacob Saylors,player_rush_yds,player_rush_yds,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jacob Saylors,player_rush_yds,player_rush_yds,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_rush_yds,player_rush_yds,84.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_rush_yds,player_rush_yds,84.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+T.J. Hockenson,player_reception_yds,player_reception_yds,44.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+T.J. Hockenson,player_reception_yds,player_reception_yds,44.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Cody White,player_reception_yds,player_reception_yds,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Cody White,player_reception_yds,player_reception_yds,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Justin Jefferson,player_reception_yds,player_reception_yds,90.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Justin Jefferson,player_reception_yds,player_reception_yds,90.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_reception_yds,player_reception_yds,1.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_reception_yds,player_reception_yds,1.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Amon-Ra St. Brown,player_reception_yds,player_reception_yds,77.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Amon-Ra St. Brown,player_reception_yds,player_reception_yds,77.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jameson Williams,player_reception_yds,player_reception_yds,47.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jameson Williams,player_reception_yds,player_reception_yds,47.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Addison,player_reception_yds,player_reception_yds,46.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Addison,player_reception_yds,player_reception_yds,46.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_reception_yds,player_reception_yds,26.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_reception_yds,player_reception_yds,26.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Sam LaPorta,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Sam LaPorta,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Ben Yurosek,player_reception_yds,player_reception_yds,6.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Ben Yurosek,player_reception_yds,player_reception_yds,6.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Isaac TeSlaa,player_reception_yds,player_reception_yds,12.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Isaac TeSlaa,player_reception_yds,player_reception_yds,12.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_receptions,player_receptions,2.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_receptions,player_receptions,2.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+T.J. Hockenson,player_receptions,player_receptions,4.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+T.J. Hockenson,player_receptions,player_receptions,4.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Justin Jefferson,player_receptions,player_receptions,7.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Justin Jefferson,player_receptions,player_receptions,7.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_receptions,player_receptions,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_receptions,player_receptions,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Amon-Ra St. Brown,player_receptions,player_receptions,7.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Amon-Ra St. Brown,player_receptions,player_receptions,7.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jameson Williams,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jameson Williams,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Addison,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Addison,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Sam LaPorta,player_receptions,player_receptions,3.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Sam LaPorta,player_receptions,player_receptions,3.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Ben Yurosek,player_receptions,player_receptions,0.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Ben Yurosek,player_receptions,player_receptions,0.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Isaac TeSlaa,player_receptions,player_receptions,1.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Isaac TeSlaa,player_receptions,player_receptions,1.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+T.J. Hockenson,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+T.J. Hockenson,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Justin Jefferson,player_reception_longest,player_reception_longest,25.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Justin Jefferson,player_reception_longest,player_reception_longest,25.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jameson Williams,player_reception_longest,player_reception_longest,22.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jameson Williams,player_reception_longest,player_reception_longest,22.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Addison,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Addison,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Sam LaPorta,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Sam LaPorta,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Isaac TeSlaa,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Isaac TeSlaa,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_rush_longest,player_rush_longest,10.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Aaron Jones,player_rush_longest,player_rush_longest,10.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jordan Mason,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_rush_longest,player_rush_longest,16.5,Over,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Jahmyr Gibbs,player_rush_longest,player_rush_longest,16.5,Under,,,draftkings,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,2026-12-21T00:30:52+00:00
+Patrick Mahomes,player_pass_yds,player_pass_yds,226.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Patrick Mahomes,player_pass_yds,player_pass_yds,226.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_pass_yds,player_pass_yds,160.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_pass_yds,player_pass_yds,160.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Patrick Mahomes,player_rush_yds,player_rush_yds,7.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Patrick Mahomes,player_rush_yds,player_rush_yds,7.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_rush_yds,player_rush_yds,14.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_rush_yds,player_rush_yds,14.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_rush_yds,player_rush_yds,86.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_rush_yds,player_rush_yds,86.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_rush_yds,player_rush_yds,49.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_rush_yds,player_rush_yds,49.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_rush_yds,player_rush_yds,12.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_rush_yds,player_rush_yds,12.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Travis Kelce,player_reception_yds,player_reception_yds,41.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Travis Kelce,player_reception_yds,player_reception_yds,41.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Mack Hollins,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Mack Hollins,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Hunter Henry,player_reception_yds,player_reception_yds,26.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Hunter Henry,player_reception_yds,player_reception_yds,26.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Noah Gray,player_reception_yds,player_reception_yds,11.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Noah Gray,player_reception_yds,player_reception_yds,11.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Romeo Doubs,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Romeo Doubs,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+DeMario Douglas,player_reception_yds,player_reception_yds,23.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+DeMario Douglas,player_reception_yds,player_reception_yds,23.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rashee Rice,player_reception_yds,player_reception_yds,34.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rashee Rice,player_reception_yds,player_reception_yds,34.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Xavier Worthy,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Xavier Worthy,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Josh Downs,player_reception_yds,player_reception_yds,40.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Josh Downs,player_reception_yds,player_reception_yds,40.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Eli Raridon,player_reception_yds,player_reception_yds,18.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Eli Raridon,player_reception_yds,player_reception_yds,18.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Cyrus Allen,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Cyrus Allen,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Travis Kelce,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Travis Kelce,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Mack Hollins,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Mack Hollins,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Hunter Henry,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Hunter Henry,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Noah Gray,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Noah Gray,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Romeo Doubs,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Romeo Doubs,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+DeMario Douglas,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+DeMario Douglas,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rashee Rice,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rashee Rice,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Xavier Worthy,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Xavier Worthy,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Josh Downs,player_receptions,player_receptions,3.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Josh Downs,player_receptions,player_receptions,3.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Eli Raridon,player_receptions,player_receptions,2.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Eli Raridon,player_receptions,player_receptions,2.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Cyrus Allen,player_receptions,player_receptions,1.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Cyrus Allen,player_receptions,player_receptions,1.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Travis Kelce,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Travis Kelce,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Mack Hollins,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Mack Hollins,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Hunter Henry,player_reception_longest,player_reception_longest,14.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Hunter Henry,player_reception_longest,player_reception_longest,14.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Noah Gray,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Noah Gray,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Romeo Doubs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Romeo Doubs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+DeMario Douglas,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+DeMario Douglas,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rashee Rice,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rashee Rice,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Xavier Worthy,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Xavier Worthy,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Josh Downs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Josh Downs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Eli Raridon,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Eli Raridon,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Cyrus Allen,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Cyrus Allen,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Patrick Mahomes,player_rush_longest,player_rush_longest,6.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Patrick Mahomes,player_rush_longest,player_rush_longest,6.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_rush_longest,player_rush_longest,9.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Tommy DeVito,player_rush_longest,player_rush_longest,9.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_rush_longest,player_rush_longest,15.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Kenneth Walker III,player_rush_longest,player_rush_longest,15.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Rhamondre Stevenson,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_rush_longest,player_rush_longest,6.5,Over,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
+Emmett Johnson,player_rush_longest,player_rush_longest,6.5,Under,,,draftkings,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,2026-12-21T00:30:54+00:00
