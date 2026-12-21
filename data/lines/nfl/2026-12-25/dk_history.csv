@@ -201,3 +201,104 @@ pid,stat,line,over,under,line_open,over_open,under_open,updated,game_id,book,pul
 4576297,receptions,2.5,,,2.5,,,2026-12-21T03:50Z,401873143,draftkings,2026-12-21T05:15:37+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:15
 12483,pass_att,32.5,,,32.5,,,2026-12-21T04:06Z,401873143,draftkings,2026-12-21T05:15:37+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:15
 3912547,pass_att,31.5,,,30.5,,,2026-12-21T05:46Z,401873143,draftkings,2026-12-21T05:15:37+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:15
+4036378,pass_yds,253.5,,,252.5,,,2026-12-21T07:45Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431611,pass_yds,240.5,,,243.5,,,2026-12-21T08:01Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4036378,pass_cmp,22.5,,,22.5,,,2026-12-21T07:43Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431611,pass_cmp,21.5,,,21.5,,,2026-12-21T07:42Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4036378,pass_tds,1.5,,,1.5,,,2026-12-21T03:45Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431611,pass_tds,1.5,,,1.5,,,2026-12-21T03:46Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4047365,carries,15.5,,,15.5,,,2026-12-21T05:03Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4259545,carries,11.5,,,11.5,,,2026-12-21T04:58Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4608686,carries,10.5,,,9.5,,,2026-12-21T04:08Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4047365,rush_yds,53.5,,,52.5,,,2026-12-21T07:51Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4259545,rush_yds,44.5,,,46.5,,,2026-12-21T04:09Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431611,rush_yds,19.5,,,24.5,,,2026-12-21T07:53Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4608686,rush_yds,43.5,,,36.5,,,2026-12-21T07:44Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+2973405,rec_yds,25.5,,,26.5,,,2026-12-21T05:50Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4047365,rec_yds,20.5,,,22.5,,,2026-12-21T06:49Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4248528,rec_yds,72.5,,,70.5,,,2026-12-21T07:42Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4259545,rec_yds,14.5,,,15.5,,,2026-12-21T04:08Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431299,rec_yds,60.5,,,61.5,,,2026-12-21T07:56Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431487,rec_yds,22.5,,,24.5,,,2026-12-21T06:49Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4608686,rec_yds,7.5,,,7.5,,,2026-12-21T03:46Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4685278,rec_yds,56.5,,,57.5,,,2026-12-21T07:52Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4701936,rec_yds,69.5,,,68.5,,,2026-12-21T07:42Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+2973405,receptions,3.5,,,3.5,,,2026-12-21T03:46Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4047365,receptions,3.5,,,3.5,,,2026-12-21T03:45Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4248528,receptions,4.5,,,4.5,,,2026-12-21T03:45Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4259545,receptions,2.5,,,2.5,,,2026-12-21T03:46Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431299,receptions,4.5,,,4.5,,,2026-12-21T03:46Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431487,receptions,2.5,,,2.5,,,2026-12-21T03:45Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4608686,receptions,1.5,,,1.5,,,2026-12-21T03:46Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4685278,receptions,4.5,,,5.5,,,2026-12-21T07:51Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4701936,receptions,5.5,,,5.5,,,2026-12-21T03:45Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4036378,pass_att,36.5,,,36.5,,,2026-12-21T04:57Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4431611,pass_att,35.5,,,35.5,,,2026-12-21T04:57Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4047365,rush_rec_yds,79.5,,,80.5,,,2026-12-21T07:51Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4259545,rush_rec_yds,63.5,,,66.5,,,2026-12-21T07:44Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+4608686,rush_rec_yds,54.5,,,48.5,,,2026-12-21T07:45Z,401873141,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,manual 12-20 23:30
+3918298,pass_yds,236.5,,,232.5,,,2026-12-21T08:20Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4426338,pass_yds,230.5,,,225.5,,,2026-12-21T08:05Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3918298,pass_cmp,20.5,,,20.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4426338,pass_cmp,21.5,,,21.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3918298,pass_tds,1.5,,,1.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4426338,pass_tds,1.5,,,1.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3918298,carries,7.5,,,7.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4379399,carries,18.5,,,18.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4702555,carries,16.5,,,16.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3918298,rush_yds,39.5,,,40.5,,,2026-12-21T05:16Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4379399,rush_yds,89.5,,,90.5,,,2026-12-21T08:20Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4426338,rush_yds,10.5,,,18.5,,,2026-12-21T08:21Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4568490,rush_yds,14.5,,,14.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4702555,rush_yds,60.5,,,64.5,,,2026-12-21T08:18Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3051876,rec_yds,16.5,,,16.5,,,2026-12-21T08:16Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3128429,rec_yds,21.5,,,20.5,,,2026-12-21T08:16Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3915416,rec_yds,54.5,,,54.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4372016,rec_yds,39.5,,,40.5,,,2026-12-21T08:05Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4373678,rec_yds,43.5,,,43.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4379399,rec_yds,8.5,,,8.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4385690,rec_yds,34.5,,,32.5,,,2026-12-21T08:21Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4568490,rec_yds,25.5,,,22.5,,,2026-12-21T08:17Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4600981,rec_yds,58.5,,,48.5,,,2026-12-21T08:20Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4635008,rec_yds,19.5,,,19.5,,,2026-12-21T08:18Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4702555,rec_yds,11.5,,,12.5,,,2026-12-21T08:02Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3051876,receptions,2.5,,,2.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3128429,receptions,1.5,,,1.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3915416,receptions,4.5,,,4.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4372016,receptions,3.5,,,3.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4373678,receptions,4.5,,,4.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4379399,receptions,1.5,,,1.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4385690,receptions,2.5,,,2.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4568490,receptions,3.5,,,3.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4600981,receptions,4.5,,,4.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4635008,receptions,1.5,,,1.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4702555,receptions,1.5,,,2.5,,,2026-12-21T08:04Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+3918298,pass_att,29.5,,,28.5,,,2026-12-21T05:16Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4426338,pass_att,32.5,,,32.5,,,2026-12-21T03:46Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4379399,rush_rec_yds,103.5,,,103.5,,,2026-12-21T05:14Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4568490,rush_rec_yds,44.5,,,41.5,,,2026-12-21T08:16Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+4702555,rush_rec_yds,76.5,,,81.5,,,2026-12-21T08:18Z,401873142,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,manual 12-20 23:30
+12483,pass_yds,202.5,,,205.5,,,2026-12-21T05:44Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+3912547,pass_yds,223.5,,,221.5,,,2026-12-21T08:06Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+12483,pass_cmp,19.5,,,19.5,,,2026-12-21T04:06Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+3912547,pass_cmp,19.5,,,19.5,,,2026-12-21T03:50Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+12483,pass_tds,1.5,,,1.5,,,2026-12-21T04:06Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+3912547,pass_tds,1.5,,,1.5,,,2026-12-21T03:50Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4429096,carries,17.5,,,17.5,,,2026-12-21T04:05Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4430737,carries,6.5,,,6.5,,,2026-12-21T04:05Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4429096,rush_yds,65.5,,,65.5,,,2026-12-21T04:05Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4430737,rush_yds,21.5,,,21.5,,,2026-12-21T04:05Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+2977187,rec_yds,20.5,,,20.5,,,2026-12-21T04:11Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4032473,rec_yds,19.5,,,19.5,,,2026-12-21T03:50Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4429096,rec_yds,13.5,,,13.5,,,2026-12-21T08:06Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4430737,rec_yds,15.5,,,15.5,,,2026-12-21T04:06Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4430878,rec_yds,95.5,,,96.5,,,2026-12-21T05:44Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4576297,rec_yds,22.5,,,22.5,,,2026-12-21T05:44Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+2977187,receptions,2.5,,,2.5,,,2026-12-21T03:50Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4032473,receptions,1.5,,,1.5,,,2026-12-21T03:50Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4429096,receptions,1.5,,,1.5,,,2026-12-21T04:05Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4430737,receptions,2.5,,,2.5,,,2026-12-21T04:05Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4430878,receptions,7.5,,,7.5,,,2026-12-21T04:12Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+4576297,receptions,2.5,,,2.5,,,2026-12-21T03:50Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+12483,pass_att,32.5,,,32.5,,,2026-12-21T04:06Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
+3912547,pass_att,31.5,,,30.5,,,2026-12-21T05:46Z,401873143,draftkings,2026-12-21T05:30:43+00:00,2026-12-25,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,manual 12-20 23:30
