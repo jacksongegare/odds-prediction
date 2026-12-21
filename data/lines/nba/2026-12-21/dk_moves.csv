@@ -1,0 +1,8 @@
+game,start_time,game_id,pid,player,stat,line_48h,line_24h,line_6h,open_line,first_line,line,ref_p_over,p_over,d_line,d_p_over,path,first_at,at,pulls,move_favors,big
+Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,401910163,2595516,Norman Powell,reb,,,,2.5,2.5,2.5,0.56,0.56,0.0,0.0,open 2.5 > manual 12-20 21:45 2.5,2026-12-21T03:45:54+00:00,2026-12-21T03:45:54+00:00,1,,False
+Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,401910163,4278067,Nic Claxton,reb,,,,6.5,6.5,6.5,0.55,0.55,0.0,0.0,open 6.5 > manual 12-20 21:45 6.5,2026-12-21T03:45:54+00:00,2026-12-21T03:45:54+00:00,1,,False
+Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,401910163,4395626,Tre Jones,reb,,,,2.5,2.5,2.5,0.452,0.452,0.0,0.0,open 2.5 > manual 12-20 21:45 2.5,2026-12-21T03:45:54+00:00,2026-12-21T03:45:54+00:00,1,,False
+Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,401910163,4431687,Patrick Williams,reb,,,,3.5,3.5,3.5,0.435,0.435,0.0,0.0,open 3.5 > manual 12-20 21:45 3.5,2026-12-21T03:45:54+00:00,2026-12-21T03:45:54+00:00,1,,False
+Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,401910163,4432822,Isaac Okoro,reb,,,,2.5,2.5,2.5,0.596,0.596,0.0,0.0,open 2.5 > manual 12-20 21:45 2.5,2026-12-21T03:45:54+00:00,2026-12-21T03:45:54+00:00,1,,False
+Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,401910163,4711294,Matas Buzelis,reb,,,,4.5,4.5,4.5,0.564,0.564,0.0,0.0,open 4.5 > manual 12-20 21:45 4.5,2026-12-21T03:45:54+00:00,2026-12-21T03:45:54+00:00,1,,False
+Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,401910163,4871145,Josh Giddey,reb,,,,6.5,6.5,6.5,0.494,0.494,0.0,0.0,open 6.5 > manual 12-20 21:45 6.5,2026-12-21T03:45:54+00:00,2026-12-21T03:45:54+00:00,1,,False
