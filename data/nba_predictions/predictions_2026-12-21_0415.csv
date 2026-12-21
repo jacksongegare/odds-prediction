@@ -1,0 +1,7 @@
+player,team,opp,stat,line,sim_mean,sim_median,p_over,p_under,p_push,pick,edge,p_sim,dk_line,dk_p_over,p_book_here,priced,questionable,exp_min,pid,game_id,date,season,start_time,books
+Klay Thompson,MIA,SAC,fg3m,3.5,3.2,3.0,0.468,0.532,0.0,UNDER,0.532,0.398,,,,sim only,,24.9,6475.0,401910153,2026-12-20,2027,2026-12-22T00:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -104.0, ""price_under"": -127.0}]"
+Klay Thompson,MIA,SAC,pts,14.5,13.5,12.0,0.469,0.531,0.0,UNDER,0.531,0.401,,,,sim only,,24.9,6475.0,401910153,2026-12-20,2027,2026-12-22T00:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -101.0, ""price_under"": -126.0}]"
+Giannis Antetokounmpo,MIA,SAC,pts,27.5,26.4,26.0,0.478,0.522,0.0,UNDER,0.522,0.431,,,,sim only,,32.3,3032977.0,401910153,2026-12-20,2027,2026-12-22T00:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -120.0, ""price_under"": -107.0}]"
+Pelle Larsson,MIA,SAC,pts,10.5,10.7,10.0,0.487,0.513,0.0,UNDER,0.513,0.462,,,,sim only,,27.0,4601025.0,401910153,2026-12-20,2027,2026-12-22T00:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -122.0, ""price_under"": -105.0}]"
+Davion Mitchell,MIA,SAC,pts,13.5,14.4,14.0,0.501,0.499,0.0,OVER,0.501,0.508,,,,sim only,,35.2,4278053.0,401910153,2026-12-20,2027,2026-12-22T00:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -119.0, ""price_under"": -107.0}]"
+Bam Adebayo,MIA,SAC,pts,19.5,20.6,20.0,0.5,0.5,0.0,OVER,0.5,0.506,,,,sim only,,33.9,4066261.0,401910153,2026-12-20,2027,2026-12-22T00:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -105.0, ""price_under"": -121.0}]"

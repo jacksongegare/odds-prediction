@@ -1,15 +1,13 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-Norman Powell,player_rebounds,player_rebounds,2.5,Over,-149.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Norman Powell,player_rebounds,player_rebounds,2.5,Under,113.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Nic Claxton,player_rebounds,player_rebounds,6.5,Over,-142.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Nic Claxton,player_rebounds,player_rebounds,6.5,Under,108.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Tre Jones,player_rebounds,player_rebounds,2.5,Over,107.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Tre Jones,player_rebounds,player_rebounds,2.5,Under,-142.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Patrick Williams,player_rebounds,player_rebounds,3.5,Over,115.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Patrick Williams,player_rebounds,player_rebounds,3.5,Under,-152.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Isaac Okoro,player_rebounds,player_rebounds,2.5,Over,-175.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Isaac Okoro,player_rebounds,player_rebounds,2.5,Under,132.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Matas Buzelis,player_rebounds,player_rebounds,4.5,Over,-151.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Matas Buzelis,player_rebounds,player_rebounds,4.5,Under,115.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Josh Giddey,player_rebounds,player_rebounds,6.5,Over,-112.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
-Josh Giddey,player_rebounds,player_rebounds,6.5,Under,-118.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T03:45:54+00:00
+Klay Thompson,player_points,player_points,14.5,Over,-101.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Klay Thompson,player_points,player_points,14.5,Under,-126.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Giannis Antetokounmpo,player_points,player_points,27.5,Over,-120.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Giannis Antetokounmpo,player_points,player_points,27.5,Under,-107.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Bam Adebayo,player_points,player_points,19.5,Over,-105.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Bam Adebayo,player_points,player_points,19.5,Under,-121.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Davion Mitchell,player_points,player_points,13.5,Over,-119.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Davion Mitchell,player_points,player_points,13.5,Under,-107.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Pelle Larsson,player_points,player_points,10.5,Over,-122.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Pelle Larsson,player_points,player_points,10.5,Under,-105.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Klay Thompson,player_threes,player_threes,3.5,Over,-104.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
+Klay Thompson,player_threes,player_threes,3.5,Under,-127.0,,draftkings,Chicago Bulls @ Miami Heat,2026-12-22T00:30:00Z,2026-12-21T04:15:34+00:00
