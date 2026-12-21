@@ -1,43 +1,43 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tanner McKee,player_pass_yds,player_pass_yds,199.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tanner McKee,player_pass_yds,player_pass_yds,199.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tanner McKee,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tanner McKee,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Woody Marks,player_rush_yds,player_rush_yds,30.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Woody Marks,player_rush_yds,player_rush_yds,30.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Jawhar Jordan,player_rush_yds,player_rush_yds,18.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Jawhar Jordan,player_rush_yds,player_rush_yds,18.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Dalton Schultz,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Dalton Schultz,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-DeVonta Smith,player_reception_yds,player_reception_yds,58.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-DeVonta Smith,player_reception_yds,player_reception_yds,58.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Nico Collins,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Nico Collins,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tank Dell,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tank Dell,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Woody Marks,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Woody Marks,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Marvin Harrison Jr.,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Marvin Harrison Jr.,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Xavier Hutchinson,player_reception_yds,player_reception_yds,27.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Xavier Hutchinson,player_reception_yds,player_reception_yds,27.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Dalton Schultz,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Dalton Schultz,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-DeVonta Smith,player_receptions,player_receptions,5.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-DeVonta Smith,player_receptions,player_receptions,5.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Nico Collins,player_receptions,player_receptions,4.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Nico Collins,player_receptions,player_receptions,4.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tank Dell,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Tank Dell,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Woody Marks,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Woody Marks,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Xavier Hutchinson,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
-Xavier Hutchinson,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:30:53+00:00
+C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tanner McKee,player_pass_yds,player_pass_yds,199.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tanner McKee,player_pass_yds,player_pass_yds,199.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tanner McKee,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tanner McKee,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Woody Marks,player_rush_yds,player_rush_yds,30.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Woody Marks,player_rush_yds,player_rush_yds,30.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Jawhar Jordan,player_rush_yds,player_rush_yds,18.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Jawhar Jordan,player_rush_yds,player_rush_yds,18.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Dalton Schultz,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Dalton Schultz,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+DeVonta Smith,player_reception_yds,player_reception_yds,58.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+DeVonta Smith,player_reception_yds,player_reception_yds,58.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Nico Collins,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Nico Collins,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tank Dell,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tank Dell,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Woody Marks,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Woody Marks,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Marvin Harrison Jr.,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Marvin Harrison Jr.,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Xavier Hutchinson,player_reception_yds,player_reception_yds,27.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Xavier Hutchinson,player_reception_yds,player_reception_yds,27.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Dalton Schultz,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Dalton Schultz,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+DeVonta Smith,player_receptions,player_receptions,5.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+DeVonta Smith,player_receptions,player_receptions,5.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Nico Collins,player_receptions,player_receptions,4.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Nico Collins,player_receptions,player_receptions,4.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tank Dell,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Tank Dell,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Woody Marks,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Woody Marks,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Xavier Hutchinson,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
+Xavier Hutchinson,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-21T10:45:54+00:00
