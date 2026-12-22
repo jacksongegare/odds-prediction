@@ -1,291 +1,291 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tanner McKee,player_pass_yds,player_pass_yds,183.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tanner McKee,player_pass_yds,player_pass_yds,183.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tanner McKee,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tanner McKee,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_rush_yds,player_rush_yds,31.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_rush_yds,player_rush_yds,31.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Jawhar Jordan,player_rush_yds,player_rush_yds,25.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Jawhar Jordan,player_rush_yds,player_rush_yds,25.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Dalton Schultz,player_reception_yds,player_reception_yds,23.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Dalton Schultz,player_reception_yds,player_reception_yds,23.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-DeVonta Smith,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-DeVonta Smith,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Nico Collins,player_reception_yds,player_reception_yds,56.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Nico Collins,player_reception_yds,player_reception_yds,56.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tank Dell,player_reception_yds,player_reception_yds,30.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tank Dell,player_reception_yds,player_reception_yds,30.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_reception_yds,player_reception_yds,16.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_reception_yds,player_reception_yds,16.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Marvin Harrison Jr.,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Marvin Harrison Jr.,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Xavier Hutchinson,player_reception_yds,player_reception_yds,30.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Xavier Hutchinson,player_reception_yds,player_reception_yds,30.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Dalton Schultz,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Dalton Schultz,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-DeVonta Smith,player_receptions,player_receptions,4.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-DeVonta Smith,player_receptions,player_receptions,4.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Nico Collins,player_receptions,player_receptions,4.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Nico Collins,player_receptions,player_receptions,4.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tank Dell,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tank Dell,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Xavier Hutchinson,player_receptions,player_receptions,3.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Xavier Hutchinson,player_receptions,player_receptions,3.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Dalton Schultz,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Dalton Schultz,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-DeVonta Smith,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-DeVonta Smith,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Nico Collins,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Nico Collins,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tank Dell,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Tank Dell,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Woody Marks,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Marvin Harrison Jr.,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Marvin Harrison Jr.,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Xavier Hutchinson,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Xavier Hutchinson,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:15:43+00:00
-Jordan Love,player_pass_yds,player_pass_yds,266.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jordan Love,player_pass_yds,player_pass_yds,266.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Caleb Williams,player_pass_yds,player_pass_yds,242.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Caleb Williams,player_pass_yds,player_pass_yds,242.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jordan Love,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jordan Love,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Caleb Williams,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Caleb Williams,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jordan Love,player_rush_yds,player_rush_yds,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jordan Love,player_rush_yds,player_rush_yds,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_rush_yds,player_rush_yds,54.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_rush_yds,player_rush_yds,54.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_rush_yds,player_rush_yds,47.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_rush_yds,player_rush_yds,47.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Caleb Williams,player_rush_yds,player_rush_yds,19.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Caleb Williams,player_rush_yds,player_rush_yds,19.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kyle Monangai,player_rush_yds,player_rush_yds,44.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kyle Monangai,player_rush_yds,player_rush_yds,44.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kalif Raymond,player_reception_yds,player_reception_yds,25.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kalif Raymond,player_reception_yds,player_reception_yds,25.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jonnu Smith,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jonnu Smith,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Christian Watson,player_reception_yds,player_reception_yds,76.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Christian Watson,player_reception_yds,player_reception_yds,76.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Rome Odunze,player_reception_yds,player_reception_yds,62.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Rome Odunze,player_reception_yds,player_reception_yds,62.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Savion Williams,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Savion Williams,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kyle Monangai,player_reception_yds,player_reception_yds,6.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kyle Monangai,player_reception_yds,player_reception_yds,6.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Luther Burden III,player_reception_yds,player_reception_yds,57.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Luther Burden III,player_reception_yds,player_reception_yds,57.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Matthew Golden,player_reception_yds,player_reception_yds,81.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Matthew Golden,player_reception_yds,player_reception_yds,81.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kalif Raymond,player_receptions,player_receptions,3.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kalif Raymond,player_receptions,player_receptions,3.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jonnu Smith,player_receptions,player_receptions,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jonnu Smith,player_receptions,player_receptions,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_receptions,player_receptions,3.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_receptions,player_receptions,3.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Christian Watson,player_receptions,player_receptions,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Christian Watson,player_receptions,player_receptions,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_receptions,player_receptions,2.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_receptions,player_receptions,2.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Rome Odunze,player_receptions,player_receptions,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Rome Odunze,player_receptions,player_receptions,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Savion Williams,player_receptions,player_receptions,2.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Savion Williams,player_receptions,player_receptions,2.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kyle Monangai,player_receptions,player_receptions,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kyle Monangai,player_receptions,player_receptions,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Luther Burden III,player_receptions,player_receptions,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Luther Burden III,player_receptions,player_receptions,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Matthew Golden,player_receptions,player_receptions,5.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Matthew Golden,player_receptions,player_receptions,5.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kalif Raymond,player_reception_longest,player_reception_longest,14.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Kalif Raymond,player_reception_longest,player_reception_longest,14.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jonnu Smith,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Jonnu Smith,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Jacobs,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Christian Watson,player_reception_longest,player_reception_longest,27.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Christian Watson,player_reception_longest,player_reception_longest,27.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-D'Andre Swift,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Rome Odunze,player_reception_longest,player_reception_longest,24.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Rome Odunze,player_reception_longest,player_reception_longest,24.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Savion Williams,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Savion Williams,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Luther Burden III,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Luther Burden III,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Matthew Golden,player_reception_longest,player_reception_longest,26.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Matthew Golden,player_reception_longest,player_reception_longest,26.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:15:43+00:00
-Josh Allen,player_pass_yds,player_pass_yds,239.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Josh Allen,player_pass_yds,player_pass_yds,239.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Bo Nix,player_pass_yds,player_pass_yds,228.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Bo Nix,player_pass_yds,player_pass_yds,228.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Josh Allen,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Josh Allen,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Bo Nix,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Bo Nix,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Josh Allen,player_rush_yds,player_rush_yds,39.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Josh Allen,player_rush_yds,player_rush_yds,39.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-James Cook,player_rush_yds,player_rush_yds,86.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-James Cook,player_rush_yds,player_rush_yds,86.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Bo Nix,player_rush_yds,player_rush_yds,9.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Bo Nix,player_rush_yds,player_rush_yds,9.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_rush_yds,player_rush_yds,15.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_rush_yds,player_rush_yds,15.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_rush_yds,player_rush_yds,57.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_rush_yds,player_rush_yds,57.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Evan Engram,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Evan Engram,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Courtland Sutton,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Courtland Sutton,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Adam Trautman,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Adam Trautman,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Ty Johnson,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Ty Johnson,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-DJ Moore,player_reception_yds,player_reception_yds,56.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-DJ Moore,player_reception_yds,player_reception_yds,56.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dawson Knox,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dawson Knox,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jaylen Waddle,player_reception_yds,player_reception_yds,40.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jaylen Waddle,player_reception_yds,player_reception_yds,40.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Khalil Shakir,player_reception_yds,player_reception_yds,46.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Khalil Shakir,player_reception_yds,player_reception_yds,46.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-James Cook,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-James Cook,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dalton Kincaid,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dalton Kincaid,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Troy Franklin,player_reception_yds,player_reception_yds,5.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Troy Franklin,player_reception_yds,player_reception_yds,5.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Pat Bryant,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Pat Bryant,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Keon Coleman,player_reception_yds,player_reception_yds,19.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Keon Coleman,player_reception_yds,player_reception_yds,19.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Evan Engram,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Evan Engram,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Courtland Sutton,player_receptions,player_receptions,2.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Courtland Sutton,player_receptions,player_receptions,2.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Adam Trautman,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Adam Trautman,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Ty Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Ty Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-DJ Moore,player_receptions,player_receptions,4.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-DJ Moore,player_receptions,player_receptions,4.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dawson Knox,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dawson Knox,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jaylen Waddle,player_receptions,player_receptions,3.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jaylen Waddle,player_receptions,player_receptions,3.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Khalil Shakir,player_receptions,player_receptions,4.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Khalil Shakir,player_receptions,player_receptions,4.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-James Cook,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-James Cook,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dalton Kincaid,player_receptions,player_receptions,3.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dalton Kincaid,player_receptions,player_receptions,3.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Troy Franklin,player_receptions,player_receptions,0.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Troy Franklin,player_receptions,player_receptions,0.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_receptions,player_receptions,3.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_receptions,player_receptions,3.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Pat Bryant,player_receptions,player_receptions,4.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Pat Bryant,player_receptions,player_receptions,4.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Keon Coleman,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Keon Coleman,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Evan Engram,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Evan Engram,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Courtland Sutton,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Courtland Sutton,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Ty Johnson,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Ty Johnson,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-DJ Moore,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-DJ Moore,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dawson Knox,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dawson Knox,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jaylen Waddle,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jaylen Waddle,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Khalil Shakir,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Khalil Shakir,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dalton Kincaid,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Dalton Kincaid,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-RJ Harvey,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Pat Bryant,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Pat Bryant,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Keon Coleman,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Keon Coleman,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Jonah Coleman,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:15:44+00:00
-Matthew Stafford,player_pass_yds,player_pass_yds,205.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Matthew Stafford,player_pass_yds,player_pass_yds,205.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Sam Darnold,player_pass_yds,player_pass_yds,220.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Sam Darnold,player_pass_yds,player_pass_yds,220.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Matthew Stafford,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Matthew Stafford,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Sam Darnold,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Sam Darnold,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Matthew Stafford,player_rush_yds,player_rush_yds,0.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Matthew Stafford,player_rush_yds,player_rush_yds,0.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Sam Darnold,player_rush_yds,player_rush_yds,5.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Sam Darnold,player_rush_yds,player_rush_yds,5.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_rush_yds,player_rush_yds,78.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_rush_yds,player_rush_yds,78.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_rush_yds,player_rush_yds,24.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_rush_yds,player_rush_yds,24.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Cooper Kupp,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Cooper Kupp,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Rashid Shaheed,player_reception_yds,player_reception_yds,18.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Rashid Shaheed,player_reception_yds,player_reception_yds,18.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_reception_yds,player_reception_yds,10.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_reception_yds,player_reception_yds,10.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Jaxon Smith-Njigba,player_reception_yds,player_reception_yds,92.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Jaxon Smith-Njigba,player_reception_yds,player_reception_yds,92.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-AJ Barner,player_reception_yds,player_reception_yds,19.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-AJ Barner,player_reception_yds,player_reception_yds,19.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Tory Horton,player_reception_yds,player_reception_yds,4.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Tory Horton,player_reception_yds,player_reception_yds,4.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Cooper Kupp,player_receptions,player_receptions,2.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Cooper Kupp,player_receptions,player_receptions,2.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Rashid Shaheed,player_receptions,player_receptions,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Rashid Shaheed,player_receptions,player_receptions,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_receptions,player_receptions,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_receptions,player_receptions,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_receptions,player_receptions,2.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_receptions,player_receptions,2.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Jaxon Smith-Njigba,player_receptions,player_receptions,6.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Jaxon Smith-Njigba,player_receptions,player_receptions,6.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-AJ Barner,player_receptions,player_receptions,2.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-AJ Barner,player_receptions,player_receptions,2.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Tory Horton,player_receptions,player_receptions,0.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Tory Horton,player_receptions,player_receptions,0.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Cooper Kupp,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Cooper Kupp,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Rashid Shaheed,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Rashid Shaheed,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Blake Corum,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Kyren Williams,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Jaxon Smith-Njigba,player_reception_longest,player_reception_longest,30.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-Jaxon Smith-Njigba,player_reception_longest,player_reception_longest,30.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-AJ Barner,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
-AJ Barner,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:15:44+00:00
+C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+C.J. Stroud,player_pass_yds,player_pass_yds,226.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tanner McKee,player_pass_yds,player_pass_yds,183.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tanner McKee,player_pass_yds,player_pass_yds,183.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+C.J. Stroud,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tanner McKee,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tanner McKee,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_rush_yds,player_rush_yds,31.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_rush_yds,player_rush_yds,31.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Jawhar Jordan,player_rush_yds,player_rush_yds,25.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Jawhar Jordan,player_rush_yds,player_rush_yds,25.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+C.J. Stroud,player_rush_yds,player_rush_yds,12.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Dalton Schultz,player_reception_yds,player_reception_yds,23.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Dalton Schultz,player_reception_yds,player_reception_yds,23.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+DeVonta Smith,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+DeVonta Smith,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Nico Collins,player_reception_yds,player_reception_yds,56.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Nico Collins,player_reception_yds,player_reception_yds,56.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tank Dell,player_reception_yds,player_reception_yds,30.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tank Dell,player_reception_yds,player_reception_yds,30.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_reception_yds,player_reception_yds,16.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_reception_yds,player_reception_yds,16.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Marvin Harrison Jr.,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Marvin Harrison Jr.,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Xavier Hutchinson,player_reception_yds,player_reception_yds,30.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Xavier Hutchinson,player_reception_yds,player_reception_yds,30.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Dalton Schultz,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Dalton Schultz,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+DeVonta Smith,player_receptions,player_receptions,4.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+DeVonta Smith,player_receptions,player_receptions,4.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Nico Collins,player_receptions,player_receptions,4.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Nico Collins,player_receptions,player_receptions,4.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tank Dell,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tank Dell,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Marvin Harrison Jr.,player_receptions,player_receptions,2.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Xavier Hutchinson,player_receptions,player_receptions,3.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Xavier Hutchinson,player_receptions,player_receptions,3.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Dalton Schultz,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Dalton Schultz,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+DeVonta Smith,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+DeVonta Smith,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Nico Collins,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Nico Collins,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tank Dell,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Tank Dell,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Woody Marks,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Marvin Harrison Jr.,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Marvin Harrison Jr.,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Xavier Hutchinson,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Xavier Hutchinson,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,2026-12-22T03:30:38+00:00
+Jordan Love,player_pass_yds,player_pass_yds,266.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jordan Love,player_pass_yds,player_pass_yds,266.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Caleb Williams,player_pass_yds,player_pass_yds,242.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Caleb Williams,player_pass_yds,player_pass_yds,242.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jordan Love,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jordan Love,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Caleb Williams,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Caleb Williams,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jordan Love,player_rush_yds,player_rush_yds,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jordan Love,player_rush_yds,player_rush_yds,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_rush_yds,player_rush_yds,54.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_rush_yds,player_rush_yds,54.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_rush_yds,player_rush_yds,47.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_rush_yds,player_rush_yds,47.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Caleb Williams,player_rush_yds,player_rush_yds,19.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Caleb Williams,player_rush_yds,player_rush_yds,19.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kyle Monangai,player_rush_yds,player_rush_yds,44.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kyle Monangai,player_rush_yds,player_rush_yds,44.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kalif Raymond,player_reception_yds,player_reception_yds,25.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kalif Raymond,player_reception_yds,player_reception_yds,25.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jonnu Smith,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jonnu Smith,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Christian Watson,player_reception_yds,player_reception_yds,76.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Christian Watson,player_reception_yds,player_reception_yds,76.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Rome Odunze,player_reception_yds,player_reception_yds,62.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Rome Odunze,player_reception_yds,player_reception_yds,62.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Savion Williams,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Savion Williams,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kyle Monangai,player_reception_yds,player_reception_yds,6.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kyle Monangai,player_reception_yds,player_reception_yds,6.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Luther Burden III,player_reception_yds,player_reception_yds,57.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Luther Burden III,player_reception_yds,player_reception_yds,57.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Matthew Golden,player_reception_yds,player_reception_yds,81.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Matthew Golden,player_reception_yds,player_reception_yds,81.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kalif Raymond,player_receptions,player_receptions,3.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kalif Raymond,player_receptions,player_receptions,3.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jonnu Smith,player_receptions,player_receptions,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jonnu Smith,player_receptions,player_receptions,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_receptions,player_receptions,3.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_receptions,player_receptions,3.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Christian Watson,player_receptions,player_receptions,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Christian Watson,player_receptions,player_receptions,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_receptions,player_receptions,2.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_receptions,player_receptions,2.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Rome Odunze,player_receptions,player_receptions,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Rome Odunze,player_receptions,player_receptions,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Savion Williams,player_receptions,player_receptions,2.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Savion Williams,player_receptions,player_receptions,2.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kyle Monangai,player_receptions,player_receptions,1.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kyle Monangai,player_receptions,player_receptions,1.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Luther Burden III,player_receptions,player_receptions,4.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Luther Burden III,player_receptions,player_receptions,4.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Matthew Golden,player_receptions,player_receptions,5.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Matthew Golden,player_receptions,player_receptions,5.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kalif Raymond,player_reception_longest,player_reception_longest,14.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Kalif Raymond,player_reception_longest,player_reception_longest,14.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jonnu Smith,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Jonnu Smith,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Jacobs,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Christian Watson,player_reception_longest,player_reception_longest,27.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Christian Watson,player_reception_longest,player_reception_longest,27.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+D'Andre Swift,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Rome Odunze,player_reception_longest,player_reception_longest,24.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Rome Odunze,player_reception_longest,player_reception_longest,24.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Savion Williams,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Savion Williams,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Luther Burden III,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Luther Burden III,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Matthew Golden,player_reception_longest,player_reception_longest,26.5,Over,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Matthew Golden,player_reception_longest,player_reception_longest,26.5,Under,,,draftkings,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,2026-12-22T03:30:38+00:00
+Josh Allen,player_pass_yds,player_pass_yds,239.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Josh Allen,player_pass_yds,player_pass_yds,239.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Bo Nix,player_pass_yds,player_pass_yds,228.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Bo Nix,player_pass_yds,player_pass_yds,228.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Josh Allen,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Josh Allen,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Bo Nix,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Bo Nix,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Josh Allen,player_rush_yds,player_rush_yds,39.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Josh Allen,player_rush_yds,player_rush_yds,39.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+James Cook,player_rush_yds,player_rush_yds,86.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+James Cook,player_rush_yds,player_rush_yds,86.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Bo Nix,player_rush_yds,player_rush_yds,9.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Bo Nix,player_rush_yds,player_rush_yds,9.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_rush_yds,player_rush_yds,15.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_rush_yds,player_rush_yds,15.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_rush_yds,player_rush_yds,57.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_rush_yds,player_rush_yds,57.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Evan Engram,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Evan Engram,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Courtland Sutton,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Courtland Sutton,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Adam Trautman,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Adam Trautman,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Ty Johnson,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Ty Johnson,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+DJ Moore,player_reception_yds,player_reception_yds,56.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+DJ Moore,player_reception_yds,player_reception_yds,56.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dawson Knox,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dawson Knox,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jaylen Waddle,player_reception_yds,player_reception_yds,40.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jaylen Waddle,player_reception_yds,player_reception_yds,40.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Khalil Shakir,player_reception_yds,player_reception_yds,46.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Khalil Shakir,player_reception_yds,player_reception_yds,46.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+James Cook,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+James Cook,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dalton Kincaid,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dalton Kincaid,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Troy Franklin,player_reception_yds,player_reception_yds,5.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Troy Franklin,player_reception_yds,player_reception_yds,5.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Pat Bryant,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Pat Bryant,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Keon Coleman,player_reception_yds,player_reception_yds,19.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Keon Coleman,player_reception_yds,player_reception_yds,19.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Evan Engram,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Evan Engram,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Courtland Sutton,player_receptions,player_receptions,2.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Courtland Sutton,player_receptions,player_receptions,2.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Adam Trautman,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Adam Trautman,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Ty Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Ty Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+DJ Moore,player_receptions,player_receptions,4.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+DJ Moore,player_receptions,player_receptions,4.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dawson Knox,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dawson Knox,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jaylen Waddle,player_receptions,player_receptions,3.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jaylen Waddle,player_receptions,player_receptions,3.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Khalil Shakir,player_receptions,player_receptions,4.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Khalil Shakir,player_receptions,player_receptions,4.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+James Cook,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+James Cook,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dalton Kincaid,player_receptions,player_receptions,3.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dalton Kincaid,player_receptions,player_receptions,3.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Troy Franklin,player_receptions,player_receptions,0.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Troy Franklin,player_receptions,player_receptions,0.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_receptions,player_receptions,3.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_receptions,player_receptions,3.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Pat Bryant,player_receptions,player_receptions,4.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Pat Bryant,player_receptions,player_receptions,4.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Keon Coleman,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Keon Coleman,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_receptions,player_receptions,1.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_receptions,player_receptions,1.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Evan Engram,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Evan Engram,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Courtland Sutton,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Courtland Sutton,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Ty Johnson,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Ty Johnson,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+DJ Moore,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+DJ Moore,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dawson Knox,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dawson Knox,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jaylen Waddle,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jaylen Waddle,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Khalil Shakir,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Khalil Shakir,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dalton Kincaid,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Dalton Kincaid,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+RJ Harvey,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Pat Bryant,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Pat Bryant,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Keon Coleman,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Keon Coleman,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Jonah Coleman,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,2026-12-22T03:30:38+00:00
+Matthew Stafford,player_pass_yds,player_pass_yds,205.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Matthew Stafford,player_pass_yds,player_pass_yds,205.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Sam Darnold,player_pass_yds,player_pass_yds,220.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Sam Darnold,player_pass_yds,player_pass_yds,220.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Matthew Stafford,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Matthew Stafford,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Sam Darnold,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Sam Darnold,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Matthew Stafford,player_rush_yds,player_rush_yds,0.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Matthew Stafford,player_rush_yds,player_rush_yds,0.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Sam Darnold,player_rush_yds,player_rush_yds,5.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Sam Darnold,player_rush_yds,player_rush_yds,5.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_rush_yds,player_rush_yds,78.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_rush_yds,player_rush_yds,78.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_rush_yds,player_rush_yds,24.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_rush_yds,player_rush_yds,24.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Cooper Kupp,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Cooper Kupp,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Rashid Shaheed,player_reception_yds,player_reception_yds,18.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Rashid Shaheed,player_reception_yds,player_reception_yds,18.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_reception_yds,player_reception_yds,10.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_reception_yds,player_reception_yds,10.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Jaxon Smith-Njigba,player_reception_yds,player_reception_yds,92.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Jaxon Smith-Njigba,player_reception_yds,player_reception_yds,92.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+AJ Barner,player_reception_yds,player_reception_yds,19.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+AJ Barner,player_reception_yds,player_reception_yds,19.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Tory Horton,player_reception_yds,player_reception_yds,4.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Tory Horton,player_reception_yds,player_reception_yds,4.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Cooper Kupp,player_receptions,player_receptions,2.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Cooper Kupp,player_receptions,player_receptions,2.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Rashid Shaheed,player_receptions,player_receptions,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Rashid Shaheed,player_receptions,player_receptions,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_receptions,player_receptions,1.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_receptions,player_receptions,1.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_receptions,player_receptions,2.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_receptions,player_receptions,2.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Jaxon Smith-Njigba,player_receptions,player_receptions,6.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Jaxon Smith-Njigba,player_receptions,player_receptions,6.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+AJ Barner,player_receptions,player_receptions,2.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+AJ Barner,player_receptions,player_receptions,2.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Tory Horton,player_receptions,player_receptions,0.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Tory Horton,player_receptions,player_receptions,0.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Cooper Kupp,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Cooper Kupp,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Rashid Shaheed,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Rashid Shaheed,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Blake Corum,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Kyren Williams,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Jaxon Smith-Njigba,player_reception_longest,player_reception_longest,30.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+Jaxon Smith-Njigba,player_reception_longest,player_reception_longest,30.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+AJ Barner,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
+AJ Barner,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,2026-12-22T03:30:38+00:00
