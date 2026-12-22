@@ -1,81 +1,361 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-Anthony Davis,player_points,player_points,23.5,Over,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_points,player_points,23.5,Under,-109.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points,player_points,16.5,Over,-123.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points,player_points,16.5,Under,-103.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Bilal Coulibaly,player_points,player_points,5.5,Over,-130.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Bilal Coulibaly,player_points,player_points,5.5,Under,102.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points,player_points,17.5,Over,-104.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points,player_points,17.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Will Riley,player_points,player_points,7.5,Over,-109.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Will Riley,player_points,player_points,7.5,Under,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_points,player_points,10.5,Over,100.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_points,player_points,10.5,Under,-128.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points,player_points,14.5,Over,-121.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points,player_points,14.5,Under,-106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_assists,player_assists,2.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_assists,player_assists,2.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_assists,player_assists,8.5,Over,108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_assists,player_assists,8.5,Under,-143.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_assists,player_assists,2.5,Over,-174.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_assists,player_assists,2.5,Under,131.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_assists,player_assists,4.5,Over,125.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_assists,player_assists,4.5,Under,-165.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_rebounds,player_rebounds,10.5,Over,-139.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_rebounds,player_rebounds,10.5,Under,105.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_rebounds,player_rebounds,2.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_rebounds,player_rebounds,2.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Bilal Coulibaly,player_rebounds,player_rebounds,2.5,Over,-148.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Bilal Coulibaly,player_rebounds,player_rebounds,2.5,Under,112.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_rebounds,player_rebounds,7.5,Over,111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_rebounds,player_rebounds,7.5,Under,-146.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_rebounds,player_rebounds,6.5,Over,115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_rebounds,player_rebounds,6.5,Under,-152.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_rebounds,player_rebounds,4.5,Over,-144.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_rebounds,player_rebounds,4.5,Under,110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_threes,player_threes,0.5,Over,119.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_threes,player_threes,0.5,Under,-157.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_threes,player_threes,2.5,Over,145.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_threes,player_threes,2.5,Under,-192.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_threes,player_threes,1.5,Over,148.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_threes,player_threes,1.5,Under,-197.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_threes,player_threes,0.5,Over,-236.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_threes,player_threes,0.5,Under,176.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_threes,player_threes,1.5,Over,-184.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_threes,player_threes,1.5,Under,139.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_points_assists,player_points_assists,26.5,Over,-107.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_points_assists,player_points_assists,26.5,Under,-123.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points_assists,player_points_assists,25.5,Over,-110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points_assists,player_points_assists,25.5,Under,-119.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points_assists,player_points_assists,20.5,Over,-111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points_assists,player_points_assists,20.5,Under,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points_assists,player_points_assists,19.5,Over,-103.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points_assists,player_points_assists,19.5,Under,-128.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_points_rebounds,player_points_rebounds,34.5,Over,-120.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_points_rebounds,player_points_rebounds,34.5,Under,-110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points_rebounds,player_points_rebounds,19.5,Over,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points_rebounds,player_points_rebounds,19.5,Under,-111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Bilal Coulibaly,player_points_rebounds,player_points_rebounds,8.5,Over,-130.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Bilal Coulibaly,player_points_rebounds,player_points_rebounds,8.5,Under,-101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points_rebounds,player_points_rebounds,24.5,Over,-113.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points_rebounds,player_points_rebounds,24.5,Under,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_points_rebounds,player_points_rebounds,16.5,Over,-110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Alex Sarr,player_points_rebounds,player_points_rebounds,16.5,Under,-120.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points_rebounds,player_points_rebounds,19.5,Over,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points_rebounds,player_points_rebounds,19.5,Under,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_rebounds_assists,player_rebounds_assists,13.5,Over,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_rebounds_assists,player_rebounds_assists,13.5,Under,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_rebounds_assists,player_rebounds_assists,10.5,Over,-129.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_rebounds_assists,player_rebounds_assists,10.5,Under,-102.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_rebounds_assists,player_rebounds_assists,10.5,Over,-105.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_rebounds_assists,player_rebounds_assists,10.5,Under,-126.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_rebounds_assists,player_rebounds_assists,9.5,Over,108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_rebounds_assists,player_rebounds_assists,9.5,Under,-142.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_points_rebounds_assists,player_points_rebounds_assists,37.5,Over,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Anthony Davis,player_points_rebounds_assists,player_points_rebounds_assists,37.5,Under,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Over,-124.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Trae Young,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Under,-106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Over,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-AJ Dybantsa,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Under,-112.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points_rebounds_assists,player_points_rebounds_assists,24.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
-Kyshawn George,player_points_rebounds_assists,player_points_rebounds_assists,24.5,Under,-121.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:15:42+00:00
+Anthony Davis,player_points,player_points,23.5,Over,-111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_points,player_points,23.5,Under,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jakob Poeltl,player_points,player_points,11.5,Over,-107.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jakob Poeltl,player_points,player_points,11.5,Under,-119.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points,player_points,16.5,Over,-123.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points,player_points,16.5,Under,-103.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points,player_points,22.5,Over,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points,player_points,22.5,Under,-109.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points,player_points,18.5,Over,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points,player_points,18.5,Under,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_points,player_points,8.5,Over,-102.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_points,player_points,8.5,Under,-125.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_points,player_points,8.5,Over,-121.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_points,player_points,8.5,Under,-105.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Collin Murray-Boyles,player_points,player_points,13.5,Over,-112.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Collin Murray-Boyles,player_points,player_points,13.5,Under,-114.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Bilal Coulibaly,player_points,player_points,5.5,Over,-129.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Bilal Coulibaly,player_points,player_points,5.5,Under,102.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points,player_points,17.5,Over,-101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points,player_points,17.5,Under,-126.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Will Riley,player_points,player_points,7.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Will Riley,player_points,player_points,7.5,Under,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_points,player_points,9.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_points,player_points,9.5,Under,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_points,player_points,10.5,Over,101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_points,player_points,10.5,Under,-129.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points,player_points,15.5,Over,-101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points,player_points,15.5,Under,-126.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_assists,player_assists,2.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_assists,player_assists,2.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_assists,player_assists,8.5,Over,108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_assists,player_assists,8.5,Under,-143.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_assists,player_assists,4.5,Over,101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_assists,player_assists,4.5,Under,-133.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_assists,player_assists,7.5,Over,113.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_assists,player_assists,7.5,Under,-148.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_assists,player_assists,6.5,Over,101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_assists,player_assists,6.5,Under,-133.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_assists,player_assists,2.5,Over,-174.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_assists,player_assists,2.5,Under,131.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_assists,player_assists,4.5,Over,125.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_assists,player_assists,4.5,Under,-166.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_rebounds,player_rebounds,11.5,Over,106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_rebounds,player_rebounds,11.5,Under,-139.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jakob Poeltl,player_rebounds,player_rebounds,7.5,Over,-127.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jakob Poeltl,player_rebounds,player_rebounds,7.5,Under,-104.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_rebounds,player_rebounds,2.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_rebounds,player_rebounds,2.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_rebounds,player_rebounds,6.5,Over,-106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_rebounds,player_rebounds,6.5,Under,-125.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_rebounds,player_rebounds,4.5,Over,109.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_rebounds,player_rebounds,4.5,Under,-144.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_rebounds,player_rebounds,3.5,Over,-111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_rebounds,player_rebounds,3.5,Under,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Collin Murray-Boyles,player_rebounds,player_rebounds,6.5,Over,-113.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Collin Murray-Boyles,player_rebounds,player_rebounds,6.5,Under,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Bilal Coulibaly,player_rebounds,player_rebounds,2.5,Over,-151.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Bilal Coulibaly,player_rebounds,player_rebounds,2.5,Under,114.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_rebounds,player_rebounds,7.5,Over,115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_rebounds,player_rebounds,7.5,Under,-151.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_rebounds,player_rebounds,5.5,Over,-105.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_rebounds,player_rebounds,5.5,Under,-126.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_rebounds,player_rebounds,6.5,Over,115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_rebounds,player_rebounds,6.5,Under,-152.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_rebounds,player_rebounds,4.5,Over,-140.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_rebounds,player_rebounds,4.5,Under,106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_threes,player_threes,0.5,Over,119.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_threes,player_threes,0.5,Under,-157.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_threes,player_threes,1.5,Over,-192.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_threes,player_threes,1.5,Under,144.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_threes,player_threes,1.5,Over,-128.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_threes,player_threes,1.5,Under,-103.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_threes,player_threes,2.5,Over,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_threes,player_threes,2.5,Under,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_threes,player_threes,1.5,Over,-134.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_threes,player_threes,1.5,Under,102.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_threes,player_threes,0.5,Over,-226.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_threes,player_threes,0.5,Under,169.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_threes,player_threes,1.5,Over,148.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_threes,player_threes,1.5,Under,-197.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_threes,player_threes,1.5,Over,178.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_threes,player_threes,1.5,Under,-239.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_threes,player_threes,0.5,Over,-236.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_threes,player_threes,0.5,Under,176.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_threes,player_threes,1.5,Over,-184.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_threes,player_threes,1.5,Under,139.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_points_assists,player_points_assists,26.5,Over,-107.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_points_assists,player_points_assists,26.5,Under,-123.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points_assists,player_points_assists,25.5,Over,-107.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points_assists,player_points_assists,25.5,Under,-123.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points_assists,player_points_assists,27.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points_assists,player_points_assists,27.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points_assists,player_points_assists,26.5,Over,-107.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points_assists,player_points_assists,26.5,Under,-123.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_points_assists,player_points_assists,15.5,Over,-106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamal Shead,player_points_assists,player_points_assists,15.5,Under,-124.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points_assists,player_points_assists,20.5,Over,-111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points_assists,player_points_assists,20.5,Under,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points_assists,player_points_assists,19.5,Over,-110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points_assists,player_points_assists,19.5,Under,-120.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_points_rebounds,player_points_rebounds,34.5,Over,-120.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_points_rebounds,player_points_rebounds,34.5,Under,-110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jakob Poeltl,player_points_rebounds,player_points_rebounds,19.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jakob Poeltl,player_points_rebounds,player_points_rebounds,19.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points_rebounds,player_points_rebounds,19.5,Over,-114.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points_rebounds,player_points_rebounds,19.5,Under,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points_rebounds,player_points_rebounds,29.5,Over,-110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points_rebounds,player_points_rebounds,29.5,Under,-119.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points_rebounds,player_points_rebounds,23.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points_rebounds,player_points_rebounds,23.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_points_rebounds,player_points_rebounds,11.5,Over,-127.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Jamison Battle,player_points_rebounds,player_points_rebounds,11.5,Under,-103.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Collin Murray-Boyles,player_points_rebounds,player_points_rebounds,20.5,Over,-108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Collin Murray-Boyles,player_points_rebounds,player_points_rebounds,20.5,Under,-122.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Bilal Coulibaly,player_points_rebounds,player_points_rebounds,8.5,Over,-131.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Bilal Coulibaly,player_points_rebounds,player_points_rebounds,8.5,Under,-101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points_rebounds,player_points_rebounds,24.5,Over,-113.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points_rebounds,player_points_rebounds,24.5,Under,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_points_rebounds,player_points_rebounds,14.5,Over,-130.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Allen Graves,player_points_rebounds,player_points_rebounds,14.5,Under,-102.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_points_rebounds,player_points_rebounds,16.5,Over,-110.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Alex Sarr,player_points_rebounds,player_points_rebounds,16.5,Under,-120.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points_rebounds,player_points_rebounds,20.5,Over,-105.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points_rebounds,player_points_rebounds,20.5,Under,-125.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_rebounds_assists,player_rebounds_assists,13.5,Over,-119.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_rebounds_assists,player_rebounds_assists,13.5,Under,-111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_rebounds_assists,player_rebounds_assists,10.5,Over,-125.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_rebounds_assists,player_rebounds_assists,10.5,Under,-106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_rebounds_assists,player_rebounds_assists,10.5,Over,-132.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_rebounds_assists,player_rebounds_assists,10.5,Under,100.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_rebounds_assists,player_rebounds_assists,11.5,Over,-112.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_rebounds_assists,player_rebounds_assists,11.5,Under,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_rebounds_assists,player_rebounds_assists,10.5,Over,101.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_rebounds_assists,player_rebounds_assists,10.5,Under,-132.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_rebounds_assists,player_rebounds_assists,8.5,Over,-142.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_rebounds_assists,player_rebounds_assists,8.5,Under,108.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_points_rebounds_assists,player_points_rebounds_assists,37.5,Over,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Anthony Davis,player_points_rebounds_assists,player_points_rebounds_assists,37.5,Under,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Over,-124.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Trae Young,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Under,-106.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points_rebounds_assists,player_points_rebounds_assists,33.5,Over,-123.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+RJ Barrett,player_points_rebounds_assists,player_points_rebounds_assists,33.5,Under,-107.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points_rebounds_assists,player_points_rebounds_assists,30.5,Over,-115.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Immanuel Quickley,player_points_rebounds_assists,player_points_rebounds_assists,30.5,Under,-114.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Over,-117.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+AJ Dybantsa,player_points_rebounds_assists,player_points_rebounds_assists,27.5,Under,-112.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points_rebounds_assists,player_points_rebounds_assists,24.5,Over,-111.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kyshawn George,player_points_rebounds_assists,player_points_rebounds_assists,24.5,Under,-118.0,,draftkings,Toronto Raptors @ Washington Wizards,2026-12-23T00:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points,player_points,9.5,Over,-129.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points,player_points,9.5,Under,101.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points,player_points,13.5,Over,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points,player_points,13.5,Under,-103.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points,player_points,14.5,Over,-101.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points,player_points,14.5,Under,-126.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points,player_points,10.5,Over,-112.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points,player_points,10.5,Under,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points,player_points,10.5,Over,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points,player_points,10.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points,player_points,31.5,Over,-119.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points,player_points,31.5,Under,-107.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points,player_points,8.5,Over,105.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points,player_points,8.5,Under,-134.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points,player_points,14.5,Over,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points,player_points,14.5,Under,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points,player_points,16.5,Over,-105.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points,player_points,16.5,Under,-122.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points,player_points,11.5,Over,100.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points,player_points,11.5,Under,-127.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points,player_points,15.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points,player_points,15.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points,player_points,6.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points,player_points,6.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points,player_points,11.5,Over,-134.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points,player_points,11.5,Under,105.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points,player_points,10.5,Over,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points,player_points,10.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_assists,player_assists,1.5,Over,-148.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_assists,player_assists,1.5,Under,112.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_assists,player_assists,1.5,Over,-198.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_assists,player_assists,1.5,Under,149.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_assists,player_assists,2.5,Over,-167.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_assists,player_assists,2.5,Under,127.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_assists,player_assists,3.5,Over,-116.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_assists,player_assists,3.5,Under,-113.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_assists,player_assists,5.5,Over,-109.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_assists,player_assists,5.5,Under,-121.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_assists,player_assists,1.5,Over,102.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_assists,player_assists,1.5,Under,-135.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_assists,player_assists,2.5,Over,-116.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_assists,player_assists,2.5,Under,-113.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_assists,player_assists,1.5,Over,-171.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_assists,player_assists,1.5,Under,129.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_assists,player_assists,5.5,Over,110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_assists,player_assists,5.5,Under,-146.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_assists,player_assists,4.5,Over,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_assists,player_assists,4.5,Under,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_assists,player_assists,2.5,Over,-149.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_assists,player_assists,2.5,Under,113.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_assists,player_assists,1.5,Over,-160.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_assists,player_assists,1.5,Under,121.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_assists,player_assists,1.5,Over,-181.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_assists,player_assists,1.5,Under,136.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_rebounds,player_rebounds,5.5,Over,108.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_rebounds,player_rebounds,5.5,Under,-142.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_rebounds,player_rebounds,2.5,Over,108.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_rebounds,player_rebounds,2.5,Under,-142.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_rebounds,player_rebounds,6.5,Over,-103.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_rebounds,player_rebounds,6.5,Under,-127.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_rebounds,player_rebounds,3.5,Over,126.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_rebounds,player_rebounds,3.5,Under,-167.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_rebounds,player_rebounds,11.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_rebounds,player_rebounds,11.5,Under,-119.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_rebounds,player_rebounds,4.5,Over,125.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_rebounds,player_rebounds,4.5,Under,-166.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_rebounds,player_rebounds,5.5,Over,106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_rebounds,player_rebounds,5.5,Under,-140.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_rebounds,player_rebounds,3.5,Over,125.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_rebounds,player_rebounds,3.5,Under,-165.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_rebounds,player_rebounds,3.5,Over,117.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_rebounds,player_rebounds,3.5,Under,-155.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_rebounds,player_rebounds,8.5,Over,106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_rebounds,player_rebounds,8.5,Under,-140.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_rebounds,player_rebounds,3.5,Over,124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_rebounds,player_rebounds,3.5,Under,-164.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_rebounds,player_rebounds,2.5,Over,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_rebounds,player_rebounds,2.5,Under,-125.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_rebounds,player_rebounds,8.5,Over,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_rebounds,player_rebounds,8.5,Under,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_rebounds,player_rebounds,2.5,Over,131.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_rebounds,player_rebounds,2.5,Under,-173.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_threes,player_threes,1.5,Over,-121.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_threes,player_threes,1.5,Under,-109.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_threes,player_threes,2.5,Over,-165.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_threes,player_threes,2.5,Under,125.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_threes,player_threes,1.5,Over,-116.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_threes,player_threes,1.5,Under,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_threes,player_threes,1.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_threes,player_threes,1.5,Under,-119.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_threes,player_threes,1.5,Over,-160.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_threes,player_threes,1.5,Under,121.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_threes,player_threes,2.5,Over,-170.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_threes,player_threes,2.5,Under,129.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_threes,player_threes,2.5,Over,-112.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_threes,player_threes,2.5,Under,-117.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_threes,player_threes,2.5,Over,115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_threes,player_threes,2.5,Under,-152.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_threes,player_threes,2.5,Over,143.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_threes,player_threes,2.5,Under,-189.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points_assists,player_points_assists,11.5,Over,-128.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points_assists,player_points_assists,11.5,Under,-103.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points_assists,player_points_assists,16.5,Over,-103.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points_assists,player_points_assists,16.5,Under,-128.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points_assists,player_points_assists,15.5,Over,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points_assists,player_points_assists,15.5,Under,-120.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points_assists,player_points_assists,13.5,Over,-117.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points_assists,player_points_assists,13.5,Under,-112.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points_assists,player_points_assists,14.5,Over,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points_assists,player_points_assists,14.5,Under,-120.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points_assists,player_points_assists,37.5,Over,-113.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points_assists,player_points_assists,37.5,Under,-116.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points_assists,player_points_assists,9.5,Over,-118.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points_assists,player_points_assists,9.5,Under,-112.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points_assists,player_points_assists,17.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points_assists,player_points_assists,17.5,Under,-119.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points_assists,player_points_assists,18.5,Over,-109.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points_assists,player_points_assists,18.5,Under,-121.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points_assists,player_points_assists,16.5,Over,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points_assists,player_points_assists,16.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points_assists,player_points_assists,20.5,Over,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points_assists,player_points_assists,20.5,Under,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points_assists,player_points_assists,9.5,Over,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points_assists,player_points_assists,9.5,Under,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points_assists,player_points_assists,13.5,Over,-129.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points_assists,player_points_assists,13.5,Under,-102.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points_assists,player_points_assists,12.5,Over,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points_assists,player_points_assists,12.5,Under,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points_rebounds,player_points_rebounds,15.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points_rebounds,player_points_rebounds,15.5,Under,-119.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points_rebounds,player_points_rebounds,16.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points_rebounds,player_points_rebounds,16.5,Under,-118.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points_rebounds,player_points_rebounds,20.5,Over,-120.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points_rebounds,player_points_rebounds,20.5,Under,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points_rebounds,player_points_rebounds,13.5,Over,-121.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points_rebounds,player_points_rebounds,13.5,Under,-108.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points_rebounds,player_points_rebounds,22.5,Over,-109.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points_rebounds,player_points_rebounds,22.5,Under,-120.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points_rebounds,player_points_rebounds,36.5,Over,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points_rebounds,player_points_rebounds,36.5,Under,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points_rebounds,player_points_rebounds,13.5,Over,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points_rebounds,player_points_rebounds,13.5,Under,-118.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points_rebounds,player_points_rebounds,17.5,Over,-126.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points_rebounds,player_points_rebounds,17.5,Under,-105.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points_rebounds,player_points_rebounds,19.5,Over,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points_rebounds,player_points_rebounds,19.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points_rebounds,player_points_rebounds,19.5,Over,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points_rebounds,player_points_rebounds,19.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points_rebounds,player_points_rebounds,18.5,Over,-122.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points_rebounds,player_points_rebounds,18.5,Under,-108.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points_rebounds,player_points_rebounds,9.5,Over,-102.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points_rebounds,player_points_rebounds,9.5,Under,-129.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points_rebounds,player_points_rebounds,20.5,Over,-116.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points_rebounds,player_points_rebounds,20.5,Under,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points_rebounds,player_points_rebounds,12.5,Over,-120.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points_rebounds,player_points_rebounds,12.5,Under,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_rebounds_assists,player_rebounds_assists,7.5,Over,109.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_rebounds_assists,player_rebounds_assists,7.5,Under,-143.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_rebounds_assists,player_rebounds_assists,4.5,Over,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_rebounds_assists,player_rebounds_assists,4.5,Under,-120.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_rebounds_assists,player_rebounds_assists,7.5,Over,-118.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_rebounds_assists,player_rebounds_assists,7.5,Under,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_rebounds_assists,player_rebounds_assists,6.5,Over,107.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_rebounds_assists,player_rebounds_assists,6.5,Under,-141.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_rebounds_assists,player_rebounds_assists,15.5,Over,-101.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_rebounds_assists,player_rebounds_assists,15.5,Under,-130.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_rebounds_assists,player_rebounds_assists,9.5,Over,-120.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_rebounds_assists,player_rebounds_assists,9.5,Under,-110.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_rebounds_assists,player_rebounds_assists,6.5,Over,-127.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_rebounds_assists,player_rebounds_assists,6.5,Under,-103.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_rebounds_assists,player_rebounds_assists,5.5,Over,-130.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_rebounds_assists,player_rebounds_assists,5.5,Under,-101.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_rebounds_assists,player_rebounds_assists,5.5,Over,109.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_rebounds_assists,player_rebounds_assists,5.5,Under,-143.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_rebounds_assists,player_rebounds_assists,13.5,Over,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_rebounds_assists,player_rebounds_assists,13.5,Under,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_rebounds_assists,player_rebounds_assists,7.5,Over,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_rebounds_assists,player_rebounds_assists,7.5,Under,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_rebounds_assists,player_rebounds_assists,5.5,Over,-107.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_rebounds_assists,player_rebounds_assists,5.5,Under,-123.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_rebounds_assists,player_rebounds_assists,10.5,Over,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_rebounds_assists,player_rebounds_assists,10.5,Under,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_rebounds_assists,player_rebounds_assists,4.5,Over,111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_rebounds_assists,player_rebounds_assists,4.5,Under,-146.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points_rebounds_assists,player_points_rebounds_assists,17.5,Over,-109.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kenrich Williams,player_points_rebounds_assists,player_points_rebounds_assists,17.5,Under,-121.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points_rebounds_assists,player_points_rebounds_assists,18.5,Over,-115.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Duncan Robinson,player_points_rebounds_assists,player_points_rebounds_assists,18.5,Under,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points_rebounds_assists,player_points_rebounds_assists,21.5,Over,-126.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+John Collins,player_points_rebounds_assists,player_points_rebounds_assists,21.5,Under,-105.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Over,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Kevin Huerter,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Under,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points_rebounds_assists,player_points_rebounds_assists,26.5,Over,-106.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Hartenstein,player_points_rebounds_assists,player_points_rebounds_assists,26.5,Under,-124.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points_rebounds_assists,player_points_rebounds_assists,41.5,Over,-119.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Shai Gilgeous-Alexander,player_points_rebounds_assists,player_points_rebounds_assists,41.5,Under,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points_rebounds_assists,player_points_rebounds_assists,14.5,Over,-129.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Paul Reed,player_points_rebounds_assists,player_points_rebounds_assists,14.5,Under,-102.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Over,-118.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Isaiah Joe,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Under,-111.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points_rebounds_assists,player_points_rebounds_assists,21.5,Over,-117.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Jared McCain,player_points_rebounds_assists,player_points_rebounds_assists,21.5,Under,-113.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points_rebounds_assists,player_points_rebounds_assists,24.5,Over,-126.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Ausar Thompson,player_points_rebounds_assists,player_points_rebounds_assists,24.5,Under,-104.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points_rebounds_assists,player_points_rebounds_assists,23.5,Over,-113.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Daniss Jenkins,player_points_rebounds_assists,player_points_rebounds_assists,23.5,Under,-116.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points_rebounds_assists,player_points_rebounds_assists,12.5,Over,-103.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Nikola Topic,player_points_rebounds_assists,player_points_rebounds_assists,12.5,Under,-127.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points_rebounds_assists,player_points_rebounds_assists,22.5,Over,-116.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Aday Mara,player_points_rebounds_assists,player_points_rebounds_assists,22.5,Under,-114.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points_rebounds_assists,player_points_rebounds_assists,14.5,Over,-123.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
+Bennett Stirtz,player_points_rebounds_assists,player_points_rebounds_assists,14.5,Under,-107.0,,draftkings,Detroit Pistons @ Oklahoma City Thunder,2026-12-23T01:00:00Z,2026-12-22T05:30:45+00:00
