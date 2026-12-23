@@ -1,0 +1,6 @@
+player,team,opp,stat,line,sim_mean,sim_median,p_over,p_under,p_push,pick,edge,p_sim,dk_line,dk_p_over,p_book_here,priced,questionable,exp_min,pid,game_id,date,season,start_time,books
+Ausar Thompson,DET,OKC,pts,12.5,10.7,10.0,0.449,0.551,0.0,UNDER,0.551,0.338,,,,sim only,,30.6,4684742.0,401910170,2026-12-22,2027,2026-12-24T00:00:00Z,"[{""book"": ""draftkings"", ""price_over"": 103.0, ""price_under"": -131.0}]"
+Duncan Robinson,DET,OKC,pts,13.5,12.2,11.0,0.463,0.537,0.0,UNDER,0.537,0.38,,,,sim only,,30.3,3157465.0,401910170,2026-12-22,2027,2026-12-24T00:00:00Z,"[{""book"": ""draftkings"", ""price_over"": -111.0, ""price_under"": -115.0}]"
+Daniss Jenkins,DET,OKC,pts,15.5,14.7,14.0,0.474,0.526,0.0,UNDER,0.526,0.416,,,,sim only,,33.1,5107199.0,401910170,2026-12-22,2027,2026-12-24T00:00:00Z,"[{""book"": ""draftkings"", ""price_over"": -126.0, ""price_under"": -102.0}]"
+Daniss Jenkins,DET,OKC,fg3m,2.5,2.4,2.0,0.475,0.525,0.0,UNDER,0.525,0.421,,,,sim only,,33.1,5107199.0,401910170,2026-12-22,2027,2026-12-24T00:00:00Z,"[{""book"": ""draftkings"", ""price_over"": 135.0, ""price_under"": -178.0}]"
+Duncan Robinson,DET,OKC,fg3m,2.5,2.7,2.0,0.497,0.503,0.0,UNDER,0.503,0.492,,,,sim only,,30.3,3157465.0,401910170,2026-12-22,2027,2026-12-24T00:00:00Z,"[{""book"": ""draftkings"", ""price_over"": -145.0, ""price_under"": 110.0}]"
