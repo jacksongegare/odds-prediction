@@ -1,0 +1,6 @@
+game,start_time,game_id,pid,player,stat,line_48h,line_24h,line_6h,open_line,first_line,line,ref_p_over,p_over,d_line,d_p_over,path,first_at,at,pulls,move_favors,big
+Houston Rockets @ Philadelphia 76ers,2026-12-24T00:30:00Z,401910179,3912848,Dean Wade,fg3m,,1.5,,1.5,1.5,1.5,0.381,0.381,0.0,0.0,open 1.5 > 24h 1.5 > manual 12-22 18:45 1.5,2026-12-23T00:45:40+00:00,2026-12-23T00:45:40+00:00,2,,False
+Houston Rockets @ Philadelphia 76ers,2026-12-24T00:30:00Z,401910179,3917376,Jaylen Brown,fg3m,,1.5,,1.5,1.5,1.5,0.534,0.534,0.0,0.0,open 1.5 > 24h 1.5 > manual 12-22 18:45 1.5,2026-12-23T00:45:40+00:00,2026-12-23T00:45:40+00:00,2,,False
+Houston Rockets @ Philadelphia 76ers,2026-12-24T00:30:00Z,401910179,4351851,Anfernee Simons,fg3m,,2.5,,2.5,2.5,2.5,0.442,0.442,0.0,0.0,open 2.5 > 24h 2.5 > manual 12-22 18:45 2.5,2026-12-23T00:45:40+00:00,2026-12-23T00:45:40+00:00,2,,False
+Houston Rockets @ Philadelphia 76ers,2026-12-24T00:30:00Z,401910179,4431678,Tyrese Maxey,fg3m,,2.5,,2.5,2.5,2.5,0.475,0.475,0.0,0.0,open 2.5 > 24h 2.5 > manual 12-22 18:45 2.5,2026-12-23T00:45:40+00:00,2026-12-23T00:45:40+00:00,2,,False
+Houston Rockets @ Philadelphia 76ers,2026-12-24T00:30:00Z,401910179,5124612,VJ Edgecombe,fg3m,,1.5,,1.5,1.5,1.5,0.566,0.566,0.0,0.0,open 1.5 > 24h 1.5 > manual 12-22 18:45 1.5,2026-12-23T00:45:40+00:00,2026-12-23T00:45:40+00:00,2,,False
