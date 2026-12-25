@@ -1,57 +1,57 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-Jared Goff,player_pass_yds,player_pass_yds,255.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jared Goff,player_pass_yds,player_pass_yds,255.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-J.J. McCarthy,player_pass_yds,player_pass_yds,225.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-J.J. McCarthy,player_pass_yds,player_pass_yds,225.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jared Goff,player_pass_tds,player_pass_tds,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jared Goff,player_pass_tds,player_pass_tds,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jared Goff,player_rush_yds,player_rush_yds,3.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jared Goff,player_rush_yds,player_rush_yds,3.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,24.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,24.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_rush_yds,player_rush_yds,109.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_rush_yds,player_rush_yds,109.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Isaiah Likely,player_reception_yds,player_reception_yds,54.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Isaiah Likely,player_reception_yds,player_reception_yds,54.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Amon-Ra St. Brown,player_reception_yds,player_reception_yds,73.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Amon-Ra St. Brown,player_reception_yds,player_reception_yds,73.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_reception_yds,player_reception_yds,35.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_reception_yds,player_reception_yds,35.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malik Nabers,player_reception_yds,player_reception_yds,65.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malik Nabers,player_reception_yds,player_reception_yds,65.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malachi Fields,player_reception_yds,player_reception_yds,35.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malachi Fields,player_reception_yds,player_reception_yds,35.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Isaiah Likely,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Isaiah Likely,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malik Nabers,player_receptions,player_receptions,5.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malik Nabers,player_receptions,player_receptions,5.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malachi Fields,player_receptions,player_receptions,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malachi Fields,player_receptions,player_receptions,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malik Nabers,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malik Nabers,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malachi Fields,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Malachi Fields,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
-Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:16:07+00:00
+Jared Goff,player_pass_yds,player_pass_yds,255.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jared Goff,player_pass_yds,player_pass_yds,255.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+J.J. McCarthy,player_pass_yds,player_pass_yds,225.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+J.J. McCarthy,player_pass_yds,player_pass_yds,225.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jared Goff,player_pass_tds,player_pass_tds,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jared Goff,player_pass_tds,player_pass_tds,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jared Goff,player_rush_yds,player_rush_yds,3.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jared Goff,player_rush_yds,player_rush_yds,3.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,24.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,24.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_rush_yds,player_rush_yds,109.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_rush_yds,player_rush_yds,109.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Isaiah Likely,player_reception_yds,player_reception_yds,54.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Isaiah Likely,player_reception_yds,player_reception_yds,54.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Amon-Ra St. Brown,player_reception_yds,player_reception_yds,73.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Amon-Ra St. Brown,player_reception_yds,player_reception_yds,73.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_reception_yds,player_reception_yds,35.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_reception_yds,player_reception_yds,35.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malik Nabers,player_reception_yds,player_reception_yds,65.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malik Nabers,player_reception_yds,player_reception_yds,65.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malachi Fields,player_reception_yds,player_reception_yds,35.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malachi Fields,player_reception_yds,player_reception_yds,35.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Isaiah Likely,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Isaiah Likely,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malik Nabers,player_receptions,player_receptions,5.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malik Nabers,player_receptions,player_receptions,5.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malachi Fields,player_receptions,player_receptions,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malachi Fields,player_receptions,player_receptions,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malik Nabers,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malik Nabers,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malachi Fields,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Malachi Fields,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
+Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-25T21:31:19+00:00
