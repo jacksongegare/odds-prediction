@@ -356,184 +356,184 @@ pid,stat,line,over,under,line_open,over_open,under_open,updated,game_id,book,pul
 4432762,rush_long,11.5,,,12.5,,,2026-12-27T07:37Z,401873149,draftkings,2026-12-27T17:46:03+00:00,2026-12-27,Cleveland Browns @ Baltimore Ravens,2026-12-27T18:00:00Z,manual 12-27 11:46
 4685702,rush_long,10.5,,,10.5,,,2026-12-27T04:26Z,401873149,draftkings,2026-12-27T17:46:03+00:00,2026-12-27,Cleveland Browns @ Baltimore Ravens,2026-12-27T18:00:00Z,manual 12-27 11:46
 5081397,rush_long,8.5,,,7.5,,,2026-12-27T20:33Z,401873149,draftkings,2026-12-27T17:46:03+00:00,2026-12-27,Cleveland Browns @ Baltimore Ravens,2026-12-27T18:00:00Z,manual 12-27 11:46
-4688380,pass_yds,241.5,,,230.5,,,2026-12-27T21:58Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4837248,pass_yds,232.5,,,219.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4688380,pass_cmp,22.5,,,22.5,,,2026-12-23T04:24Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4837248,pass_cmp,21.5,,,20.5,,,2026-12-25T06:36Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4688380,pass_tds,1.5,,,1.5,,,2026-12-23T04:22Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4837248,pass_tds,1.5,,,1.5,,,2026-12-23T04:22Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3916148,carries,20.5,,,20.5,,,2026-12-27T08:11Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4890973,carries,12.5,,,11.5,,,2026-12-24T01:49Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3916148,rush_yds,93.5,,,85.5,,,2026-12-27T22:44Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4686658,rush_yds,37.5,,,37.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4688380,rush_yds,14.5,,,14.5,,,2026-12-23T03:16Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4837248,rush_yds,20.5,,,15.5,,,2026-12-27T04:53Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4890973,rush_yds,48.5,,,44.5,,,2026-12-27T21:42Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3916148,rec_yds,16.5,,,14.5,,,2026-12-27T17:45Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3925357,rec_yds,28.5,,,26.5,,,2026-12-27T00:16Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4045305,rec_yds,7.5,,,9.5,,,2026-12-27T20:28Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4361516,rec_yds,10.5,,,11.5,,,2026-12-27T20:29Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4382466,rec_yds,14.5,,,15.5,,,2026-12-27T17:49Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4428718,rec_yds,39.5,,,29.5,,,2026-12-27T21:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4431353,rec_yds,48.5,,,52.5,,,2026-12-27T21:58Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4432665,rec_yds,81.5,,,73.5,,,2026-12-27T21:03Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4603186,rec_yds,22.5,,,24.5,,,2026-12-27T21:36Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4686728,rec_yds,37.5,,,36.5,,,2026-12-27T21:58Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4883647,rec_yds,54.5,,,52.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4890973,rec_yds,36.5,,,28.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3916148,receptions,2.5,,,3.5,,,2026-12-27T18:05Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3925357,receptions,2.5,,,2.5,,,2026-12-27T00:16Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4045305,receptions,1.5,,,1.5,,,2026-12-27T17:47Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4361516,receptions,1.5,,,1.5,,,2026-12-27T00:16Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4382466,receptions,1.5,,,1.5,,,2026-12-27T00:05Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4428718,receptions,2.5,,,2.5,,,2026-12-24T01:24Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4431353,receptions,5.5,,,5.5,,,2026-12-26T08:32Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4432665,receptions,6.5,,,5.5,,,2026-12-26T22:13Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4603186,receptions,2.5,,,2.5,,,2026-12-27T00:05Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4686728,receptions,4.5,,,4.5,,,2026-12-27T00:15Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4883647,receptions,4.5,,,4.5,,,2026-12-26T08:32Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4890973,receptions,4.5,,,3.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4688380,pass_att,34.5,,,31.5,,,2026-12-27T17:03Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4837248,pass_att,31.5,,,29.5,,,2026-12-25T09:55Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3916148,rec_long,8.5,,,8.5,,,2026-12-23T19:23Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3925357,rec_long,17.5,,,17.5,,,2026-12-27T10:29Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4361516,rec_long,7.5,,,8.5,,,2026-12-27T18:10Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4382466,rec_long,11.5,,,11.5,,,2026-12-27T21:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4428718,rec_long,21.5,,,17.5,,,2026-12-27T18:05Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4431353,rec_long,18.5,,,19.5,,,2026-12-27T17:49Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4432665,rec_long,24.5,,,24.5,,,2026-12-27T22:44Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4603186,rec_long,13.5,,,14.5,,,2026-12-27T17:45Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4686728,rec_long,15.5,,,15.5,,,2026-12-27T22:45Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4883647,rec_long,21.5,,,20.5,,,2026-12-27T20:29Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4890973,rec_long,16.5,,,13.5,,,2026-12-27T21:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3916148,rush_rec_yds,114.5,,,105.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4890973,rush_rec_yds,90.5,,,77.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3916148,rush_long,18.5,,,17.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-4890973,rush_long,13.5,,,13.5,,,2026-12-27T20:29Z,401873152,draftkings,2026-12-27T20:07:40+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:07
-3139477,pass_yds,246.5,,,241.5,,,2026-12-27T22:54Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4361741,pass_yds,255.5,,,259.5,,,2026-12-27T16:24Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3139477,pass_cmp,23.5,,,22.5,,,2026-12-25T15:20Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4361741,pass_cmp,21.5,,,22.5,,,2026-12-27T16:25Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3139477,pass_tds,1.5,,,1.5,,,2026-12-22T21:16Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4361741,pass_tds,1.5,,,1.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3117251,carries,14.5,,,13.5,,,2026-12-26T00:23Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4361741,carries,3.5,,,4.5,,,2026-12-26T05:15Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4567048,carries,18.5,,,19.5,,,2026-12-27T16:24Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4696044,carries,6.5,,,6.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3117251,rush_yds,58.5,,,52.5,,,2026-12-27T16:23Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3139477,rush_yds,13.5,,,11.5,,,2026-12-27T20:37Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4361741,rush_yds,16.5,,,16.5,,,2026-12-27T20:37Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4567048,rush_yds,78.5,,,82.5,,,2026-12-27T22:37Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4696044,rush_yds,27.5,,,26.5,,,2026-12-27T07:40Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4832955,rush_yds,8.5,,,10.5,,,2026-12-27T21:42Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-15818,rec_yds,44.5,,,39.5,,,2026-12-27T20:22Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-15847,rec_yds,58.5,,,59.5,,,2026-12-27T22:10Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-16002,rec_yds,7.5,,,7.5,,,2026-12-27T07:30Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-16731,rec_yds,2.5,,,9.5,,,2026-12-27T20:21Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3040151,rec_yds,68.5,,,51.5,,,2026-12-27T20:36Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3043116,rec_yds,17.5,,,18.5,,,2026-12-27T19:47Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3117251,rec_yds,43.5,,,37.5,,,2026-12-27T18:35Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4240472,rec_yds,15.5,,,18.5,,,2026-12-27T15:58Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4428331,rec_yds,36.5,,,37.5,,,2026-12-26T21:38Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4431466,rec_yds,30.5,,,31.5,,,2026-12-27T17:36Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4567048,rec_yds,16.5,,,15.5,,,2026-12-27T20:37Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4683062,rec_yds,13.5,,,12.5,,,2026-12-26T08:37Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4688813,rec_yds,37.5,,,36.5,,,2026-12-26T05:17Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4832955,rec_yds,9.5,,,8.5,,,2026-12-23T19:03Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4912218,rec_yds,18.5,,,16.5,,,2026-12-26T10:12Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-15818,receptions,4.5,,,3.5,,,2026-12-26T03:35Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-15847,receptions,4.5,,,4.5,,,2026-12-27T21:42Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-16002,receptions,1.5,,,1.5,,,2026-12-27T07:30Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-16731,receptions,0.5,,,1.5,,,2026-12-26T21:57Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3040151,receptions,5.5,,,4.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3043116,receptions,1.5,,,1.5,,,2026-12-26T08:32Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3117251,receptions,4.5,,,4.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4240472,receptions,1.5,,,2.5,,,2026-12-24T17:10Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4428331,receptions,3.5,,,3.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4431466,receptions,2.5,,,2.5,,,2026-12-26T08:32Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4567048,receptions,2.5,,,2.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4683062,receptions,1.5,,,1.5,,,2026-12-23T18:34Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4688813,receptions,3.5,,,3.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4832955,receptions,1.5,,,1.5,,,2026-12-23T16:50Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4912218,receptions,1.5,,,1.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3139477,pass_att,34.5,,,34.5,,,2026-12-22T21:16Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4361741,pass_att,31.5,,,32.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-15818,rec_long,17.5,,,18.5,,,2026-12-27T10:27Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-15847,rec_long,21.5,,,21.5,,,2026-12-27T02:26Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3040151,rec_long,23.5,,,21.5,,,2026-12-27T17:36Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3043116,rec_long,13.5,,,13.5,,,2026-12-27T10:27Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4240472,rec_long,10.5,,,11.5,,,2026-12-27T15:58Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4428331,rec_long,17.5,,,16.5,,,2026-12-23T16:50Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4431466,rec_long,17.5,,,18.5,,,2026-12-26T15:50Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4567048,rec_long,9.5,,,9.5,,,2026-12-22T21:33Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4683062,rec_long,10.5,,,10.5,,,2026-12-23T18:34Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4688813,rec_long,17.5,,,17.5,,,2026-12-22T21:33Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4832955,rec_long,7.5,,,7.5,,,2026-12-23T18:19Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4912218,rec_long,13.5,,,13.5,,,2026-12-27T15:59Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3117251,rush_rec_yds,108.5,,,95.5,,,2026-12-27T20:38Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4567048,rush_rec_yds,100.5,,,102.5,,,2026-12-27T20:36Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4832955,rush_rec_yds,21.5,,,23.5,,,2026-12-27T21:42Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-3117251,rush_long,13.5,,,13.5,,,2026-12-27T05:55Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4567048,rush_long,14.5,,,14.5,,,2026-12-23T16:50Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4696044,rush_long,10.5,,,10.5,,,2026-12-27T04:55Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-4832955,rush_long,5.5,,,6.5,,,2026-12-27T16:48Z,401873153,draftkings,2026-12-27T20:07:42+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:07
-2577417,pass_yds,268.5,,,257.5,,,2026-12-27T21:18Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360310,pass_yds,259.5,,,252.5,,,2026-12-27T21:07Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-2577417,pass_cmp,23.5,,,22.5,,,2026-12-27T04:37Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360310,pass_cmp,20.5,,,20.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-2577417,pass_tds,1.5,,,1.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360310,pass_tds,1.5,,,1.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4241985,carries,7.5,,,7.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4361579,carries,15.5,,,17.5,,,2026-12-27T16:50Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4882093,carries,15.5,,,14.5,,,2026-12-23T06:44Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-2577417,rush_yds,13.5,,,13.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4241985,rush_yds,32.5,,,30.5,,,2026-12-27T21:18Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360310,rush_yds,11.5,,,10.5,,,2026-12-27T21:07Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4361579,rush_yds,54.5,,,58.5,,,2026-12-27T17:04Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4362619,rush_yds,9.5,,,9.5,,,2026-12-27T21:37Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4882093,rush_yds,67.5,,,63.5,,,2026-12-27T02:26Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-3676833,rec_yds,6.5,,,6.5,,,2026-12-27T17:00Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-3916433,rec_yds,48.5,,,46.5,,,2026-12-27T20:52Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4241389,rec_yds,92.5,,,85.5,,,2026-12-27T21:16Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360967,rec_yds,16.5,,,16.5,,,2026-12-24T02:18Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4361579,rec_yds,12.5,,,11.5,,,2026-12-27T17:09Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4426354,rec_yds,74.5,,,74.5,,,2026-12-27T20:45Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4430539,rec_yds,29.5,,,21.5,,,2026-12-27T20:53Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4432620,rec_yds,79.5,,,72.5,,,2026-12-27T20:58Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4432773,rec_yds,14.5,,,13.5,,,2026-12-27T18:45Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4686248,rec_yds,7.5,,,8.5,,,2026-12-27T20:52Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4879194,rec_yds,15.5,,,19.5,,,2026-12-27T20:52Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4882093,rec_yds,14.5,,,15.5,,,2026-12-27T17:04Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-5083754,rec_yds,30.5,,,28.5,,,2026-12-27T21:00Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-3676833,receptions,0.5,,,0.5,,,2026-12-24T00:51Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-3916433,receptions,3.5,,,3.5,,,2026-12-27T16:10Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4241389,receptions,7.5,,,6.5,,,2026-12-27T03:09Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360967,receptions,2.5,,,2.5,,,2026-12-24T00:51Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4361579,receptions,2.5,,,2.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4426354,receptions,5.5,,,5.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4430539,receptions,2.5,,,2.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4432620,receptions,5.5,,,4.5,,,2026-12-27T19:55Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4432773,receptions,1.5,,,1.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4686248,receptions,0.5,,,0.5,,,2026-12-27T16:59Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4879194,receptions,1.5,,,1.5,,,2026-12-23T09:00Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4882093,receptions,1.5,,,1.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-5083754,receptions,3.5,,,2.5,,,2026-12-27T17:06Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-2577417,pass_att,35.5,,,34.5,,,2026-12-24T16:49Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360310,pass_att,30.5,,,29.5,,,2026-12-25T19:34Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-3916433,rec_long,21.5,,,20.5,,,2026-12-27T21:05Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4241389,rec_long,28.5,,,26.5,,,2026-12-27T20:58Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4360967,rec_long,11.5,,,10.5,,,2026-12-27T21:09Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4361579,rec_long,8.5,,,8.5,,,2026-12-27T17:04Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4426354,rec_long,26.5,,,25.5,,,2026-12-27T06:24Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4430539,rec_long,16.5,,,13.5,,,2026-12-27T17:00Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4432620,rec_long,29.5,,,27.5,,,2026-12-27T20:45Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4432773,rec_long,11.5,,,11.5,,,2026-12-24T21:16Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4686248,rec_long,7.5,,,8.5,,,2026-12-24T19:32Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4879194,rec_long,11.5,,,14.5,,,2026-12-25T16:00Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4882093,rec_long,9.5,,,9.5,,,2026-12-22T08:22Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-5083754,rec_long,15.5,,,14.5,,,2026-12-27T17:07Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4361579,rush_rec_yds,70.5,,,74.5,,,2026-12-27T21:05Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4882093,rush_rec_yds,87.5,,,84.5,,,2026-12-27T02:26Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4241985,rush_long,11.5,,,11.5,,,2026-12-27T15:26Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4361579,rush_long,11.5,,,13.5,,,2026-12-27T17:09Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
-4882093,rush_long,15.5,,,15.5,,,2026-12-24T02:24Z,401873154,draftkings,2026-12-27T20:07:43+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:07
+4688380,pass_yds,239.5,,,230.5,,,2026-12-27T23:08Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4837248,pass_yds,231.5,,,219.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4688380,pass_cmp,22.5,,,22.5,,,2026-12-23T04:24Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4837248,pass_cmp,21.5,,,20.5,,,2026-12-25T06:36Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4688380,pass_tds,1.5,,,1.5,,,2026-12-23T04:22Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4837248,pass_tds,1.5,,,1.5,,,2026-12-23T04:22Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3916148,carries,20.5,,,20.5,,,2026-12-27T23:03Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4890973,carries,12.5,,,11.5,,,2026-12-24T01:49Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3916148,rush_yds,94.5,,,85.5,,,2026-12-27T23:07Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4686658,rush_yds,37.5,,,37.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4688380,rush_yds,15.5,,,14.5,,,2026-12-27T23:04Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4837248,rush_yds,20.5,,,15.5,,,2026-12-27T04:53Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4890973,rush_yds,48.5,,,44.5,,,2026-12-27T23:07Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3916148,rec_yds,16.5,,,14.5,,,2026-12-27T17:45Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3925357,rec_yds,28.5,,,26.5,,,2026-12-27T00:16Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4045305,rec_yds,7.5,,,9.5,,,2026-12-27T20:28Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4361516,rec_yds,10.5,,,11.5,,,2026-12-27T20:29Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4382466,rec_yds,14.5,,,15.5,,,2026-12-27T17:49Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4428718,rec_yds,38.5,,,29.5,,,2026-12-27T23:04Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4431353,rec_yds,50.5,,,52.5,,,2026-12-27T19:44Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4432665,rec_yds,81.5,,,73.5,,,2026-12-27T23:03Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4603186,rec_yds,22.5,,,24.5,,,2026-12-27T21:36Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4686728,rec_yds,37.5,,,36.5,,,2026-12-27T21:58Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4883647,rec_yds,55.5,,,52.5,,,2026-12-27T23:04Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4890973,rec_yds,36.5,,,28.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3916148,receptions,2.5,,,3.5,,,2026-12-27T23:03Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3925357,receptions,2.5,,,2.5,,,2026-12-27T00:16Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4045305,receptions,1.5,,,1.5,,,2026-12-27T17:47Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4361516,receptions,1.5,,,1.5,,,2026-12-27T00:16Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4382466,receptions,1.5,,,1.5,,,2026-12-27T00:05Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4428718,receptions,2.5,,,2.5,,,2026-12-24T01:24Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4431353,receptions,5.5,,,5.5,,,2026-12-26T08:32Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4432665,receptions,6.5,,,5.5,,,2026-12-26T22:13Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4603186,receptions,2.5,,,2.5,,,2026-12-27T00:05Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4686728,receptions,4.5,,,4.5,,,2026-12-27T00:15Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4883647,receptions,4.5,,,4.5,,,2026-12-26T08:32Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4890973,receptions,4.5,,,3.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4688380,pass_att,33.5,,,31.5,,,2026-12-27T17:03Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4837248,pass_att,31.5,,,29.5,,,2026-12-25T09:55Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3916148,rec_long,8.5,,,8.5,,,2026-12-27T23:03Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3925357,rec_long,17.5,,,17.5,,,2026-12-27T10:29Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4361516,rec_long,7.5,,,8.5,,,2026-12-27T23:04Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4382466,rec_long,10.5,,,11.5,,,2026-12-27T23:04Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4428718,rec_long,21.5,,,17.5,,,2026-12-27T18:05Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4431353,rec_long,18.5,,,19.5,,,2026-12-27T17:49Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4432665,rec_long,25.5,,,24.5,,,2026-12-27T22:44Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4603186,rec_long,13.5,,,14.5,,,2026-12-27T17:45Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4686728,rec_long,16.5,,,15.5,,,2026-12-27T22:55Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4883647,rec_long,21.5,,,20.5,,,2026-12-27T20:29Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4890973,rec_long,16.5,,,13.5,,,2026-12-27T23:07Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3916148,rush_rec_yds,115.5,,,105.5,,,2026-12-27T23:05Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4890973,rush_rec_yds,89.5,,,77.5,,,2026-12-27T21:58Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3916148,rush_long,17.5,,,17.5,,,2026-12-27T22:43Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+4890973,rush_long,12.5,,,13.5,,,2026-12-27T23:09Z,401873152,draftkings,2026-12-27T20:15:56+00:00,2026-12-27,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,manual 12-27 14:15
+3139477,pass_yds,248.5,,,241.5,,,2026-12-27T22:57Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4361741,pass_yds,255.5,,,259.5,,,2026-12-27T16:24Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3139477,pass_cmp,23.5,,,22.5,,,2026-12-25T15:20Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4361741,pass_cmp,21.5,,,22.5,,,2026-12-27T16:25Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3139477,pass_tds,1.5,,,1.5,,,2026-12-22T21:16Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4361741,pass_tds,1.5,,,1.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3117251,carries,14.5,,,13.5,,,2026-12-26T00:23Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4361741,carries,3.5,,,4.5,,,2026-12-26T05:15Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4567048,carries,18.5,,,19.5,,,2026-12-27T16:24Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4696044,carries,6.5,,,6.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3117251,rush_yds,58.5,,,52.5,,,2026-12-27T16:23Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3139477,rush_yds,13.5,,,11.5,,,2026-12-27T22:57Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4361741,rush_yds,16.5,,,16.5,,,2026-12-27T20:37Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4567048,rush_yds,78.5,,,82.5,,,2026-12-27T22:37Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4696044,rush_yds,27.5,,,26.5,,,2026-12-27T07:40Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4832955,rush_yds,8.5,,,10.5,,,2026-12-27T21:42Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+15818,rec_yds,44.5,,,39.5,,,2026-12-27T20:22Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+15847,rec_yds,59.5,,,59.5,,,2026-12-27T22:54Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+16002,rec_yds,7.5,,,7.5,,,2026-12-27T07:30Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+16731,rec_yds,2.5,,,9.5,,,2026-12-27T22:57Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3040151,rec_yds,67.5,,,51.5,,,2026-12-27T20:36Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3043116,rec_yds,17.5,,,18.5,,,2026-12-27T19:47Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3117251,rec_yds,43.5,,,37.5,,,2026-12-27T18:35Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4240472,rec_yds,15.5,,,18.5,,,2026-12-27T15:58Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4428331,rec_yds,37.5,,,37.5,,,2026-12-27T22:54Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4431466,rec_yds,31.5,,,31.5,,,2026-12-27T22:54Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4567048,rec_yds,17.5,,,15.5,,,2026-12-27T22:54Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4683062,rec_yds,13.5,,,12.5,,,2026-12-26T08:37Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4688813,rec_yds,37.5,,,36.5,,,2026-12-26T05:17Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4832955,rec_yds,9.5,,,8.5,,,2026-12-23T19:03Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4912218,rec_yds,18.5,,,16.5,,,2026-12-27T23:01Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+15818,receptions,4.5,,,3.5,,,2026-12-26T03:35Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+15847,receptions,5.5,,,4.5,,,2026-12-27T22:54Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+16002,receptions,1.5,,,1.5,,,2026-12-27T07:30Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+16731,receptions,0.5,,,1.5,,,2026-12-26T21:57Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3040151,receptions,5.5,,,4.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3043116,receptions,1.5,,,1.5,,,2026-12-26T08:32Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3117251,receptions,4.5,,,4.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4240472,receptions,1.5,,,2.5,,,2026-12-24T17:10Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4428331,receptions,3.5,,,3.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4431466,receptions,2.5,,,2.5,,,2026-12-26T08:32Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4567048,receptions,2.5,,,2.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4683062,receptions,1.5,,,1.5,,,2026-12-23T18:34Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4688813,receptions,3.5,,,3.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4832955,receptions,1.5,,,1.5,,,2026-12-23T16:50Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4912218,receptions,1.5,,,1.5,,,2026-12-22T21:30Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3139477,pass_att,34.5,,,34.5,,,2026-12-22T21:16Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4361741,pass_att,31.5,,,32.5,,,2026-12-26T00:00Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+15818,rec_long,17.5,,,18.5,,,2026-12-27T10:27Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+15847,rec_long,21.5,,,21.5,,,2026-12-27T02:26Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3040151,rec_long,23.5,,,21.5,,,2026-12-27T17:36Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3043116,rec_long,13.5,,,13.5,,,2026-12-27T10:27Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4240472,rec_long,10.5,,,11.5,,,2026-12-27T15:58Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4428331,rec_long,17.5,,,16.5,,,2026-12-23T16:50Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4431466,rec_long,17.5,,,18.5,,,2026-12-26T15:50Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4567048,rec_long,9.5,,,9.5,,,2026-12-22T21:33Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4683062,rec_long,10.5,,,10.5,,,2026-12-23T18:34Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4688813,rec_long,17.5,,,17.5,,,2026-12-22T21:33Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4832955,rec_long,7.5,,,7.5,,,2026-12-23T18:19Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4912218,rec_long,13.5,,,13.5,,,2026-12-27T15:59Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3117251,rush_rec_yds,107.5,,,95.5,,,2026-12-27T22:54Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4567048,rush_rec_yds,100.5,,,102.5,,,2026-12-27T20:36Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4832955,rush_rec_yds,22.5,,,23.5,,,2026-12-27T21:42Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+3117251,rush_long,13.5,,,13.5,,,2026-12-27T05:55Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4567048,rush_long,14.5,,,14.5,,,2026-12-23T16:50Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4696044,rush_long,10.5,,,10.5,,,2026-12-27T04:55Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+4832955,rush_long,5.5,,,6.5,,,2026-12-27T16:48Z,401873153,draftkings,2026-12-27T20:15:57+00:00,2026-12-27,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,manual 12-27 14:15
+2577417,pass_yds,268.5,,,257.5,,,2026-12-27T21:18Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360310,pass_yds,258.5,,,252.5,,,2026-12-27T20:52Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+2577417,pass_cmp,23.5,,,22.5,,,2026-12-27T04:37Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360310,pass_cmp,20.5,,,20.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+2577417,pass_tds,1.5,,,1.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360310,pass_tds,1.5,,,1.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4241985,carries,7.5,,,7.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4361579,carries,15.5,,,17.5,,,2026-12-27T16:50Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4882093,carries,15.5,,,14.5,,,2026-12-23T06:44Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+2577417,rush_yds,13.5,,,13.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4241985,rush_yds,32.5,,,30.5,,,2026-12-27T21:18Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360310,rush_yds,11.5,,,10.5,,,2026-12-27T21:07Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4361579,rush_yds,54.5,,,58.5,,,2026-12-27T17:04Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4362619,rush_yds,9.5,,,9.5,,,2026-12-27T21:37Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4882093,rush_yds,67.5,,,63.5,,,2026-12-27T02:26Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+3676833,rec_yds,6.5,,,6.5,,,2026-12-27T17:00Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+3916433,rec_yds,48.5,,,46.5,,,2026-12-27T20:52Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4241389,rec_yds,92.5,,,85.5,,,2026-12-27T21:16Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360967,rec_yds,16.5,,,16.5,,,2026-12-24T02:18Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4361579,rec_yds,12.5,,,11.5,,,2026-12-27T17:09Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4426354,rec_yds,74.5,,,74.5,,,2026-12-27T20:45Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4430539,rec_yds,29.5,,,21.5,,,2026-12-27T20:53Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4432620,rec_yds,79.5,,,72.5,,,2026-12-27T20:58Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4432773,rec_yds,14.5,,,13.5,,,2026-12-27T23:03Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4686248,rec_yds,7.5,,,8.5,,,2026-12-27T20:52Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4879194,rec_yds,15.5,,,19.5,,,2026-12-27T20:52Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4882093,rec_yds,14.5,,,15.5,,,2026-12-27T17:04Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+5083754,rec_yds,30.5,,,28.5,,,2026-12-27T21:00Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+3676833,receptions,0.5,,,0.5,,,2026-12-24T00:51Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+3916433,receptions,3.5,,,3.5,,,2026-12-27T16:10Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4241389,receptions,7.5,,,6.5,,,2026-12-27T03:09Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360967,receptions,2.5,,,2.5,,,2026-12-24T00:51Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4361579,receptions,2.5,,,2.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4426354,receptions,5.5,,,5.5,,,2026-12-22T08:15Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4430539,receptions,2.5,,,2.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4432620,receptions,5.5,,,4.5,,,2026-12-27T19:55Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4432773,receptions,1.5,,,1.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4686248,receptions,0.5,,,0.5,,,2026-12-27T16:59Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4879194,receptions,1.5,,,1.5,,,2026-12-23T09:00Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4882093,receptions,1.5,,,1.5,,,2026-12-22T08:19Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+5083754,receptions,3.5,,,2.5,,,2026-12-27T17:06Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+2577417,pass_att,35.5,,,34.5,,,2026-12-24T16:49Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360310,pass_att,30.5,,,29.5,,,2026-12-25T19:34Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+3916433,rec_long,21.5,,,20.5,,,2026-12-27T21:05Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4241389,rec_long,28.5,,,26.5,,,2026-12-27T20:58Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4360967,rec_long,11.5,,,10.5,,,2026-12-27T21:09Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4361579,rec_long,8.5,,,8.5,,,2026-12-27T17:04Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4426354,rec_long,26.5,,,25.5,,,2026-12-27T06:24Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4430539,rec_long,16.5,,,13.5,,,2026-12-27T17:00Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4432620,rec_long,29.5,,,27.5,,,2026-12-27T20:45Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4432773,rec_long,11.5,,,11.5,,,2026-12-24T21:16Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4686248,rec_long,7.5,,,8.5,,,2026-12-24T19:32Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4879194,rec_long,11.5,,,14.5,,,2026-12-25T16:00Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4882093,rec_long,9.5,,,9.5,,,2026-12-22T08:22Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+5083754,rec_long,15.5,,,14.5,,,2026-12-27T17:07Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4361579,rush_rec_yds,70.5,,,74.5,,,2026-12-27T21:05Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4882093,rush_rec_yds,87.5,,,84.5,,,2026-12-27T02:26Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4241985,rush_long,11.5,,,11.5,,,2026-12-27T15:26Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4361579,rush_long,11.5,,,13.5,,,2026-12-27T17:09Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
+4882093,rush_long,15.5,,,15.5,,,2026-12-24T02:24Z,401873154,draftkings,2026-12-27T20:15:58+00:00,2026-12-27,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,manual 12-27 14:15
