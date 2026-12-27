@@ -1,365 +1,365 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-Cam Ward,player_pass_yds,player_pass_yds,239.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Cam Ward,player_pass_yds,player_pass_yds,239.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Fernando Mendoza,player_pass_yds,player_pass_yds,231.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Fernando Mendoza,player_pass_yds,player_pass_yds,231.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Cam Ward,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Cam Ward,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Fernando Mendoza,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Fernando Mendoza,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_rush_yds,player_rush_yds,94.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_rush_yds,player_rush_yds,94.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Mike Washington Jr.,player_rush_yds,player_rush_yds,37.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Mike Washington Jr.,player_rush_yds,player_rush_yds,37.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Cam Ward,player_rush_yds,player_rush_yds,15.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Cam Ward,player_rush_yds,player_rush_yds,15.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Fernando Mendoza,player_rush_yds,player_rush_yds,20.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Fernando Mendoza,player_rush_yds,player_rush_yds,20.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_rush_yds,player_rush_yds,48.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_rush_yds,player_rush_yds,48.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_reception_yds,player_reception_yds,16.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_reception_yds,player_reception_yds,16.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Calvin Ridley,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Calvin Ridley,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ian Thomas,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ian Thomas,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Daniel Bellinger,player_reception_yds,player_reception_yds,10.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Daniel Bellinger,player_reception_yds,player_reception_yds,10.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jalen Nailor,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jalen Nailor,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tre Tucker,player_reception_yds,player_reception_yds,38.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tre Tucker,player_reception_yds,player_reception_yds,38.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Xavier Restrepo,player_reception_yds,player_reception_yds,50.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Xavier Restrepo,player_reception_yds,player_reception_yds,50.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Brock Bowers,player_reception_yds,player_reception_yds,81.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Brock Bowers,player_reception_yds,player_reception_yds,81.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jack Bech,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jack Bech,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Gunnar Helm,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Gunnar Helm,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Elic Ayomanor,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Elic Ayomanor,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_reception_yds,player_reception_yds,36.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_reception_yds,player_reception_yds,36.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Calvin Ridley,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Calvin Ridley,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ian Thomas,player_receptions,player_receptions,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ian Thomas,player_receptions,player_receptions,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Daniel Bellinger,player_receptions,player_receptions,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Daniel Bellinger,player_receptions,player_receptions,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jalen Nailor,player_receptions,player_receptions,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jalen Nailor,player_receptions,player_receptions,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tre Tucker,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tre Tucker,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Xavier Restrepo,player_receptions,player_receptions,5.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Xavier Restrepo,player_receptions,player_receptions,5.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Brock Bowers,player_receptions,player_receptions,6.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Brock Bowers,player_receptions,player_receptions,6.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jack Bech,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jack Bech,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Gunnar Helm,player_receptions,player_receptions,4.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Gunnar Helm,player_receptions,player_receptions,4.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Elic Ayomanor,player_receptions,player_receptions,4.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Elic Ayomanor,player_receptions,player_receptions,4.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_receptions,player_receptions,4.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_receptions,player_receptions,4.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Calvin Ridley,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Calvin Ridley,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Daniel Bellinger,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Daniel Bellinger,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jalen Nailor,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jalen Nailor,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tre Tucker,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tre Tucker,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Xavier Restrepo,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Xavier Restrepo,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Brock Bowers,player_reception_longest,player_reception_longest,25.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Brock Bowers,player_reception_longest,player_reception_longest,25.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jack Bech,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Jack Bech,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Gunnar Helm,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Gunnar Helm,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Elic Ayomanor,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Elic Ayomanor,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_rush_longest,player_rush_longest,17.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Tony Pollard,player_rush_longest,player_rush_longest,17.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_rush_longest,player_rush_longest,12.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Ashton Jeanty,player_rush_longest,player_rush_longest,12.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:15:56+00:00
-Patrick Mahomes,player_pass_yds,player_pass_yds,248.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Patrick Mahomes,player_pass_yds,player_pass_yds,248.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brock Purdy,player_pass_yds,player_pass_yds,255.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brock Purdy,player_pass_yds,player_pass_yds,255.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brock Purdy,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brock Purdy,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_rush_yds,player_rush_yds,58.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_rush_yds,player_rush_yds,58.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Patrick Mahomes,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Patrick Mahomes,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brock Purdy,player_rush_yds,player_rush_yds,16.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brock Purdy,player_rush_yds,player_rush_yds,16.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_rush_yds,player_rush_yds,78.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_rush_yds,player_rush_yds,78.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kaelon Black,player_rush_yds,player_rush_yds,27.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kaelon Black,player_rush_yds,player_rush_yds,27.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_rush_yds,player_rush_yds,8.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_rush_yds,player_rush_yds,8.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Keenan Allen,player_reception_yds,player_reception_yds,44.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Keenan Allen,player_reception_yds,player_reception_yds,44.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Travis Kelce,player_reception_yds,player_reception_yds,59.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Travis Kelce,player_reception_yds,player_reception_yds,59.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kyle Juszczyk,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kyle Juszczyk,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brandin Cooks,player_reception_yds,player_reception_yds,2.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brandin Cooks,player_reception_yds,player_reception_yds,2.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-George Kittle,player_reception_yds,player_reception_yds,67.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-George Kittle,player_reception_yds,player_reception_yds,67.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Demarcus Robinson,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Demarcus Robinson,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_reception_yds,player_reception_yds,43.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_reception_yds,player_reception_yds,43.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Noah Gray,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Noah Gray,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Rashee Rice,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Rashee Rice,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Jordan Watkins,player_reception_yds,player_reception_yds,31.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Jordan Watkins,player_reception_yds,player_reception_yds,31.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Xavier Worthy,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Xavier Worthy,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Josh Downs,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Josh Downs,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Cyrus Allen,player_reception_yds,player_reception_yds,18.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Cyrus Allen,player_reception_yds,player_reception_yds,18.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Keenan Allen,player_receptions,player_receptions,4.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Keenan Allen,player_receptions,player_receptions,4.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Travis Kelce,player_receptions,player_receptions,5.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Travis Kelce,player_receptions,player_receptions,5.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kyle Juszczyk,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kyle Juszczyk,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brandin Cooks,player_receptions,player_receptions,0.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Brandin Cooks,player_receptions,player_receptions,0.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-George Kittle,player_receptions,player_receptions,5.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-George Kittle,player_receptions,player_receptions,5.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Demarcus Robinson,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Demarcus Robinson,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_receptions,player_receptions,4.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_receptions,player_receptions,4.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Noah Gray,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Noah Gray,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Rashee Rice,player_receptions,player_receptions,3.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Rashee Rice,player_receptions,player_receptions,3.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Jordan Watkins,player_receptions,player_receptions,2.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Jordan Watkins,player_receptions,player_receptions,2.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_receptions,player_receptions,2.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_receptions,player_receptions,2.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Xavier Worthy,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Xavier Worthy,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Josh Downs,player_receptions,player_receptions,3.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Josh Downs,player_receptions,player_receptions,3.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Cyrus Allen,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Cyrus Allen,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Keenan Allen,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Keenan Allen,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Travis Kelce,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Travis Kelce,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-George Kittle,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-George Kittle,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Demarcus Robinson,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Demarcus Robinson,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Noah Gray,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Noah Gray,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Rashee Rice,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Rashee Rice,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Jordan Watkins,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Jordan Watkins,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Xavier Worthy,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Xavier Worthy,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Josh Downs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Josh Downs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Cyrus Allen,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Cyrus Allen,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_rush_longest,player_rush_longest,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Christian McCaffrey,player_rush_longest,player_rush_longest,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_rush_longest,player_rush_longest,14.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kenneth Walker III,player_rush_longest,player_rush_longest,14.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kaelon Black,player_rush_longest,player_rush_longest,10.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Kaelon Black,player_rush_longest,player_rush_longest,10.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_rush_longest,player_rush_longest,5.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Emmett Johnson,player_rush_longest,player_rush_longest,5.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:15:57+00:00
-Dak Prescott,player_pass_yds,player_pass_yds,268.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Dak Prescott,player_pass_yds,player_pass_yds,268.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Trevor Lawrence,player_pass_yds,player_pass_yds,258.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Trevor Lawrence,player_pass_yds,player_pass_yds,258.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Dak Prescott,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Dak Prescott,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Dak Prescott,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Dak Prescott,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-J.K. Dobbins,player_rush_yds,player_rush_yds,32.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-J.K. Dobbins,player_rush_yds,player_rush_yds,32.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Trevor Lawrence,player_rush_yds,player_rush_yds,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Trevor Lawrence,player_rush_yds,player_rush_yds,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_rush_yds,player_rush_yds,54.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_rush_yds,player_rush_yds,54.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Chris Rodriguez Jr.,player_rush_yds,player_rush_yds,9.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Chris Rodriguez Jr.,player_rush_yds,player_rush_yds,9.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_rush_yds,player_rush_yds,67.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_rush_yds,player_rush_yds,67.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-KaVontae Turpin,player_reception_yds,player_reception_yds,6.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-KaVontae Turpin,player_reception_yds,player_reception_yds,6.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Jakobi Meyers,player_reception_yds,player_reception_yds,48.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Jakobi Meyers,player_reception_yds,player_reception_yds,48.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-CeeDee Lamb,player_reception_yds,player_reception_yds,92.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-CeeDee Lamb,player_reception_yds,player_reception_yds,92.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brevyn Spann-Ford,player_reception_yds,player_reception_yds,16.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brevyn Spann-Ford,player_reception_yds,player_reception_yds,16.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_reception_yds,player_reception_yds,12.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_reception_yds,player_reception_yds,12.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-George Pickens,player_reception_yds,player_reception_yds,74.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-George Pickens,player_reception_yds,player_reception_yds,74.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brenton Strange,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brenton Strange,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Parker Washington,player_reception_yds,player_reception_yds,79.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Parker Washington,player_reception_yds,player_reception_yds,79.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brian Thomas Jr.,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brian Thomas Jr.,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Nate Boerkircher,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Nate Boerkircher,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Josh Cameron,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Josh Cameron,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Ryan Flournoy,player_reception_yds,player_reception_yds,30.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Ryan Flournoy,player_reception_yds,player_reception_yds,30.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-KaVontae Turpin,player_receptions,player_receptions,0.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-KaVontae Turpin,player_receptions,player_receptions,0.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Jakobi Meyers,player_receptions,player_receptions,3.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Jakobi Meyers,player_receptions,player_receptions,3.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-CeeDee Lamb,player_receptions,player_receptions,7.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-CeeDee Lamb,player_receptions,player_receptions,7.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brevyn Spann-Ford,player_receptions,player_receptions,2.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brevyn Spann-Ford,player_receptions,player_receptions,2.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_receptions,player_receptions,2.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_receptions,player_receptions,2.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-George Pickens,player_receptions,player_receptions,5.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-George Pickens,player_receptions,player_receptions,5.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brenton Strange,player_receptions,player_receptions,2.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brenton Strange,player_receptions,player_receptions,2.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Parker Washington,player_receptions,player_receptions,5.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Parker Washington,player_receptions,player_receptions,5.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brian Thomas Jr.,player_receptions,player_receptions,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brian Thomas Jr.,player_receptions,player_receptions,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Nate Boerkircher,player_receptions,player_receptions,0.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Nate Boerkircher,player_receptions,player_receptions,0.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Josh Cameron,player_receptions,player_receptions,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Josh Cameron,player_receptions,player_receptions,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_receptions,player_receptions,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_receptions,player_receptions,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Ryan Flournoy,player_receptions,player_receptions,3.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Ryan Flournoy,player_receptions,player_receptions,3.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Jakobi Meyers,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Jakobi Meyers,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-CeeDee Lamb,player_reception_longest,player_reception_longest,28.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-CeeDee Lamb,player_reception_longest,player_reception_longest,28.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brevyn Spann-Ford,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brevyn Spann-Ford,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-George Pickens,player_reception_longest,player_reception_longest,26.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-George Pickens,player_reception_longest,player_reception_longest,26.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brenton Strange,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brenton Strange,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Parker Washington,player_reception_longest,player_reception_longest,29.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Parker Washington,player_reception_longest,player_reception_longest,29.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brian Thomas Jr.,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Brian Thomas Jr.,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Nate Boerkircher,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Nate Boerkircher,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Josh Cameron,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Josh Cameron,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Ryan Flournoy,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Ryan Flournoy,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Javonte Williams,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_rush_longest,player_rush_longest,15.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Bhayshul Tuten,player_rush_longest,player_rush_longest,15.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:15:58+00:00
-Jared Goff,player_pass_yds,player_pass_yds,255.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jared Goff,player_pass_yds,player_pass_yds,255.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-J.J. McCarthy,player_pass_yds,player_pass_yds,224.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-J.J. McCarthy,player_pass_yds,player_pass_yds,224.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jared Goff,player_pass_tds,player_pass_tds,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jared Goff,player_pass_tds,player_pass_tds,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jared Goff,player_rush_yds,player_rush_yds,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jared Goff,player_rush_yds,player_rush_yds,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,23.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,23.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_rush_yds,player_rush_yds,106.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_rush_yds,player_rush_yds,106.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Isaiah Likely,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Isaiah Likely,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Amon-Ra St. Brown,player_reception_yds,player_reception_yds,70.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Amon-Ra St. Brown,player_reception_yds,player_reception_yds,70.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_reception_yds,player_reception_yds,36.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_reception_yds,player_reception_yds,36.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malik Nabers,player_reception_yds,player_reception_yds,69.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malik Nabers,player_reception_yds,player_reception_yds,69.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malachi Fields,player_reception_yds,player_reception_yds,38.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malachi Fields,player_reception_yds,player_reception_yds,38.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Isaiah Likely,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Isaiah Likely,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malik Nabers,player_receptions,player_receptions,5.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malik Nabers,player_receptions,player_receptions,5.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malachi Fields,player_receptions,player_receptions,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malachi Fields,player_receptions,player_receptions,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malik Nabers,player_reception_longest,player_reception_longest,24.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malik Nabers,player_reception_longest,player_reception_longest,24.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malachi Fields,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Malachi Fields,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
-Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:15:58+00:00
+Cam Ward,player_pass_yds,player_pass_yds,241.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Cam Ward,player_pass_yds,player_pass_yds,241.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Fernando Mendoza,player_pass_yds,player_pass_yds,231.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Fernando Mendoza,player_pass_yds,player_pass_yds,231.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Cam Ward,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Cam Ward,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Fernando Mendoza,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Fernando Mendoza,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_rush_yds,player_rush_yds,95.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_rush_yds,player_rush_yds,95.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Mike Washington Jr.,player_rush_yds,player_rush_yds,37.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Mike Washington Jr.,player_rush_yds,player_rush_yds,37.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Cam Ward,player_rush_yds,player_rush_yds,14.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Cam Ward,player_rush_yds,player_rush_yds,14.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Fernando Mendoza,player_rush_yds,player_rush_yds,20.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Fernando Mendoza,player_rush_yds,player_rush_yds,20.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_rush_yds,player_rush_yds,47.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_rush_yds,player_rush_yds,47.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_reception_yds,player_reception_yds,16.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_reception_yds,player_reception_yds,16.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Calvin Ridley,player_reception_yds,player_reception_yds,28.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Calvin Ridley,player_reception_yds,player_reception_yds,28.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ian Thomas,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ian Thomas,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Daniel Bellinger,player_reception_yds,player_reception_yds,10.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Daniel Bellinger,player_reception_yds,player_reception_yds,10.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jalen Nailor,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jalen Nailor,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tre Tucker,player_reception_yds,player_reception_yds,39.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tre Tucker,player_reception_yds,player_reception_yds,39.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Xavier Restrepo,player_reception_yds,player_reception_yds,50.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Xavier Restrepo,player_reception_yds,player_reception_yds,50.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Brock Bowers,player_reception_yds,player_reception_yds,81.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Brock Bowers,player_reception_yds,player_reception_yds,81.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jack Bech,player_reception_yds,player_reception_yds,22.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jack Bech,player_reception_yds,player_reception_yds,22.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Gunnar Helm,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Gunnar Helm,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Elic Ayomanor,player_reception_yds,player_reception_yds,56.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Elic Ayomanor,player_reception_yds,player_reception_yds,56.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_reception_yds,player_reception_yds,36.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_reception_yds,player_reception_yds,36.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Calvin Ridley,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Calvin Ridley,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ian Thomas,player_receptions,player_receptions,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ian Thomas,player_receptions,player_receptions,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Daniel Bellinger,player_receptions,player_receptions,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Daniel Bellinger,player_receptions,player_receptions,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jalen Nailor,player_receptions,player_receptions,1.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jalen Nailor,player_receptions,player_receptions,1.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tre Tucker,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tre Tucker,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Xavier Restrepo,player_receptions,player_receptions,5.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Xavier Restrepo,player_receptions,player_receptions,5.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Brock Bowers,player_receptions,player_receptions,6.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Brock Bowers,player_receptions,player_receptions,6.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jack Bech,player_receptions,player_receptions,2.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jack Bech,player_receptions,player_receptions,2.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Gunnar Helm,player_receptions,player_receptions,4.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Gunnar Helm,player_receptions,player_receptions,4.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Elic Ayomanor,player_receptions,player_receptions,4.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Elic Ayomanor,player_receptions,player_receptions,4.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_receptions,player_receptions,4.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_receptions,player_receptions,4.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Calvin Ridley,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Calvin Ridley,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Daniel Bellinger,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Daniel Bellinger,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jalen Nailor,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jalen Nailor,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tre Tucker,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tre Tucker,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Xavier Restrepo,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Xavier Restrepo,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Brock Bowers,player_reception_longest,player_reception_longest,24.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Brock Bowers,player_reception_longest,player_reception_longest,24.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jack Bech,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Jack Bech,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Gunnar Helm,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Gunnar Helm,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Elic Ayomanor,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Elic Ayomanor,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_rush_longest,player_rush_longest,18.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Tony Pollard,player_rush_longest,player_rush_longest,18.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_rush_longest,player_rush_longest,13.5,Over,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Ashton Jeanty,player_rush_longest,player_rush_longest,13.5,Under,,,draftkings,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,2026-12-27T20:31:25+00:00
+Patrick Mahomes,player_pass_yds,player_pass_yds,245.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Patrick Mahomes,player_pass_yds,player_pass_yds,245.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brock Purdy,player_pass_yds,player_pass_yds,251.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brock Purdy,player_pass_yds,player_pass_yds,251.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brock Purdy,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brock Purdy,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_rush_yds,player_rush_yds,58.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_rush_yds,player_rush_yds,58.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Patrick Mahomes,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Patrick Mahomes,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brock Purdy,player_rush_yds,player_rush_yds,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brock Purdy,player_rush_yds,player_rush_yds,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_rush_yds,player_rush_yds,78.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_rush_yds,player_rush_yds,78.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kaelon Black,player_rush_yds,player_rush_yds,26.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kaelon Black,player_rush_yds,player_rush_yds,26.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_rush_yds,player_rush_yds,8.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_rush_yds,player_rush_yds,8.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Keenan Allen,player_reception_yds,player_reception_yds,43.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Keenan Allen,player_reception_yds,player_reception_yds,43.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Travis Kelce,player_reception_yds,player_reception_yds,59.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Travis Kelce,player_reception_yds,player_reception_yds,59.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kyle Juszczyk,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kyle Juszczyk,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brandin Cooks,player_reception_yds,player_reception_yds,3.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brandin Cooks,player_reception_yds,player_reception_yds,3.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+George Kittle,player_reception_yds,player_reception_yds,68.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+George Kittle,player_reception_yds,player_reception_yds,68.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Demarcus Robinson,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Demarcus Robinson,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_reception_yds,player_reception_yds,42.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_reception_yds,player_reception_yds,42.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Noah Gray,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Noah Gray,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Rashee Rice,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Rashee Rice,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Jordan Watkins,player_reception_yds,player_reception_yds,30.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Jordan Watkins,player_reception_yds,player_reception_yds,30.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_reception_yds,player_reception_yds,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Xavier Worthy,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Xavier Worthy,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Josh Downs,player_reception_yds,player_reception_yds,36.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Josh Downs,player_reception_yds,player_reception_yds,36.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Cyrus Allen,player_reception_yds,player_reception_yds,18.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Cyrus Allen,player_reception_yds,player_reception_yds,18.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Keenan Allen,player_receptions,player_receptions,4.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Keenan Allen,player_receptions,player_receptions,4.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Travis Kelce,player_receptions,player_receptions,5.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Travis Kelce,player_receptions,player_receptions,5.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kyle Juszczyk,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kyle Juszczyk,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brandin Cooks,player_receptions,player_receptions,0.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Brandin Cooks,player_receptions,player_receptions,0.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+George Kittle,player_receptions,player_receptions,5.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+George Kittle,player_receptions,player_receptions,5.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Demarcus Robinson,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Demarcus Robinson,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_receptions,player_receptions,4.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_receptions,player_receptions,4.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Noah Gray,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Noah Gray,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Rashee Rice,player_receptions,player_receptions,3.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Rashee Rice,player_receptions,player_receptions,3.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Jordan Watkins,player_receptions,player_receptions,2.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Jordan Watkins,player_receptions,player_receptions,2.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_receptions,player_receptions,2.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_receptions,player_receptions,2.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Xavier Worthy,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Xavier Worthy,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Josh Downs,player_receptions,player_receptions,3.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Josh Downs,player_receptions,player_receptions,3.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Cyrus Allen,player_receptions,player_receptions,1.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Cyrus Allen,player_receptions,player_receptions,1.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Keenan Allen,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Keenan Allen,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Travis Kelce,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Travis Kelce,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+George Kittle,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+George Kittle,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Demarcus Robinson,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Demarcus Robinson,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Noah Gray,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Noah Gray,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Rashee Rice,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Rashee Rice,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Jordan Watkins,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Jordan Watkins,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Xavier Worthy,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Xavier Worthy,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Josh Downs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Josh Downs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Cyrus Allen,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Cyrus Allen,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_rush_longest,player_rush_longest,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Christian McCaffrey,player_rush_longest,player_rush_longest,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_rush_longest,player_rush_longest,13.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kenneth Walker III,player_rush_longest,player_rush_longest,13.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kaelon Black,player_rush_longest,player_rush_longest,10.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Kaelon Black,player_rush_longest,player_rush_longest,10.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_rush_longest,player_rush_longest,5.5,Over,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Emmett Johnson,player_rush_longest,player_rush_longest,5.5,Under,,,draftkings,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,2026-12-27T20:31:26+00:00
+Dak Prescott,player_pass_yds,player_pass_yds,268.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Dak Prescott,player_pass_yds,player_pass_yds,268.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Trevor Lawrence,player_pass_yds,player_pass_yds,258.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Trevor Lawrence,player_pass_yds,player_pass_yds,258.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Dak Prescott,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Dak Prescott,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Dak Prescott,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Dak Prescott,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+J.K. Dobbins,player_rush_yds,player_rush_yds,32.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+J.K. Dobbins,player_rush_yds,player_rush_yds,32.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Trevor Lawrence,player_rush_yds,player_rush_yds,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Trevor Lawrence,player_rush_yds,player_rush_yds,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_rush_yds,player_rush_yds,54.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_rush_yds,player_rush_yds,54.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Chris Rodriguez Jr.,player_rush_yds,player_rush_yds,9.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Chris Rodriguez Jr.,player_rush_yds,player_rush_yds,9.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_rush_yds,player_rush_yds,67.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_rush_yds,player_rush_yds,67.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+KaVontae Turpin,player_reception_yds,player_reception_yds,6.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+KaVontae Turpin,player_reception_yds,player_reception_yds,6.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Jakobi Meyers,player_reception_yds,player_reception_yds,48.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Jakobi Meyers,player_reception_yds,player_reception_yds,48.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+CeeDee Lamb,player_reception_yds,player_reception_yds,92.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+CeeDee Lamb,player_reception_yds,player_reception_yds,92.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brevyn Spann-Ford,player_reception_yds,player_reception_yds,16.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brevyn Spann-Ford,player_reception_yds,player_reception_yds,16.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_reception_yds,player_reception_yds,12.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_reception_yds,player_reception_yds,12.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+George Pickens,player_reception_yds,player_reception_yds,74.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+George Pickens,player_reception_yds,player_reception_yds,74.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brenton Strange,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brenton Strange,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Parker Washington,player_reception_yds,player_reception_yds,79.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Parker Washington,player_reception_yds,player_reception_yds,79.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brian Thomas Jr.,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brian Thomas Jr.,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Nate Boerkircher,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Nate Boerkircher,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Josh Cameron,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Josh Cameron,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_reception_yds,player_reception_yds,14.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_reception_yds,player_reception_yds,14.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Ryan Flournoy,player_reception_yds,player_reception_yds,30.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Ryan Flournoy,player_reception_yds,player_reception_yds,30.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+KaVontae Turpin,player_receptions,player_receptions,0.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+KaVontae Turpin,player_receptions,player_receptions,0.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Jakobi Meyers,player_receptions,player_receptions,3.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Jakobi Meyers,player_receptions,player_receptions,3.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+CeeDee Lamb,player_receptions,player_receptions,7.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+CeeDee Lamb,player_receptions,player_receptions,7.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brevyn Spann-Ford,player_receptions,player_receptions,2.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brevyn Spann-Ford,player_receptions,player_receptions,2.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_receptions,player_receptions,2.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_receptions,player_receptions,2.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+George Pickens,player_receptions,player_receptions,5.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+George Pickens,player_receptions,player_receptions,5.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brenton Strange,player_receptions,player_receptions,2.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brenton Strange,player_receptions,player_receptions,2.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Parker Washington,player_receptions,player_receptions,5.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Parker Washington,player_receptions,player_receptions,5.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brian Thomas Jr.,player_receptions,player_receptions,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brian Thomas Jr.,player_receptions,player_receptions,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Nate Boerkircher,player_receptions,player_receptions,0.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Nate Boerkircher,player_receptions,player_receptions,0.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Josh Cameron,player_receptions,player_receptions,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Josh Cameron,player_receptions,player_receptions,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_receptions,player_receptions,1.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_receptions,player_receptions,1.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Ryan Flournoy,player_receptions,player_receptions,3.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Ryan Flournoy,player_receptions,player_receptions,3.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Jakobi Meyers,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Jakobi Meyers,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+CeeDee Lamb,player_reception_longest,player_reception_longest,28.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+CeeDee Lamb,player_reception_longest,player_reception_longest,28.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brevyn Spann-Ford,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brevyn Spann-Ford,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+George Pickens,player_reception_longest,player_reception_longest,26.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+George Pickens,player_reception_longest,player_reception_longest,26.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brenton Strange,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brenton Strange,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Parker Washington,player_reception_longest,player_reception_longest,29.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Parker Washington,player_reception_longest,player_reception_longest,29.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brian Thomas Jr.,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Brian Thomas Jr.,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Nate Boerkircher,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Nate Boerkircher,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Josh Cameron,player_reception_longest,player_reception_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Josh Cameron,player_reception_longest,player_reception_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_reception_longest,player_reception_longest,9.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_reception_longest,player_reception_longest,9.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Ryan Flournoy,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Ryan Flournoy,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Javonte Williams,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_rush_longest,player_rush_longest,15.5,Over,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Bhayshul Tuten,player_rush_longest,player_rush_longest,15.5,Under,,,draftkings,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,2026-12-27T20:31:27+00:00
+Jared Goff,player_pass_yds,player_pass_yds,255.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jared Goff,player_pass_yds,player_pass_yds,255.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+J.J. McCarthy,player_pass_yds,player_pass_yds,224.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+J.J. McCarthy,player_pass_yds,player_pass_yds,224.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jared Goff,player_pass_tds,player_pass_tds,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jared Goff,player_pass_tds,player_pass_tds,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+J.J. McCarthy,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jared Goff,player_rush_yds,player_rush_yds,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jared Goff,player_rush_yds,player_rush_yds,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,23.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Tyrone Tracy Jr.,player_rush_yds,player_rush_yds,23.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_rush_yds,player_rush_yds,106.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_rush_yds,player_rush_yds,106.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+J.J. McCarthy,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_rush_yds,player_rush_yds,48.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Tyrone Tracy Jr.,player_reception_yds,player_reception_yds,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Isaiah Likely,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Isaiah Likely,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Amon-Ra St. Brown,player_reception_yds,player_reception_yds,70.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Amon-Ra St. Brown,player_reception_yds,player_reception_yds,70.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_reception_yds,player_reception_yds,36.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_reception_yds,player_reception_yds,36.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malik Nabers,player_reception_yds,player_reception_yds,69.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malik Nabers,player_reception_yds,player_reception_yds,69.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malachi Fields,player_reception_yds,player_reception_yds,38.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malachi Fields,player_reception_yds,player_reception_yds,38.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Tyrone Tracy Jr.,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Isaiah Likely,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Isaiah Likely,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Amon-Ra St. Brown,player_receptions,player_receptions,6.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_receptions,player_receptions,4.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_receptions,player_receptions,4.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malik Nabers,player_receptions,player_receptions,5.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malik Nabers,player_receptions,player_receptions,5.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malachi Fields,player_receptions,player_receptions,2.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malachi Fields,player_receptions,player_receptions,2.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_receptions,player_receptions,1.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_receptions,player_receptions,1.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Isaiah Likely,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Amon-Ra St. Brown,player_reception_longest,player_reception_longest,23.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Jahmyr Gibbs,player_reception_longest,player_reception_longest,15.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malik Nabers,player_reception_longest,player_reception_longest,24.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malik Nabers,player_reception_longest,player_reception_longest,24.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malachi Fields,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Malachi Fields,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Over,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
+Cam Skattebo,player_reception_longest,player_reception_longest,7.5,Under,,,draftkings,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,2026-12-27T20:31:28+00:00
