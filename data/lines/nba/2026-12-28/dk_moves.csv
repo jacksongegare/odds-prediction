@@ -1,0 +1,7 @@
+game,start_time,game_id,pid,player,stat,line_48h,line_24h,line_6h,open_line,first_line,line,ref_p_over,p_over,d_line,d_p_over,path,first_at,at,pulls,move_favors,big
+New Orleans Pelicans @ Toronto Raptors,2026-12-29T00:30:00Z,401910207,4395625,RJ Barrett,fg3m,,,,1.5,1.5,1.5,0.56,0.56,0.0,0.0,open 1.5 > manual 12-27 23:15 1.5,2026-12-28T05:15:48+00:00,2026-12-28T05:15:48+00:00,1,,False
+New Orleans Pelicans @ Toronto Raptors,2026-12-29T00:30:00Z,401910207,4395724,Immanuel Quickley,fg3m,,,,2.5,2.5,2.5,0.548,0.541,0.0,-0.007,open 2.5 > manual 12-27 23:15 2.5,2026-12-28T05:15:48+00:00,2026-12-28T05:15:48+00:00,1,under,False
+New Orleans Pelicans @ Toronto Raptors,2026-12-29T00:30:00Z,401910207,4432241,Jamal Shead,fg3m,,,,0.5,0.5,0.5,0.599,0.598,0.0,-0.002,open 0.5 > manual 12-27 23:15 0.5,2026-12-28T05:15:48+00:00,2026-12-28T05:15:48+00:00,1,under,False
+New Orleans Pelicans @ Toronto Raptors,2026-12-29T00:30:00Z,401910207,4684272,Ja'Kobe Walter,fg3m,,,,2.5,2.5,2.5,0.489,0.489,0.0,0.0,open 2.5 > manual 12-27 23:15 2.5,2026-12-28T05:15:48+00:00,2026-12-28T05:15:48+00:00,1,,False
+New Orleans Pelicans @ Toronto Raptors,2026-12-29T00:30:00Z,401910207,5093267,Collin Murray-Boyles,fg3m,,,,0.5,0.5,0.5,0.522,0.522,0.0,0.0,open 0.5 > manual 12-27 23:15 0.5,2026-12-28T05:15:48+00:00,2026-12-28T05:15:48+00:00,1,,False
+New Orleans Pelicans @ Toronto Raptors,2026-12-29T00:30:00Z,401910207,5149115,Allen Graves,fg3m,,,,0.5,0.5,0.5,0.644,0.644,0.0,0.0,open 0.5 > manual 12-27 23:15 0.5,2026-12-28T05:15:48+00:00,2026-12-28T05:15:48+00:00,1,,False
