@@ -14434,3 +14434,106 @@ pid,stat,line,over,under,line_open,over_open,under_open,updated,game_id,book,pul
 4567048,rush_long,15.5,,,15.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:01:16+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:01
 4685382,rush_long,12.5,,,12.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:01:16+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:01
 4832955,rush_long,8.5,,,8.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:01:16+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:01
+4360310,pass_yds,233.5,,,231.5,,,2026-12-30T17:08Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4426348,pass_yds,204.5,,,201.5,,,2026-12-30T19:03Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360310,pass_cmp,18.5,,,19.5,,,2026-12-30T01:23Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4426348,pass_cmp,19.5,,,19.5,,,2026-12-29T19:54Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360310,pass_tds,1.5,,,1.5,,,2026-12-29T01:15Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4426348,pass_tds,0.5,,,1.5,,,2026-12-30T01:10Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4241985,carries,9.5,,,8.5,,,2026-12-30T01:03Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4575131,carries,14.5,,,14.5,,,2026-12-29T02:11Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4882093,carries,14.5,,,15.5,,,2026-12-29T01:32Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+3068267,rush_yds,14.5,,,14.5,,,2026-12-29T18:49Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4241985,rush_yds,34.5,,,33.5,,,2026-12-30T01:01Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360310,rush_yds,12.5,,,12.5,,,2026-12-30T01:28Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4426348,rush_yds,28.5,,,27.5,,,2026-12-30T01:28Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4575131,rush_yds,51.5,,,54.5,,,2026-12-30T19:03Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4882093,rush_yds,48.5,,,51.5,,,2026-12-29T18:53Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+2976212,rec_yds,42.5,,,44.5,,,2026-12-30T01:00Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+3916433,rec_yds,46.5,,,46.5,,,2026-12-30T12:49Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360635,rec_yds,29.5,,,31.5,,,2026-12-30T01:13Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4430539,rec_yds,34.5,,,33.5,,,2026-12-30T01:01Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4432620,rec_yds,73.5,,,71.5,,,2026-12-29T20:19Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+5081432,rec_yds,48.5,,,46.5,,,2026-12-30T01:10Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+2976212,receptions,4.5,,,4.5,,,2026-12-29T02:18Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+3916433,receptions,4.5,,,4.5,,,2026-12-30T19:03Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360635,receptions,3.5,,,3.5,,,2026-12-29T02:18Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4430539,receptions,3.5,,,3.5,,,2026-12-29T01:39Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4432620,receptions,4.5,,,4.5,,,2026-12-29T01:39Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+5081432,receptions,4.5,,,4.5,,,2026-12-29T02:18Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360310,pass_att,30.5,,,30.5,,,2026-12-29T01:24Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4426348,pass_att,30.5,,,30.5,,,2026-12-29T01:21Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+2976212,rec_long,17.5,,,17.5,,,2026-12-30T01:23Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+3916433,rec_long,19.5,,,19.5,,,2026-12-29T03:36Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360635,rec_long,14.5,,,15.5,,,2026-12-30T01:10Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4430539,rec_long,16.5,,,16.5,,,2026-12-29T14:51Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4432620,rec_long,27.5,,,25.5,,,2026-12-30T01:07Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+5081432,rec_long,19.5,,,19.5,,,2026-12-29T03:36Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4241985,rush_long,11.5,,,11.5,,,2026-12-29T03:36Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4360310,rush_long,8.5,,,8.5,,,2026-12-29T18:54Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4426348,rush_long,12.5,,,12.5,,,2026-12-29T03:36Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4575131,rush_long,12.5,,,13.5,,,2026-12-30T17:08Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+4882093,rush_long,12.5,,,13.5,,,2026-12-30T01:00Z,401873160,draftkings,2026-12-30T16:16:09+00:00,2027-01-02,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,manual 12-30 10:16
+3139477,pass_yds,239.5,,,242.5,,,2026-12-29T20:20Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4038941,pass_yds,217.5,,,215.5,,,2026-12-30T19:06Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3139477,pass_cmp,20.5,,,20.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4038941,pass_cmp,20.5,,,20.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3139477,pass_tds,1.5,,,1.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4038941,pass_tds,1.5,,,1.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4038941,carries,4.5,,,4.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4567048,carries,19.5,,,19.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4685382,carries,15.5,,,14.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4832955,carries,4.5,,,4.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3139477,rush_yds,9.5,,,9.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4038941,rush_yds,24.5,,,24.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4567048,rush_yds,82.5,,,84.5,,,2026-12-29T22:03Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4685382,rush_yds,59.5,,,57.5,,,2026-12-30T19:06Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4832955,rush_yds,16.5,,,14.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+15847,rec_yds,56.5,,,55.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3123076,rec_yds,23.5,,,24.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4240472,rec_yds,14.5,,,13.5,,,2026-12-28T19:03Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4241263,rec_yds,20.5,,,21.5,,,2026-12-30T19:06Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4428331,rec_yds,41.5,,,43.5,,,2026-12-29T20:21Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4429025,rec_yds,44.5,,,45.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4567048,rec_yds,15.5,,,16.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4612826,rec_yds,56.5,,,53.5,,,2026-12-30T19:08Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4683062,rec_yds,9.5,,,9.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4685382,rec_yds,8.5,,,8.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4688813,rec_yds,37.5,,,38.5,,,2026-12-30T18:15Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4832955,rec_yds,10.5,,,10.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4912218,rec_yds,14.5,,,13.5,,,2026-12-30T19:06Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+15847,receptions,4.5,,,4.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3123076,receptions,2.5,,,3.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4240472,receptions,1.5,,,1.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4241263,receptions,2.5,,,2.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4428331,receptions,4.5,,,4.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4429025,receptions,3.5,,,3.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4567048,receptions,2.5,,,2.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4612826,receptions,4.5,,,4.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4683062,receptions,1.5,,,1.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4685382,receptions,1.5,,,1.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4688813,receptions,3.5,,,3.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4832955,receptions,1.5,,,1.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4912218,receptions,1.5,,,1.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3139477,pass_att,32.5,,,32.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4038941,pass_att,33.5,,,33.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+15847,rec_long,21.5,,,22.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3123076,rec_long,12.5,,,12.5,,,2026-12-29T21:46Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4240472,rec_long,10.5,,,10.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4241263,rec_long,12.5,,,12.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4428331,rec_long,19.5,,,18.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4429025,rec_long,20.5,,,20.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4567048,rec_long,8.5,,,8.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4612826,rec_long,20.5,,,20.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4683062,rec_long,8.5,,,8.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4688813,rec_long,18.5,,,18.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4832955,rec_long,8.5,,,8.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4912218,rec_long,12.5,,,12.5,,,2026-12-30T11:09Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4567048,rush_rec_yds,102.5,,,105.5,,,2026-12-29T20:21Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4685382,rush_rec_yds,73.5,,,69.5,,,2026-12-30T18:15Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4832955,rush_rec_yds,31.5,,,29.5,,,2026-12-30T17:00Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+3139477,rush_long,7.5,,,7.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4038941,rush_long,11.5,,,11.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4567048,rush_long,15.5,,,15.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4685382,rush_long,12.5,,,12.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
+4832955,rush_long,8.5,,,8.5,,,2026-12-30T13:07Z,401873158,draftkings,2026-12-30T16:16:10+00:00,2027-01-02,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,manual 12-30 10:16
