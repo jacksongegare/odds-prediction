@@ -1,161 +1,161 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-Trevor Lawrence,player_pass_yds,player_pass_yds,232.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Trevor Lawrence,player_pass_yds,player_pass_yds,232.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_pass_yds,player_pass_yds,204.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_pass_yds,player_pass_yds,204.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Austin Ekeler,player_rush_yds,player_rush_yds,14.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Austin Ekeler,player_rush_yds,player_rush_yds,14.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-J.K. Dobbins,player_rush_yds,player_rush_yds,33.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-J.K. Dobbins,player_rush_yds,player_rush_yds,33.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Trevor Lawrence,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Trevor Lawrence,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_rush_yds,player_rush_yds,27.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_rush_yds,player_rush_yds,27.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jacory Croskey-Merritt,player_rush_yds,player_rush_yds,53.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jacory Croskey-Merritt,player_rush_yds,player_rush_yds,53.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Bhayshul Tuten,player_rush_yds,player_rush_yds,48.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Bhayshul Tuten,player_rush_yds,player_rush_yds,48.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Stefon Diggs,player_reception_yds,player_reception_yds,40.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Stefon Diggs,player_reception_yds,player_reception_yds,40.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jakobi Meyers,player_reception_yds,player_reception_yds,45.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jakobi Meyers,player_reception_yds,player_reception_yds,45.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Chig Okonkwo,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Chig Okonkwo,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Brenton Strange,player_reception_yds,player_reception_yds,34.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Brenton Strange,player_reception_yds,player_reception_yds,34.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Parker Washington,player_reception_yds,player_reception_yds,73.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Parker Washington,player_reception_yds,player_reception_yds,73.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Antonio Williams,player_reception_yds,player_reception_yds,49.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Antonio Williams,player_reception_yds,player_reception_yds,49.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Stefon Diggs,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Stefon Diggs,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jakobi Meyers,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jakobi Meyers,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Chig Okonkwo,player_receptions,player_receptions,3.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Chig Okonkwo,player_receptions,player_receptions,3.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Brenton Strange,player_receptions,player_receptions,3.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Brenton Strange,player_receptions,player_receptions,3.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Parker Washington,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Parker Washington,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Antonio Williams,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Antonio Williams,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Stefon Diggs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Stefon Diggs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jakobi Meyers,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jakobi Meyers,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Chig Okonkwo,player_reception_longest,player_reception_longest,14.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Chig Okonkwo,player_reception_longest,player_reception_longest,14.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Brenton Strange,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Brenton Strange,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Parker Washington,player_reception_longest,player_reception_longest,27.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Parker Washington,player_reception_longest,player_reception_longest,27.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Antonio Williams,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Antonio Williams,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Trevor Lawrence,player_rush_longest,player_rush_longest,9.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Trevor Lawrence,player_rush_longest,player_rush_longest,9.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_rush_longest,player_rush_longest,12.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jayden Daniels,player_rush_longest,player_rush_longest,12.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jacory Croskey-Merritt,player_rush_longest,player_rush_longest,13.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Jacory Croskey-Merritt,player_rush_longest,player_rush_longest,13.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Bhayshul Tuten,player_rush_longest,player_rush_longest,12.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Bhayshul Tuten,player_rush_longest,player_rush_longest,12.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:15:58+00:00
-Patrick Mahomes,player_pass_yds,player_pass_yds,240.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Patrick Mahomes,player_pass_yds,player_pass_yds,240.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Justin Herbert,player_pass_yds,player_pass_yds,216.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Justin Herbert,player_pass_yds,player_pass_yds,216.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Justin Herbert,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Justin Herbert,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Patrick Mahomes,player_rush_yds,player_rush_yds,9.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Patrick Mahomes,player_rush_yds,player_rush_yds,9.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Justin Herbert,player_rush_yds,player_rush_yds,24.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Justin Herbert,player_rush_yds,player_rush_yds,24.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_rush_yds,player_rush_yds,83.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_rush_yds,player_rush_yds,83.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Omarion Hampton,player_rush_yds,player_rush_yds,56.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Omarion Hampton,player_rush_yds,player_rush_yds,56.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_rush_yds,player_rush_yds,16.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_rush_yds,player_rush_yds,16.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Travis Kelce,player_reception_yds,player_reception_yds,56.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Travis Kelce,player_reception_yds,player_reception_yds,56.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-David Njoku,player_reception_yds,player_reception_yds,23.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-David Njoku,player_reception_yds,player_reception_yds,23.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Noah Gray,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Noah Gray,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Charlie Kolar,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Charlie Kolar,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Rashee Rice,player_reception_yds,player_reception_yds,42.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Rashee Rice,player_reception_yds,player_reception_yds,42.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Quentin Johnston,player_reception_yds,player_reception_yds,44.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Quentin Johnston,player_reception_yds,player_reception_yds,44.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Ladd McConkey,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Ladd McConkey,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Xavier Worthy,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Xavier Worthy,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Omarion Hampton,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Omarion Hampton,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Josh Downs,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Josh Downs,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_reception_yds,player_reception_yds,10.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_reception_yds,player_reception_yds,10.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Cyrus Allen,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Cyrus Allen,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Travis Kelce,player_receptions,player_receptions,4.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Travis Kelce,player_receptions,player_receptions,4.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-David Njoku,player_receptions,player_receptions,2.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-David Njoku,player_receptions,player_receptions,2.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Noah Gray,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Noah Gray,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Charlie Kolar,player_receptions,player_receptions,2.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Charlie Kolar,player_receptions,player_receptions,2.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Rashee Rice,player_receptions,player_receptions,4.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Rashee Rice,player_receptions,player_receptions,4.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Quentin Johnston,player_receptions,player_receptions,3.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Quentin Johnston,player_receptions,player_receptions,3.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_receptions,player_receptions,2.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_receptions,player_receptions,2.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Ladd McConkey,player_receptions,player_receptions,4.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Ladd McConkey,player_receptions,player_receptions,4.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Xavier Worthy,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Xavier Worthy,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Omarion Hampton,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Omarion Hampton,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Josh Downs,player_receptions,player_receptions,3.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Josh Downs,player_receptions,player_receptions,3.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Cyrus Allen,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Cyrus Allen,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Travis Kelce,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Travis Kelce,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-David Njoku,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-David Njoku,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Noah Gray,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Noah Gray,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Charlie Kolar,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Charlie Kolar,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Rashee Rice,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Rashee Rice,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Quentin Johnston,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Quentin Johnston,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Kenneth Walker III,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Ladd McConkey,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Ladd McConkey,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Xavier Worthy,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Xavier Worthy,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Josh Downs,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Josh Downs,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Emmett Johnson,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Cyrus Allen,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
-Cyrus Allen,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:15:58+00:00
+Trevor Lawrence,player_pass_yds,player_pass_yds,232.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Trevor Lawrence,player_pass_yds,player_pass_yds,232.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_pass_yds,player_pass_yds,204.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_pass_yds,player_pass_yds,204.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Trevor Lawrence,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_pass_tds,player_pass_tds,0.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_pass_tds,player_pass_tds,0.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Austin Ekeler,player_rush_yds,player_rush_yds,14.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Austin Ekeler,player_rush_yds,player_rush_yds,14.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+J.K. Dobbins,player_rush_yds,player_rush_yds,33.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+J.K. Dobbins,player_rush_yds,player_rush_yds,33.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Trevor Lawrence,player_rush_yds,player_rush_yds,13.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Trevor Lawrence,player_rush_yds,player_rush_yds,13.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_rush_yds,player_rush_yds,27.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_rush_yds,player_rush_yds,27.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jacory Croskey-Merritt,player_rush_yds,player_rush_yds,53.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jacory Croskey-Merritt,player_rush_yds,player_rush_yds,53.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Bhayshul Tuten,player_rush_yds,player_rush_yds,48.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Bhayshul Tuten,player_rush_yds,player_rush_yds,48.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Stefon Diggs,player_reception_yds,player_reception_yds,40.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Stefon Diggs,player_reception_yds,player_reception_yds,40.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jakobi Meyers,player_reception_yds,player_reception_yds,45.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jakobi Meyers,player_reception_yds,player_reception_yds,45.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Chig Okonkwo,player_reception_yds,player_reception_yds,29.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Chig Okonkwo,player_reception_yds,player_reception_yds,29.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Brenton Strange,player_reception_yds,player_reception_yds,34.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Brenton Strange,player_reception_yds,player_reception_yds,34.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Parker Washington,player_reception_yds,player_reception_yds,73.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Parker Washington,player_reception_yds,player_reception_yds,73.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Antonio Williams,player_reception_yds,player_reception_yds,49.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Antonio Williams,player_reception_yds,player_reception_yds,49.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Stefon Diggs,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Stefon Diggs,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jakobi Meyers,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jakobi Meyers,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Chig Okonkwo,player_receptions,player_receptions,3.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Chig Okonkwo,player_receptions,player_receptions,3.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Brenton Strange,player_receptions,player_receptions,3.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Brenton Strange,player_receptions,player_receptions,3.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Parker Washington,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Parker Washington,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Antonio Williams,player_receptions,player_receptions,4.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Antonio Williams,player_receptions,player_receptions,4.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Stefon Diggs,player_reception_longest,player_reception_longest,17.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Stefon Diggs,player_reception_longest,player_reception_longest,17.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jakobi Meyers,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jakobi Meyers,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Chig Okonkwo,player_reception_longest,player_reception_longest,14.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Chig Okonkwo,player_reception_longest,player_reception_longest,14.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Brenton Strange,player_reception_longest,player_reception_longest,16.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Brenton Strange,player_reception_longest,player_reception_longest,16.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Parker Washington,player_reception_longest,player_reception_longest,27.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Parker Washington,player_reception_longest,player_reception_longest,27.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Antonio Williams,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Antonio Williams,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+J.K. Dobbins,player_rush_longest,player_rush_longest,11.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Trevor Lawrence,player_rush_longest,player_rush_longest,9.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Trevor Lawrence,player_rush_longest,player_rush_longest,9.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_rush_longest,player_rush_longest,12.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jayden Daniels,player_rush_longest,player_rush_longest,12.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jacory Croskey-Merritt,player_rush_longest,player_rush_longest,13.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Jacory Croskey-Merritt,player_rush_longest,player_rush_longest,13.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Bhayshul Tuten,player_rush_longest,player_rush_longest,12.5,Over,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Bhayshul Tuten,player_rush_longest,player_rush_longest,12.5,Under,,,draftkings,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,2026-12-30T09:31:14+00:00
+Patrick Mahomes,player_pass_yds,player_pass_yds,240.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Patrick Mahomes,player_pass_yds,player_pass_yds,240.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Justin Herbert,player_pass_yds,player_pass_yds,216.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Justin Herbert,player_pass_yds,player_pass_yds,216.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Patrick Mahomes,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Justin Herbert,player_pass_tds,player_pass_tds,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Justin Herbert,player_pass_tds,player_pass_tds,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Patrick Mahomes,player_rush_yds,player_rush_yds,9.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Patrick Mahomes,player_rush_yds,player_rush_yds,9.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Justin Herbert,player_rush_yds,player_rush_yds,24.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Justin Herbert,player_rush_yds,player_rush_yds,24.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_rush_yds,player_rush_yds,83.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_rush_yds,player_rush_yds,83.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Omarion Hampton,player_rush_yds,player_rush_yds,56.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Omarion Hampton,player_rush_yds,player_rush_yds,56.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_rush_yds,player_rush_yds,16.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_rush_yds,player_rush_yds,16.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Travis Kelce,player_reception_yds,player_reception_yds,56.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Travis Kelce,player_reception_yds,player_reception_yds,56.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+David Njoku,player_reception_yds,player_reception_yds,23.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+David Njoku,player_reception_yds,player_reception_yds,23.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Noah Gray,player_reception_yds,player_reception_yds,13.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Noah Gray,player_reception_yds,player_reception_yds,13.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Charlie Kolar,player_reception_yds,player_reception_yds,20.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Charlie Kolar,player_reception_yds,player_reception_yds,20.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Rashee Rice,player_reception_yds,player_reception_yds,42.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Rashee Rice,player_reception_yds,player_reception_yds,42.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Quentin Johnston,player_reception_yds,player_reception_yds,44.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Quentin Johnston,player_reception_yds,player_reception_yds,44.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Ladd McConkey,player_reception_yds,player_reception_yds,55.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Ladd McConkey,player_reception_yds,player_reception_yds,55.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Xavier Worthy,player_reception_yds,player_reception_yds,9.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Xavier Worthy,player_reception_yds,player_reception_yds,9.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Omarion Hampton,player_reception_yds,player_reception_yds,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Omarion Hampton,player_reception_yds,player_reception_yds,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Josh Downs,player_reception_yds,player_reception_yds,37.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Josh Downs,player_reception_yds,player_reception_yds,37.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_reception_yds,player_reception_yds,10.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_reception_yds,player_reception_yds,10.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Cyrus Allen,player_reception_yds,player_reception_yds,15.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Cyrus Allen,player_reception_yds,player_reception_yds,15.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Travis Kelce,player_receptions,player_receptions,4.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Travis Kelce,player_receptions,player_receptions,4.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+David Njoku,player_receptions,player_receptions,2.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+David Njoku,player_receptions,player_receptions,2.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Noah Gray,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Noah Gray,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Charlie Kolar,player_receptions,player_receptions,2.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Charlie Kolar,player_receptions,player_receptions,2.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Rashee Rice,player_receptions,player_receptions,4.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Rashee Rice,player_receptions,player_receptions,4.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Quentin Johnston,player_receptions,player_receptions,3.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Quentin Johnston,player_receptions,player_receptions,3.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_receptions,player_receptions,2.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_receptions,player_receptions,2.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Ladd McConkey,player_receptions,player_receptions,4.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Ladd McConkey,player_receptions,player_receptions,4.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Xavier Worthy,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Xavier Worthy,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Omarion Hampton,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Omarion Hampton,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Josh Downs,player_receptions,player_receptions,3.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Josh Downs,player_receptions,player_receptions,3.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Cyrus Allen,player_receptions,player_receptions,1.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Cyrus Allen,player_receptions,player_receptions,1.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Travis Kelce,player_reception_longest,player_reception_longest,21.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Travis Kelce,player_reception_longest,player_reception_longest,21.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+David Njoku,player_reception_longest,player_reception_longest,13.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+David Njoku,player_reception_longest,player_reception_longest,13.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Noah Gray,player_reception_longest,player_reception_longest,10.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Noah Gray,player_reception_longest,player_reception_longest,10.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Charlie Kolar,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Charlie Kolar,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Rashee Rice,player_reception_longest,player_reception_longest,19.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Rashee Rice,player_reception_longest,player_reception_longest,19.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Quentin Johnston,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Quentin Johnston,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Kenneth Walker III,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Ladd McConkey,player_reception_longest,player_reception_longest,20.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Ladd McConkey,player_reception_longest,player_reception_longest,20.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Xavier Worthy,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Xavier Worthy,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Josh Downs,player_reception_longest,player_reception_longest,18.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Josh Downs,player_reception_longest,player_reception_longest,18.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_reception_longest,player_reception_longest,8.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Emmett Johnson,player_reception_longest,player_reception_longest,8.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Cyrus Allen,player_reception_longest,player_reception_longest,12.5,Over,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
+Cyrus Allen,player_reception_longest,player_reception_longest,12.5,Under,,,draftkings,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,2026-12-30T09:31:16+00:00
