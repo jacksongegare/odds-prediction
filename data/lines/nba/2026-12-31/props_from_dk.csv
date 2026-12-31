@@ -1,193 +1,271 @@
 player_name,stat_type,market,line_score,side,price,multiplier,bookmaker,game,start_time,pulled_at
-Tobias Harris,player_points,player_points,9.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_points,player_points,9.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points,player_points,11.5,Over,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points,player_points,11.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points,player_points,13.5,Over,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points,player_points,13.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_points,player_points,6.5,Over,-125.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_points,player_points,6.5,Under,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points,player_points,10.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points,player_points,10.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points,player_points,17.5,Over,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points,player_points,17.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points,player_points,9.5,Over,-103.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points,player_points,9.5,Under,-124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points,player_points,21.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points,player_points,21.5,Under,-120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points,player_points,9.5,Over,-103.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points,player_points,9.5,Under,-124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points,player_points,16.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points,player_points,16.5,Under,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points,player_points,19.5,Over,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points,player_points,19.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_points,player_points,7.5,Over,-132.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_points,player_points,7.5,Under,103.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_points,player_points,5.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_points,player_points,5.5,Under,-115.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points,player_points,28.5,Over,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points,player_points,28.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_assists,player_assists,4.5,Over,-128.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_assists,player_assists,4.5,Under,-103.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_assists,player_assists,2.5,Over,-133.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_assists,player_assists,2.5,Under,101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_assists,player_assists,2.5,Over,-139.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_assists,player_assists,2.5,Under,105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_assists,player_assists,2.5,Over,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_assists,player_assists,2.5,Under,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_assists,player_assists,1.5,Over,-183.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_assists,player_assists,1.5,Under,138.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_assists,player_assists,3.5,Over,127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_assists,player_assists,3.5,Under,-168.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_assists,player_assists,7.5,Over,-101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_assists,player_assists,7.5,Under,-130.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_assists,player_assists,5.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_assists,player_assists,5.5,Under,-118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_assists,player_assists,2.5,Over,-124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_assists,player_assists,2.5,Under,-106.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_assists,player_assists,2.5,Over,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_assists,player_assists,2.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_rebounds,player_rebounds,4.5,Over,-146.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_rebounds,player_rebounds,4.5,Under,111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_rebounds,player_rebounds,2.5,Over,-129.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_rebounds,player_rebounds,2.5,Under,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_rebounds,player_rebounds,3.5,Over,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_rebounds,player_rebounds,3.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_rebounds,player_rebounds,3.5,Over,113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_rebounds,player_rebounds,3.5,Under,-149.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_rebounds,player_rebounds,3.5,Over,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_rebounds,player_rebounds,3.5,Under,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_rebounds,player_rebounds,8.5,Over,-106.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_rebounds,player_rebounds,8.5,Under,-124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_rebounds,player_rebounds,9.5,Over,108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_rebounds,player_rebounds,9.5,Under,-142.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_rebounds,player_rebounds,4.5,Over,-132.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_rebounds,player_rebounds,4.5,Under,101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_rebounds,player_rebounds,4.5,Over,-156.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_rebounds,player_rebounds,4.5,Under,118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_rebounds,player_rebounds,4.5,Over,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_rebounds,player_rebounds,4.5,Under,-115.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_rebounds,player_rebounds,4.5,Over,-149.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_rebounds,player_rebounds,4.5,Under,113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_rebounds,player_rebounds,3.5,Over,127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_rebounds,player_rebounds,3.5,Under,-168.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_rebounds,player_rebounds,11.5,Over,101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_rebounds,player_rebounds,11.5,Under,-133.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_threes,player_threes,1.5,Over,173.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_threes,player_threes,1.5,Under,-231.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_threes,player_threes,2.5,Over,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_threes,player_threes,2.5,Under,-127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_threes,player_threes,1.5,Over,129.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_threes,player_threes,1.5,Under,-170.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_threes,player_threes,1.5,Over,-158.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_threes,player_threes,1.5,Under,120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_threes,player_threes,2.5,Over,111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_threes,player_threes,2.5,Under,-146.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_threes,player_threes,2.5,Over,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_threes,player_threes,2.5,Under,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_threes,player_threes,2.5,Over,132.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_threes,player_threes,2.5,Under,-174.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_threes,player_threes,1.5,Over,-158.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_threes,player_threes,1.5,Under,120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_threes,player_threes,1.5,Over,136.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_threes,player_threes,1.5,Under,-180.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_threes,player_threes,1.5,Over,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_threes,player_threes,1.5,Under,-129.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_threes,player_threes,1.5,Over,158.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_threes,player_threes,1.5,Under,-210.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_threes,player_threes,1.5,Over,-158.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_threes,player_threes,1.5,Under,119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_points_assists,player_points_assists,11.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_points_assists,player_points_assists,11.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points_assists,player_points_assists,16.5,Over,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points_assists,player_points_assists,16.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points_assists,player_points_assists,16.5,Over,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points_assists,player_points_assists,16.5,Under,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points_assists,player_points_assists,13.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points_assists,player_points_assists,13.5,Under,-120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points_assists,player_points_assists,20.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points_assists,player_points_assists,20.5,Under,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points_assists,player_points_assists,11.5,Over,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points_assists,player_points_assists,11.5,Under,-126.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points_assists,player_points_assists,24.5,Over,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points_assists,player_points_assists,24.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points_assists,player_points_assists,11.5,Over,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points_assists,player_points_assists,11.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points_assists,player_points_assists,24.5,Over,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points_assists,player_points_assists,24.5,Under,-126.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points_assists,player_points_assists,24.5,Over,-127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points_assists,player_points_assists,24.5,Under,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_points_assists,player_points_assists,10.5,Over,-125.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Christian Anderson,player_points_assists,player_points_assists,10.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points_assists,player_points_assists,31.5,Over,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points_assists,player_points_assists,31.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_points_rebounds,player_points_rebounds,14.5,Over,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_points_rebounds,player_points_rebounds,14.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points_rebounds,player_points_rebounds,14.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points_rebounds,player_points_rebounds,14.5,Under,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points_rebounds,player_points_rebounds,17.5,Over,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points_rebounds,player_points_rebounds,17.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_points_rebounds,player_points_rebounds,10.5,Over,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grant Williams,player_points_rebounds,player_points_rebounds,10.5,Under,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points_rebounds,player_points_rebounds,14.5,Over,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points_rebounds,player_points_rebounds,14.5,Under,-130.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points_rebounds,player_points_rebounds,26.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points_rebounds,player_points_rebounds,26.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points_rebounds,player_points_rebounds,18.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points_rebounds,player_points_rebounds,18.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points_rebounds,player_points_rebounds,26.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points_rebounds,player_points_rebounds,26.5,Under,-123.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points_rebounds,player_points_rebounds,14.5,Over,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points_rebounds,player_points_rebounds,14.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points_rebounds,player_points_rebounds,21.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points_rebounds,player_points_rebounds,21.5,Under,-120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points_rebounds,player_points_rebounds,24.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points_rebounds,player_points_rebounds,24.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_points_rebounds,player_points_rebounds,8.5,Over,-127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Carter Bryant,player_points_rebounds,player_points_rebounds,8.5,Under,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points_rebounds,player_points_rebounds,40.5,Over,-111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points_rebounds,player_points_rebounds,40.5,Under,-118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_rebounds_assists,player_rebounds_assists,6.5,Over,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_rebounds_assists,player_rebounds_assists,6.5,Under,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_rebounds_assists,player_rebounds_assists,7.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_rebounds_assists,player_rebounds_assists,7.5,Under,-118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_rebounds_assists,player_rebounds_assists,6.5,Over,105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_rebounds_assists,player_rebounds_assists,6.5,Under,-138.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_rebounds_assists,player_rebounds_assists,6.5,Over,-101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_rebounds_assists,player_rebounds_assists,6.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_rebounds_assists,player_rebounds_assists,11.5,Over,105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_rebounds_assists,player_rebounds_assists,11.5,Under,-138.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_rebounds_assists,player_rebounds_assists,11.5,Over,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_rebounds_assists,player_rebounds_assists,11.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_rebounds_assists,player_rebounds_assists,7.5,Over,-144.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_rebounds_assists,player_rebounds_assists,7.5,Under,109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_rebounds_assists,player_rebounds_assists,6.5,Over,-125.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_rebounds_assists,player_rebounds_assists,6.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_rebounds_assists,player_rebounds_assists,11.5,Over,-140.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_rebounds_assists,player_rebounds_assists,11.5,Under,106.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_rebounds_assists,player_rebounds_assists,10.5,Over,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_rebounds_assists,player_rebounds_assists,10.5,Under,-111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_rebounds_assists,player_rebounds_assists,13.5,Over,-129.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_rebounds_assists,player_rebounds_assists,13.5,Under,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Tobias Harris,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points_rebounds_assists,player_points_rebounds_assists,19.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dennis Schroder,player_points_rebounds_assists,player_points_rebounds_assists,19.5,Under,-120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Over,-111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Grayson Allen,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Under,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points_rebounds_assists,player_points_rebounds_assists,17.5,Over,-101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Devin Vassell,player_points_rebounds_assists,player_points_rebounds_assists,17.5,Under,-130.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points_rebounds_assists,player_points_rebounds_assists,28.5,Over,-125.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Naz Reid,player_points_rebounds_assists,player_points_rebounds_assists,28.5,Under,-106.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Moussa Diabate,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points_rebounds_assists,player_points_rebounds_assists,29.5,Over,-115.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Brandon Miller,player_points_rebounds_assists,player_points_rebounds_assists,29.5,Under,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Julian Champagnie,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points_rebounds_assists,player_points_rebounds_assists,28.5,Over,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Stephon Castle,player_points_rebounds_assists,player_points_rebounds_assists,28.5,Under,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points_rebounds_assists,player_points_rebounds_assists,30.5,Over,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Dylan Harper,player_points_rebounds_assists,player_points_rebounds_assists,30.5,Under,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points_rebounds_assists,player_points_rebounds_assists,43.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
-Victor Wembanyama,player_points_rebounds_assists,player_points_rebounds_assists,43.5,Under,-123.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:30:59+00:00
+Tobias Harris,player_points,player_points,9.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_points,player_points,9.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points,player_points,11.5,Over,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points,player_points,11.5,Under,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points,player_points,13.5,Over,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points,player_points,13.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_points,player_points,6.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_points,player_points,6.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points,player_points,10.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points,player_points,10.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points,player_points,17.5,Over,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points,player_points,17.5,Under,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points,player_points,9.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points,player_points,9.5,Under,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points,player_points,21.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points,player_points,21.5,Under,-120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points,player_points,9.5,Over,-103.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points,player_points,9.5,Under,-124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points,player_points,16.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points,player_points,16.5,Under,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points,player_points,19.5,Over,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points,player_points,19.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_points,player_points,8.5,Over,104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_points,player_points,8.5,Under,-133.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_points,player_points,5.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_points,player_points,5.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points,player_points,28.5,Over,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points,player_points,28.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_assists,player_assists,4.5,Over,-146.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_assists,player_assists,4.5,Under,111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_assists,player_assists,2.5,Over,-133.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_assists,player_assists,2.5,Under,101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_assists,player_assists,2.5,Over,-139.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_assists,player_assists,2.5,Under,105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_assists,player_assists,2.5,Over,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_assists,player_assists,2.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_assists,player_assists,1.5,Over,-183.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_assists,player_assists,1.5,Under,138.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_assists,player_assists,2.5,Over,-176.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_assists,player_assists,2.5,Under,133.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_assists,player_assists,7.5,Over,-101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_assists,player_assists,7.5,Under,-130.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_assists,player_assists,5.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_assists,player_assists,5.5,Under,-118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_assists,player_assists,2.5,Over,-124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_assists,player_assists,2.5,Under,-106.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_assists,player_assists,2.5,Over,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_assists,player_assists,2.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_rebounds,player_rebounds,4.5,Over,-146.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_rebounds,player_rebounds,4.5,Under,111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_rebounds,player_rebounds,2.5,Over,-129.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_rebounds,player_rebounds,2.5,Under,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_rebounds,player_rebounds,3.5,Over,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_rebounds,player_rebounds,3.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_rebounds,player_rebounds,2.5,Over,-160.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_rebounds,player_rebounds,2.5,Under,121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_rebounds,player_rebounds,3.5,Over,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_rebounds,player_rebounds,3.5,Under,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_rebounds,player_rebounds,8.5,Over,-106.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_rebounds,player_rebounds,8.5,Under,-124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_rebounds,player_rebounds,9.5,Over,108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_rebounds,player_rebounds,9.5,Under,-142.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_rebounds,player_rebounds,4.5,Over,-132.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_rebounds,player_rebounds,4.5,Under,101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_rebounds,player_rebounds,4.5,Over,-156.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_rebounds,player_rebounds,4.5,Under,118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_rebounds,player_rebounds,4.5,Over,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_rebounds,player_rebounds,4.5,Under,-115.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_rebounds,player_rebounds,4.5,Over,-149.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_rebounds,player_rebounds,4.5,Under,113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_rebounds,player_rebounds,3.5,Over,127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_rebounds,player_rebounds,3.5,Under,-167.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_rebounds,player_rebounds,11.5,Over,101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_rebounds,player_rebounds,11.5,Under,-133.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_threes,player_threes,1.5,Over,173.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_threes,player_threes,1.5,Under,-231.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_threes,player_threes,2.5,Over,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_threes,player_threes,2.5,Under,-127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_threes,player_threes,1.5,Over,128.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_threes,player_threes,1.5,Under,-169.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_threes,player_threes,1.5,Over,-158.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_threes,player_threes,1.5,Under,120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_threes,player_threes,2.5,Over,111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_threes,player_threes,2.5,Under,-146.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_threes,player_threes,2.5,Over,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_threes,player_threes,2.5,Under,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_threes,player_threes,2.5,Over,132.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_threes,player_threes,2.5,Under,-174.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_threes,player_threes,1.5,Over,-164.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_threes,player_threes,1.5,Under,124.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_threes,player_threes,1.5,Over,136.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_threes,player_threes,1.5,Under,-180.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_threes,player_threes,1.5,Over,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_threes,player_threes,1.5,Under,-129.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_threes,player_threes,1.5,Over,159.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_threes,player_threes,1.5,Under,-212.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_threes,player_threes,1.5,Over,-158.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_threes,player_threes,1.5,Under,119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_points_assists,player_points_assists,11.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_points_assists,player_points_assists,11.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points_assists,player_points_assists,16.5,Over,-118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points_assists,player_points_assists,16.5,Under,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points_assists,player_points_assists,16.5,Over,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points_assists,player_points_assists,16.5,Under,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points_assists,player_points_assists,13.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points_assists,player_points_assists,13.5,Under,-120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points_assists,player_points_assists,20.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points_assists,player_points_assists,20.5,Under,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points_assists,player_points_assists,11.5,Over,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points_assists,player_points_assists,11.5,Under,-126.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points_assists,player_points_assists,24.5,Over,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points_assists,player_points_assists,24.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points_assists,player_points_assists,11.5,Over,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points_assists,player_points_assists,11.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points_assists,player_points_assists,24.5,Over,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points_assists,player_points_assists,24.5,Under,-126.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points_assists,player_points_assists,24.5,Over,-127.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points_assists,player_points_assists,24.5,Under,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_points_assists,player_points_assists,10.5,Over,-125.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Christian Anderson,player_points_assists,player_points_assists,10.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points_assists,player_points_assists,31.5,Over,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points_assists,player_points_assists,31.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_points_rebounds,player_points_rebounds,14.5,Over,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_points_rebounds,player_points_rebounds,14.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points_rebounds,player_points_rebounds,14.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points_rebounds,player_points_rebounds,14.5,Under,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points_rebounds,player_points_rebounds,17.5,Over,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points_rebounds,player_points_rebounds,17.5,Under,-116.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_points_rebounds,player_points_rebounds,9.5,Over,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grant Williams,player_points_rebounds,player_points_rebounds,9.5,Under,-111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points_rebounds,player_points_rebounds,14.5,Over,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points_rebounds,player_points_rebounds,14.5,Under,-130.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points_rebounds,player_points_rebounds,26.5,Over,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points_rebounds,player_points_rebounds,26.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points_rebounds,player_points_rebounds,18.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points_rebounds,player_points_rebounds,18.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points_rebounds,player_points_rebounds,26.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points_rebounds,player_points_rebounds,26.5,Under,-123.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points_rebounds,player_points_rebounds,14.5,Over,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points_rebounds,player_points_rebounds,14.5,Under,-113.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points_rebounds,player_points_rebounds,21.5,Over,-110.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points_rebounds,player_points_rebounds,21.5,Under,-120.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points_rebounds,player_points_rebounds,24.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points_rebounds,player_points_rebounds,24.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_points_rebounds,player_points_rebounds,8.5,Over,-126.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Carter Bryant,player_points_rebounds,player_points_rebounds,8.5,Under,-104.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points_rebounds,player_points_rebounds,40.5,Over,-111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points_rebounds,player_points_rebounds,40.5,Under,-118.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_rebounds_assists,player_rebounds_assists,6.5,Over,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_rebounds_assists,player_rebounds_assists,6.5,Under,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_rebounds_assists,player_rebounds_assists,7.5,Over,-125.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_rebounds_assists,player_rebounds_assists,7.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_rebounds_assists,player_rebounds_assists,6.5,Over,105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_rebounds_assists,player_rebounds_assists,6.5,Under,-138.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_rebounds_assists,player_rebounds_assists,6.5,Over,-101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_rebounds_assists,player_rebounds_assists,6.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_rebounds_assists,player_rebounds_assists,11.5,Over,105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_rebounds_assists,player_rebounds_assists,11.5,Under,-138.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_rebounds_assists,player_rebounds_assists,11.5,Over,100.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_rebounds_assists,player_rebounds_assists,11.5,Under,-131.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_rebounds_assists,player_rebounds_assists,7.5,Over,-144.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_rebounds_assists,player_rebounds_assists,7.5,Under,109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_rebounds_assists,player_rebounds_assists,6.5,Over,-125.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_rebounds_assists,player_rebounds_assists,6.5,Under,-105.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_rebounds_assists,player_rebounds_assists,11.5,Over,-140.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_rebounds_assists,player_rebounds_assists,11.5,Under,106.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_rebounds_assists,player_rebounds_assists,10.5,Over,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_rebounds_assists,player_rebounds_assists,10.5,Under,-111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_rebounds_assists,player_rebounds_assists,13.5,Over,-129.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_rebounds_assists,player_rebounds_assists,13.5,Under,-102.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Tobias Harris,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points_rebounds_assists,player_points_rebounds_assists,19.5,Over,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dennis Schroder,player_points_rebounds_assists,player_points_rebounds_assists,19.5,Under,-115.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Over,-111.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Grayson Allen,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Under,-119.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Over,-130.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Devin Vassell,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Under,-101.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points_rebounds_assists,player_points_rebounds_assists,29.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Naz Reid,player_points_rebounds_assists,player_points_rebounds_assists,29.5,Under,-123.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Over,-112.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Moussa Diabate,player_points_rebounds_assists,player_points_rebounds_assists,20.5,Under,-117.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points_rebounds_assists,player_points_rebounds_assists,29.5,Over,-115.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Brandon Miller,player_points_rebounds_assists,player_points_rebounds_assists,29.5,Under,-114.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Over,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Julian Champagnie,player_points_rebounds_assists,player_points_rebounds_assists,16.5,Under,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points_rebounds_assists,player_points_rebounds_assists,28.5,Over,-121.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Stephon Castle,player_points_rebounds_assists,player_points_rebounds_assists,28.5,Under,-109.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points_rebounds_assists,player_points_rebounds_assists,30.5,Over,-108.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Dylan Harper,player_points_rebounds_assists,player_points_rebounds_assists,30.5,Under,-122.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points_rebounds_assists,player_points_rebounds_assists,43.5,Over,-107.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Victor Wembanyama,player_points_rebounds_assists,player_points_rebounds_assists,43.5,Under,-123.0,,draftkings,San Antonio Spurs @ Charlotte Hornets,2026-12-31T18:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_points,player_points,22.5,Over,-109.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_points,player_points,22.5,Under,-117.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_points,player_points,21.5,Over,-102.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_points,player_points,21.5,Under,-125.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_points,player_points,11.5,Over,-118.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_points,player_points,11.5,Under,-108.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_points,player_points,10.5,Over,-109.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_points,player_points,10.5,Under,-116.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_points,player_points,15.5,Over,-118.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_points,player_points,15.5,Under,-108.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Dyson Daniels,player_points,player_points,11.5,Over,-104.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Dyson Daniels,player_points,player_points,11.5,Under,-123.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_points,player_points,16.5,Over,-107.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_points,player_points,16.5,Under,-119.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_points,player_points,16.5,Over,-119.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_points,player_points,16.5,Under,-107.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_points,player_points,11.5,Over,-117.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_points,player_points,11.5,Under,-109.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_points,player_points,10.5,Over,-102.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_points,player_points,10.5,Under,-126.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_rebounds,player_rebounds,3.5,Over,119.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_rebounds,player_rebounds,3.5,Under,-156.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_rebounds,player_rebounds,4.5,Over,125.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_rebounds,player_rebounds,4.5,Under,-166.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_rebounds,player_rebounds,3.5,Over,-135.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_rebounds,player_rebounds,3.5,Under,103.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_rebounds,player_rebounds,2.5,Over,102.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_rebounds,player_rebounds,2.5,Under,-134.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_rebounds,player_rebounds,7.5,Over,-148.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_rebounds,player_rebounds,7.5,Under,112.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Dyson Daniels,player_rebounds,player_rebounds,8.5,Over,-123.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Dyson Daniels,player_rebounds,player_rebounds,8.5,Under,-107.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_rebounds,player_rebounds,6.5,Over,112.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_rebounds,player_rebounds,6.5,Under,-147.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_rebounds,player_rebounds,10.5,Over,-138.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_rebounds,player_rebounds,10.5,Under,104.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_rebounds,player_rebounds,3.5,Over,109.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_rebounds,player_rebounds,3.5,Under,-143.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_rebounds,player_rebounds,4.5,Over,124.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_rebounds,player_rebounds,4.5,Under,-163.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_threes,player_threes,3.5,Over,118.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_threes,player_threes,3.5,Under,-155.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_threes,player_threes,2.5,Over,-140.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_threes,player_threes,2.5,Under,107.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_threes,player_threes,2.5,Over,146.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_threes,player_threes,2.5,Under,-195.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_threes,player_threes,2.5,Over,-164.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_threes,player_threes,2.5,Under,124.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_threes,player_threes,2.5,Over,140.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_threes,player_threes,2.5,Under,-186.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_threes,player_threes,1.5,Over,-116.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_threes,player_threes,1.5,Under,-113.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_threes,player_threes,1.5,Over,127.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_threes,player_threes,1.5,Under,-167.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_threes,player_threes,0.5,Over,-202.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_threes,player_threes,0.5,Under,152.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_threes,player_threes,1.5,Over,157.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_threes,player_threes,1.5,Under,-209.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_points_rebounds,player_points_rebounds,25.5,Over,-116.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nickeil Alexander-Walker,player_points_rebounds,player_points_rebounds,25.5,Under,-113.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_points_rebounds,player_points_rebounds,25.5,Over,-110.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Tyler Herro,player_points_rebounds,player_points_rebounds,25.5,Under,-119.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_points_rebounds,player_points_rebounds,15.5,Over,-119.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Luguentz Dort,player_points_rebounds,player_points_rebounds,15.5,Under,-111.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_points_rebounds,player_points_rebounds,12.5,Over,-125.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+AJ Green,player_points_rebounds,player_points_rebounds,12.5,Under,-105.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_points_rebounds,player_points_rebounds,23.5,Over,-125.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Onyeka Okongwu,player_points_rebounds,player_points_rebounds,23.5,Under,-105.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Dyson Daniels,player_points_rebounds,player_points_rebounds,20.5,Over,-105.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Dyson Daniels,player_points_rebounds,player_points_rebounds,20.5,Under,-125.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_points_rebounds,player_points_rebounds,22.5,Over,-116.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Brayden Burries,player_points_rebounds,player_points_rebounds,22.5,Under,-113.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_points_rebounds,player_points_rebounds,27.5,Over,-125.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kel'el Ware,player_points_rebounds,player_points_rebounds,27.5,Under,-105.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_points_rebounds,player_points_rebounds,15.5,Over,-103.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Kingston Flemings,player_points_rebounds,player_points_rebounds,15.5,Under,-128.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_points_rebounds,player_points_rebounds,14.5,Over,-112.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
+Nate Ament,player_points_rebounds,player_points_rebounds,14.5,Under,-118.0,,draftkings,Milwaukee Bucks @ Atlanta Hawks,2026-12-31T20:00:00Z,2026-12-31T05:46:05+00:00
