@@ -1,0 +1,9 @@
+player,team,opp,stat,line,sim_mean,sim_median,p_over,p_under,p_push,pick,edge,p_sim,dk_line,dk_p_over,p_book_here,priced,questionable,exp_min,pid,game_id,date,season,start_time,books
+Anthony Davis,WSH,SA,pa,25.5,22.4,22.0,0.45,0.55,0.0,UNDER,0.55,0.338,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -123.0, ""price_under"": -107.0}]"
+Anthony Davis,WSH,SA,pra,36.5,32.8,32.0,0.454,0.546,0.0,UNDER,0.546,0.352,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -112.0, ""price_under"": -117.0}]"
+Anthony Davis,WSH,SA,pts,22.5,20.1,19.0,0.457,0.543,0.0,UNDER,0.543,0.361,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -124.0, ""price_under"": -103.0}]"
+Anthony Davis,WSH,SA,pr,33.5,30.5,30.0,0.46,0.54,0.0,UNDER,0.54,0.371,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -115.0, ""price_under"": -115.0}]"
+Anthony Davis,WSH,SA,ast,2.5,2.3,2.0,0.465,0.535,0.0,UNDER,0.535,0.388,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -132.0, ""price_under"": 100.0}]"
+Anthony Davis,WSH,SA,reb,10.5,10.4,10.0,0.481,0.519,0.0,UNDER,0.519,0.441,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": 100.0, ""price_under"": -132.0}]"
+Anthony Davis,WSH,SA,ra,12.5,12.7,12.0,0.492,0.508,0.0,UNDER,0.508,0.476,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -140.0, ""price_under"": 107.0}]"
+Anthony Davis,WSH,SA,fg3m,0.5,0.7,0.0,0.494,0.506,0.0,UNDER,0.506,0.483,,,,sim only,,34.7,6583.0,401910235,2027-01-01,2027,2027-01-03T01:30:00Z,"[{""book"": ""draftkings"", ""price_over"": -114.0, ""price_under"": -115.0}]"
